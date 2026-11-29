@@ -39,9 +39,11 @@ To see your licence later, or to replace it with a new one, choose **Help ▸ Ko
 
 ## First steps
 
-Kosmos opens with the **Operator Designer**, the **Rocket Science Demo** and the Kosmos navigator on the left. The demo has four cues: **Movie**, **Audio**, **GLSL** (a space shader) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your Mac, which takes a few seconds. Press **Run**, then **Space** for the next cue. In the Camera cue, choose your camera in the Video Input node's **Source**.
+Kosmos reopens the last show you worked on, with **Show Graph** in front and **Media Navigator** on the left. On a new installation, or if the previous show cannot be restored, it opens **Rocket Science Demo**. Open **Operator Designer** from the top bar when needed. The demo has four cues: **Movie**, **Audio**, **GLSL** (a space shader) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your Mac, which takes a few seconds. Press **Run**, then **Space** for the next cue. In the Camera cue, choose your camera in the Video Input node's **Source**.
 
-More example shows are under **File ▸ Open Example…**: **After Reich** (thirteen sections for phones running Augmented Theatre), as well as the demo. Each opens as a fresh, unsaved copy, so Kosmos asks whether to save it when you quit. Save it if you want to keep your changes; choosing it again from the menu always gives you the original.
+More example shows are under **File ▸ Open Example…**: **After Reich** (thirteen sections for phones running Augmented Theatre), as well as the demo. An example opens unsaved until you save it. Choosing an example that is already open returns to that copy. Once saved, reopening the example uses its saved file, and **Save** writes back to that file. **Save As** chooses a separate file.
+
+Edit shared table data by expanding **Edit table** inside a Table operator in **Cue Graph**. There is no separate Tables view. Other operators move aside as an editor expands and readjust when it closes. **View ▸ Media Navigator** shows or hides the media sidebar.
 
 - **Movies:** HAP is the best choice for clips you scrub or trim. ProRes plays through macOS's own decoder. H.264 plays, but scrubbing it is slow.
 - **Cameras:** the first time a Video Input uses a camera, macOS asks whether *Kosmos Hardware* may use it. If you said no, allow it in System Settings ▸ Privacy & Security ▸ Camera, then choose **Check Camera Access** on the node.
