@@ -4,13 +4,13 @@ Kosmos is an editor and media server for live shows. This page explains how to i
 
 ## What you need
 
-- A Mac with Apple silicon (M1 or later). Intel Macs are not supported yet.
+- A Mac with Apple silicon (M1 or later) or an Intel processor. Each has its own download.
 - macOS 12 Monterey or later.
 - A tester licence. Each licence works on one Mac; how to get yours is below.
 
 ## Install
 
-1. Open the [latest release](https://github.com/eighteight/kosmos-releases/releases/latest) and download `Kosmos-VERSION.dmg` from its Assets.
+1. Open the [latest release](https://github.com/eighteight/kosmos-releases/releases/latest) and download from its Assets `Kosmos-VERSION.dmg` for a Mac with Apple silicon, or `Kosmos-VERSION-x86_64.dmg` for an Intel Mac. To see which you have, choose Apple menu ▸ About This Mac: it lists a Chip (Apple silicon) or a Processor (Intel).
 2. Double-click the dmg. A window opens with Kosmos and an Applications folder.
 3. Drag **Kosmos** onto **Applications**, then eject the Kosmos disk (the ⏏ next to it in Finder's sidebar). Start Kosmos from Applications, not from the disk.
 4. Open Kosmos. Apple has checked and notarised the build, so macOS asks once whether to open an app downloaded from the internet. Choose Open.
