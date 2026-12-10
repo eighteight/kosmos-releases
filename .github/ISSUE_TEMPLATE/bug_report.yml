@@ -3,10 +3,6 @@ description: Something in Kosmos is broken or behaves wrongly.
 title: "[Bug]: "
 labels: ["bug"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Thanks for testing Kosmos. Please search the [existing issues](https://github.com/eighteight/kosmos-releases/issues) first, and file one problem per report.
   - type: input
     id: version
     attributes:
@@ -15,63 +11,33 @@ body:
       placeholder: "0.1.72"
     validations:
       required: true
-  - type: dropdown
-    id: platform
-    attributes:
-      label: Platform
-      options:
-        - Mac with Apple silicon
-        - Intel Mac
-        - Windows (x64)
-    validations:
-      required: true
   - type: input
-    id: os
+    id: system
     attributes:
-      label: Computer and OS version
+      label: Computer and OS
       description: On a Mac, from  ▸ About This Mac. On Windows, from Settings ▸ System ▸ About.
-      placeholder: "MacBook Pro M2, macOS 15.2 / Windows 11 Pro 24H2"
+      placeholder: "MacBook Pro M2, macOS 15.2  /  Windows 11 24H2"
     validations:
       required: true
   - type: textarea
-    id: steps
+    id: what-happened
     attributes:
-      label: Steps to reproduce
-      description: What you did, step by step, so someone else can make it happen again.
-      placeholder: |
-        1. Open Rocket Science Demo
-        2. Press Run, then Space twice
-        3. ...
-    validations:
-      required: true
-  - type: textarea
-    id: expected
-    attributes:
-      label: What you expected
-    validations:
-      required: true
-  - type: textarea
-    id: actual
-    attributes:
-      label: What happened instead
-      description: Include any error message word for word.
-    validations:
-      required: true
-  - type: dropdown
-    id: frequency
-    attributes:
-      label: How often does it happen?
-      options:
-        - Every time
-        - Sometimes
-        - Once so far
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+      value: |
+        Steps:
+        1.
+
+        Expected:
+
+        Actual:
     validations:
       required: true
   - type: textarea
     id: attachments
     attributes:
-      label: Screenshots, logs and show file
+      label: Screenshots, logs or show file (optional)
       description: |
-        Drag files here. For logs, open the command palette (⇧⌘P on a Mac, Ctrl+Shift+P on Windows), run **Developer: Open Logs Folder**, and zip the newest folder. For update problems, attach `~/Library/Logs/Kosmos/update.log` (Mac) or `%LOCALAPPDATA%\Kosmos\update.log` (Windows). Share the show file only if you are happy for it to be public.
+        Drag files here. Logs: open the command palette (⇧⌘P on a Mac, Ctrl+Shift+P on Windows), run **Developer: Open Logs Folder** and zip the newest folder. Issues here are public, so share a show file only if that is fine.
     validations:
       required: false

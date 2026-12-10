@@ -3,50 +3,23 @@ description: Suggest something new for Kosmos, or a change to how it works.
 title: "[Feature]: "
 labels: ["enhancement"]
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Please search the [existing issues](https://github.com/eighteight/kosmos-releases/issues) first. If someone already asked for it, add a 👍 or a comment there instead.
   - type: textarea
     id: problem
     attributes:
       label: What are you trying to do?
-      description: The show, task or situation where Kosmos falls short today.
-      placeholder: "In a touring show I need to ..."
+      description: The show or task where Kosmos falls short today.
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
       label: What would you like Kosmos to do?
-      description: Describe the feature or change you have in mind.
-    validations:
-      required: true
-  - type: dropdown
-    id: area
-    attributes:
-      label: Area
-      options:
-        - Show Graph / Beat Graph
-        - Operators (JavaScript, Python, C++, GLSL)
-        - Media (movies, audio, cameras, NDI, Syphon, Spout)
-        - Media Navigator / editor UI
-        - Show apps / Augmented Theatre
-        - Install, licence or updates
-        - Other
     validations:
       required: true
   - type: textarea
-    id: workaround
+    id: extra
     attributes:
-      label: How do you work around it now?
-      description: Other apps you use for this, or alternatives you have considered.
-    validations:
-      required: false
-  - type: textarea
-    id: context
-    attributes:
-      label: Anything else
-      description: Sketches, screenshots, links or examples from other tools.
+      label: Anything else (optional)
+      description: How you work around it now, sketches, screenshots or examples from other tools.
     validations:
       required: false
