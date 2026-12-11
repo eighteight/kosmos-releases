@@ -2,6 +2,8 @@
 
 Kosmos is an editor and media server for live shows. This page explains how to install it, start it, keep it up to date and report problems.
 
+**Kosmos is in alpha testing.** During alpha, shows aren't migrated to new releases: a show created with an older release isn't guaranteed to open after you update to a new one.
+
 ## What you need
 
 - A Mac with Apple silicon (M1 or later) or an Intel processor, running macOS 12 Monterey or later. Each processor has its own download.
@@ -102,7 +104,7 @@ You can also update by hand from the [release page](https://github.com/eighteigh
 2. Download the new dmg and open it.
 3. Drag **Kosmos** onto **Applications** and choose Replace.
 
-Your settings, licence and shows are kept either way, because they live outside the app. If an update goes wrong, `~/Library/Logs/Kosmos/update.log` says why; please include it in your report.
+Your settings, licence and show files are kept either way, because they live outside the app. During alpha, though, a show made with an older release isn't guaranteed to open in the new one. If an update goes wrong, `~/Library/Logs/Kosmos/update.log` says why; please include it in your report.
 
 On Windows, Kosmos looks for the newest Windows build, which can be a version behind the Mac build. It checks the installer's size and SHA-256 checksum against the release, asks you to restart, prompts to save unsaved work, runs the installer after quitting and opens again. To update by hand, quit Kosmos and run the newer installer from the [releases page](https://github.com/eighteight/kosmos-releases/releases?q=windows&expanded=true); it replaces the installed Kosmos. If an update goes wrong, `%LOCALAPPDATA%\Kosmos\update.log` says why.
 
