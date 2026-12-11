@@ -1,0 +1,38 @@
+# Issue form for eighteight/kosmos-releases (.github/ISSUE_TEMPLATE/performance_report.yml).
+# Kosmos fills the fields by id from Diagnostics ▸ Performance ▸ Report to the Developer….
+name: Performance report
+description: Kosmos plays slower than it should on this computer.
+title: "[Performance]: "
+labels: ["performance"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues here are public. Kosmos leaves out file paths, your user name and your computer's name. Names and the show file are included only if you chose them.
+  - type: input
+    id: version
+    attributes:
+      label: Kosmos version
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Computer
+      description: Model, processor, memory and system version.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What were you doing when it slowed down?
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Diagnostics
+      description: Kosmos fills this in. If it says the report is on the clipboard, paste it here.
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Show file or screenshots
+      description: Optional. Drag the show file here if you chose to attach it.
