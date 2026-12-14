@@ -42,7 +42,7 @@ Get-FileHash $HOME\Downloads\Kosmos-*-windows-x64-setup.exe -Algorithm SHA256
 
 The first time Kosmos starts, it shows a licence window instead of the editor.
 
-To try Kosmos before you have a licence, click **Start 30-Day Trial**. The trial has every feature and lasts 30 days from today, today included, or 60 launches of Kosmos, whichever comes first. Reloading a window does not count as a launch. Each computer gets one trial, which cannot be restarted. Kosmos shows the days and launches left each time it starts. While on trial and online, Kosmos asks api.github.com for today's date, so changing your computer's clock does not extend it. When the trial ends, the licence window comes back. A show that is running is never stopped. Show apps made with Kosmos open on this Mac during the trial; on another Mac they need a licence.
+To try Kosmos before you have a licence, click **Start 30-Day Trial**. The trial has every feature and lasts 30 days from today, today included, or 60 launches of Kosmos, whichever comes first. Reloading a window does not count as a launch. Each computer gets one trial, which cannot be restarted. Kosmos shows the days and launches left each time it starts. While on trial and online, Kosmos asks an online clock for today's date, so changing your computer's clock does not extend it. When the trial ends, the licence window comes back. A show that is running is never stopped. Show apps made with Kosmos open on this Mac during the trial; on another Mac they need a licence.
 
 To get a licence:
 
