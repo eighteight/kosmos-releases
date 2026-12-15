@@ -56,7 +56,23 @@ To see your licence later, or to replace it with a new one, choose **Help ▸ Ko
 
 Kosmos reopens the last show you worked on, with **Show Graph** in front and **Media Navigator** on the left. On a new installation, or if the previous show cannot be restored, it opens **Rocket Science Demo**. Open **Operator Designer** from the top bar when needed. The demo has four beats: **Movie**, **Audio**, **GLSL** (a space shader) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your computer, which takes a few seconds. Press **Run**, then **Space** for the next beat. In the Camera beat, choose your camera in the Video Input node's **Source**.
 
-More example shows are under **File ▸ Open Example…**: **After Reich** (thirteen sections for phones running Augmented Theatre), as well as the demo. An example opens unsaved until you save it. Choosing an example that is already open returns to that copy. Once saved, reopening the example uses its saved file, and **Save** writes back to that file. **Save As** chooses a separate file.
+Example shows are under **File ▸ Open Example…**. Together they demonstrate every standard operator with connected, runnable graphs. Open a Beat to read its setup notes.
+
+| Show | What to try | Advance |
+| --- | --- | --- |
+| Rocket Science Demo | Movie, sound, GPU black-hole shader and camera | Space |
+| After Reich | Tables, text and OSC chords for phones running Augmented Theatre | Space |
+| Media Handovers | Picture, movie, Audio Player, Audio Output and Waveform | Space starts the movie; movie end starts the sound; audio end returns to the picture. Space also advances manually. |
+| Time Laboratory | Granular, Motion Blur and Slow Motion on moving GPU shapes | Space |
+| Numbers and Tables | Value Curve, Value, Comparator, Number to Text, Table and Text | Space |
+| OSC Loopback | Send an animated value to OSC In inside the same Beat, over localhost, and display the received number | Single Beat; Space sends an extra packet |
+| Lines and Lasers | Contours, Vectorizer and Laser Output, with GPU preview when no controller is connected | Space |
+| Live Captions | Microphone into Waveform and Speech to Text, layered with captions | Single Beat; choose a microphone and complete the speech model download |
+| Generative Stage | Text In and Prompt Shaper into StreamDiffusion; camera transformation in the second Beat | Space; complete model setup and choose a camera for the second Beat |
+
+Every multi-Beat example has an event wired to **Beat Output.ready** and a **Next when Ready** connection to the next Beat, including the final return. The new media example reuses the demo's generated movie and sound; its Picture uses the bundled Kosmos image. The OSC loopback needs no external sender or receiver. Laser emission keeps its normal confirmation, and generative examples use the normal model setup and licence prompts.
+
+An example opens unsaved until you save it. Choosing an example that is already open returns to that copy. After closing it, choosing the example again opens a fresh copy as shipped; open your saved version with **File ▸ Open…** or **Open Recent**. **Save** writes to its chosen file; **Save As** chooses a separate file.
 
 Edit shared table data by expanding **Edit table** inside a Table operator in **Beat Graph**. There is no separate Tables view. Other operators move aside as an editor expands and readjust when it closes. **View ▸ Media Navigator** shows or hides the media sidebar.
 
@@ -145,9 +161,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and approved regressions.
-<!-- kosmos-performance:end -->
