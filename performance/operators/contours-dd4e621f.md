@@ -1,0 +1,9 @@
+# contours performance history
+
+[All releases](../README.md)
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.105](../reports/0.1.105/darwin-arm64.md) | darwin/arm64 | 47.99 | — | 74.02 | 1471.28 | 1545.73 | b1ed1bc19ee1 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.

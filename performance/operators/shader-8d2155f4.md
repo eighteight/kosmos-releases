@@ -1,0 +1,9 @@
+# shader performance history
+
+[All releases](../README.md)
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.105](../reports/0.1.105/darwin-arm64.md) | darwin/arm64 | 30.03 | — | 162.59 | 1491.11 | 1632.81 | 3a1e0d8a55fe | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.

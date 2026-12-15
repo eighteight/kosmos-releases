@@ -1,0 +1,9 @@
+# video-input performance history
+
+[All releases](../README.md)
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.105](../reports/0.1.105/darwin-arm64.md) | darwin/arm64 | 58.87 | 30.16 | 208.28 | 1509.67 | 1542.94 | 0f9f3b173b60 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.

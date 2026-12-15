@@ -145,3 +145,9 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
+
+<!-- kosmos-performance:start -->
+## Release performance
+
+[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and approved regressions.
+<!-- kosmos-performance:end -->

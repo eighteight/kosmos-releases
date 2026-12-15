@@ -1,0 +1,9 @@
+# prompt-shaper performance history
+
+[All releases](../README.md)
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.105](../reports/0.1.105/darwin-arm64.md) | darwin/arm64 | 57.99 | — | 14.31 | 990.55 | 1031.75 | ede32793a694 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.

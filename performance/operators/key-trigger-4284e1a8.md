@@ -1,0 +1,9 @@
+# key-trigger performance history
+
+[All releases](../README.md)
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.105](../reports/0.1.105/darwin-arm64.md) | darwin/arm64 | 58.85 | — | 14.31 | 853.05 | 1223.80 | c6d94c2cc963 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.

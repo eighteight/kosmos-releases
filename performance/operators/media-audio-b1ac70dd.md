@@ -1,0 +1,9 @@
+# media:audio performance history
+
+[All releases](../README.md)
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.105](../reports/0.1.105/darwin-arm64.md) | darwin/arm64 | 58.00 | — | 70.90 | 1010.87 | 1262.86 | 1f0574e92ed6 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.
