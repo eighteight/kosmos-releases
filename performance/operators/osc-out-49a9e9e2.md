@@ -4,6 +4,7 @@
 
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.110](../reports/0.1.110/darwin-arm64.md) | darwin/arm64 | 57.98 | — | 7.70 | 717.97 | 732.52 | fc60716136da | Full operator |
 | [0.1.105](../reports/0.1.105/darwin-arm64.md) | darwin/arm64 | 58.07 | — | 8.59 | 832.44 | 881.28 | fc60716136da | Full operator |
 
 Hardware details are in each release report. CPU 100% means one busy core.

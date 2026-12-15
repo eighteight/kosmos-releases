@@ -4,6 +4,7 @@ Measured release results, updated by the mandatory release gate. Intel Mac quali
 
 | Release | Platform | CPU | Operators | Decreases | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.110](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.110) | darwin/arm64 | Apple M4 Pro | 28 | 50 accepted | [Report](reports/0.1.110/darwin-arm64.md) |
 | [0.1.105](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.105) | darwin/arm64 | Apple M4 Pro | 28 | 0 | [Report](reports/0.1.105/darwin-arm64.md) |
 
 ## Operator history
