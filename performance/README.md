@@ -4,6 +4,7 @@ Measured release results, updated by the mandatory release gate. Intel Mac quali
 
 | Release | Platform | CPU | Operators | Decreases | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.116](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.116) | darwin/arm64 | Apple M4 Pro | 28 | 30 accepted | [Report](reports/0.1.116/darwin-arm64.md) |
 | [0.1.115](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.115-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 28 | 0 | [Report](reports/0.1.115/win32-x64.md) |
 | [0.1.114](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.114) | darwin/arm64 | Apple M4 Pro | 28 | 89 accepted | [Report](reports/0.1.114/darwin-arm64.md) |
 | [0.1.110](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.110) | darwin/arm64 | Apple M4 Pro | 28 | 50 accepted | [Report](reports/0.1.110/darwin-arm64.md) |
