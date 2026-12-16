@@ -4,6 +4,7 @@ Measured release results, updated by the mandatory release gate. Intel Mac quali
 
 | Release | Platform | CPU | Operators | Decreases | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.118](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.118) | darwin/arm64 | Apple M4 Pro | 29 | 74 accepted | [Report](reports/0.1.118/darwin-arm64.md) |
 | [0.1.117](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.117-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 28 | 78 accepted | [Report](reports/0.1.117/win32-x64.md) |
 | [0.1.116](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.116) | darwin/arm64 | Apple M4 Pro | 28 | 30 accepted | [Report](reports/0.1.116/darwin-arm64.md) |
 | [0.1.115](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.115-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 28 | 0 | [Report](reports/0.1.115/win32-x64.md) |
@@ -36,6 +37,7 @@ Measured release results, updated by the mandatory release gate. Intel Mac quali
 - [table](operators/table-3eb9810d.md)
 - [text](operators/text-1e1d0f25.md)
 - [text-in](operators/text-in-d0bf4b95.md)
+- [texture-share](operators/texture-share-ed1acba9.md)
 - [value](operators/value-a0b7821a.md)
 - [value-curve](operators/value-curve-a3b4ed3b.md)
 - [video-input](operators/video-input-c2206e74.md)
