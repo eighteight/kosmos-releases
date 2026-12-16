@@ -4,6 +4,7 @@
 
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.117](../reports/0.1.117/win32-x64.md) | win32/x64 | 53.44 | — | 80.68 | 1427.41 | 1543.72 | ac85687e08d6 | GPU preview; Helios unavailable |
 | [0.1.116](../reports/0.1.116/darwin-arm64.md) | darwin/arm64 | 56.94 | — | 76.27 | 1311.91 | 1393.13 | ac85687e08d6 | GPU preview; Helios unavailable |
 | [0.1.115](../reports/0.1.115/win32-x64.md) | win32/x64 | 55.99 | — | 65.14 | 1441.74 | 1548.48 | ac85687e08d6 | GPU preview; Helios unavailable |
 | [0.1.114](../reports/0.1.114/darwin-arm64.md) | darwin/arm64 | 56.33 | — | 88.73 | 1304.38 | 1412.16 | ac85687e08d6 | GPU preview; Helios unavailable |
