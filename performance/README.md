@@ -4,6 +4,7 @@ Measured release results, updated by the mandatory release gate. Intel Mac quali
 
 | Release | Platform | CPU | Operators | Decreases | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.127](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.127) | darwin/arm64 | Apple M4 Pro | 31 | 23 accepted | [Report](reports/0.1.127/darwin-arm64.md) |
 | [0.1.125](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.125) | darwin/arm64 | Apple M4 Pro | 29 | 71 accepted | [Report](reports/0.1.125/darwin-arm64.md) |
 | [0.1.124](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.124-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 29 | 61 accepted | [Report](reports/0.1.124/win32-x64.md) |
 | [0.1.123](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.123) | darwin/arm64 | Apple M4 Pro | 29 | 72 accepted | [Report](reports/0.1.123/darwin-arm64.md) |
@@ -23,6 +24,7 @@ Measured release results, updated by the mandatory release gate. Intel Mac quali
 - [comparator](operators/comparator-f3ffe11e.md)
 - [contours](operators/contours-dd4e621f.md)
 - [display](operators/display-5c6ce4ba.md)
+- [feedback](operators/feedback-92da1327.md)
 - [granular](operators/granular-5ec7f7c5.md)
 - [key-trigger](operators/key-trigger-4284e1a8.md)
 - [laser-output](operators/laser-output-da33d1f1.md)
@@ -35,6 +37,7 @@ Measured release results, updated by the mandatory release gate. Intel Mac quali
 - [osc-out](operators/osc-out-49a9e9e2.md)
 - [prompt-shaper](operators/prompt-shaper-795265fe.md)
 - [shader](operators/shader-8d2155f4.md)
+- [slit-scan](operators/slit-scan-79011bf9.md)
 - [slow-motion](operators/slow-motion-05557280.md)
 - [speech-to-text](operators/speech-to-text-e45d2968.md)
 - [stream-diffusion](operators/stream-diffusion-91d1c375.md)
