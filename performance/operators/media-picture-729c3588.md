@@ -5,6 +5,7 @@
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [0.1.134](../reports/0.1.134/win32-x64.md) | win32/x64 | 56.82 | — | 66.82 | 1323.15 | 1483.33 | c8ba38df9433 | Full operator |
+| [0.1.133](../reports/0.1.133/darwin-arm64.md) | darwin/arm64 | 58.93 | — | 36.63 | 1244.41 | 1270.26 | a56daacdbd57 | Full operator |
 | [0.1.132](../reports/0.1.132/win32-x64.md) | win32/x64 | 56.02 | — | 70.18 | 1266.09 | 1334.22 | c8ba38df9433 | Full operator |
 | [0.1.131](../reports/0.1.131/darwin-arm64.md) | darwin/arm64 | 58.92 | — | 36.63 | 1233.03 | 1384.76 | a56daacdbd57 | Full operator |
 | [0.1.130](../reports/0.1.130/win32-x64.md) | win32/x64 | 54.12 | — | 74.09 | 1226.55 | 1398.43 | c8ba38df9433 | Full operator |
