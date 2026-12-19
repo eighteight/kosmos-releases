@@ -1,28 +1,184 @@
 # Kosmos release performance
 
-Measured release results, updated by the mandatory release gate. Intel Mac qualification is currently deferred. Each release also carries readable and JSON performance assets.
+Measured on every release by the release E2E check, which runs each operator in the packaged app. Results are recorded automatically; a slower result does not stop a release. Each release also carries readable and JSON performance assets.
 
-| Release | Platform | CPU | Operators | Decreases | Results |
+A change is listed as notable when it is more than 5% outside the range of the last 5 comparable releases (at least 3) and at least 20% away from their median. Small differences are ordinary variation between runs. Comparable means the same computer and the same operator workload.
+
+## Windows x64
+
+Median over the 28 operators measured in every release.
+
+| Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.134](reports/0.1.134/win32-x64.md) | 58.35 | 102.51 | 1443.11 | 1566.61 | 2 | 0 |  |
+| [0.1.132](reports/0.1.132/win32-x64.md) | 57.90 | 106.78 | 1332.99 | 1562.13 | 9 | 0 |  |
+| [0.1.130](reports/0.1.130/win32-x64.md) | 57.75 | 72.55 | 1371.54 | 1453.26 | 0 | 2 |  |
+| [0.1.128](reports/0.1.128/win32-x64.md) | 58.73 | 101.98 | 1362.47 | 1433.92 | 1 | 1 | New: slit-scan, feedback |
+| [0.1.124](reports/0.1.124/win32-x64.md) | 57.79 | 103.69 | 1417.47 | 1488.11 | 2 | 0 |  |
+| [0.1.121](reports/0.1.121/win32-x64.md) | 56.98 | 74.65 | 1388.71 | 1476.54 | — | — | New: texture-share |
+| [0.1.117](reports/0.1.117/win32-x64.md) | 56.39 | 108.72 | 1420.25 | 1511.99 | — | — |  |
+| [0.1.115](reports/0.1.115/win32-x64.md) | 58.84 | 62.85 | 1413.95 | 1541.37 | — | — |  |
+
+### Notable changes on Windows x64
+
+#### 0.1.134
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [key-trigger](operators/key-trigger-4284e1a8.md) | peak memory MiB | 1394.82 | 2398.19 | +72% | Worse |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | peak memory MiB | 2207.64 | 3562.59 | +61% | Worse |
+
+#### 0.1.132
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [table](operators/table-3eb9810d.md) | peak memory MiB | 1098.27 | 2371.51 | +116% | Worse |
+| [osc-out](operators/osc-out-49a9e9e2.md) | peak memory MiB | 1105.93 | 2355.15 | +113% | Worse |
+| [number-text](operators/number-text-37b8aae7.md) | peak memory MiB | 1152.84 | 2400.94 | +108% | Worse |
+| [audio-output](operators/audio-output-ac0c86e8.md) | peak memory MiB | 1463.13 | 2916.27 | +99% | Worse |
+| [text-in](operators/text-in-d0bf4b95.md) | peak memory MiB | 1456.58 | 2445.13 | +68% | Worse |
+| [waveform](operators/waveform-fe418118.md) | peak memory MiB | 1535.24 | 2575.44 | +68% | Worse |
+| [granular](operators/granular-5ec7f7c5.md) | peak memory MiB | 1804.75 | 2992.86 | +66% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | peak memory MiB | 1105.46 | 1486.73 | +34% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 1074.78 | 1319.88 | +23% | Worse |
+
+#### 0.1.130
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 1550.20 | 941.01 | -39% | Better |
+| [waveform](operators/waveform-fe418118.md) | peak memory MiB | 1635.61 | 1304.75 | -20% | Better |
+
+#### 0.1.128
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [video-laser](operators/video-laser-433d538c.md) | FPS | 16.99 | 11.96 | -30% | Worse |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 192.15 | 119.85 | -38% | Better |
+
+#### 0.1.124
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [osc-in](operators/osc-in-67f38174.md) | CPU % | 14.07 | 261.05 | +1756% | Worse |
+| [shader](operators/shader-8d2155f4.md) | peak memory MiB | 1591.99 | 3000.68 | +88% | Worse |
+
+## macOS arm64
+
+Median over the 28 operators measured in every release.
+
+| Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.133](reports/0.1.133/darwin-arm64.md) | 55.98 | 48.65 | 1472.73 | 1532.75 | 0 | 0 |  |
+| [0.1.131](reports/0.1.131/darwin-arm64.md) | 57.42 | 47.93 | 1462.29 | 1534.38 | 0 | 0 |  |
+| [0.1.129](reports/0.1.129/darwin-arm64.md) | 55.92 | 46.02 | 1483.85 | 1544.34 | 1 | 1 |  |
+| [0.1.127](reports/0.1.127/darwin-arm64.md) | 57.94 | 42.49 | 1367.85 | 1501.23 | 1 | 3 | New: slit-scan, feedback |
+| [0.1.125](reports/0.1.125/darwin-arm64.md) | 55.90 | 46.02 | 1477.19 | 1514.51 | 7 | 2 |  |
+| [0.1.123](reports/0.1.123/darwin-arm64.md) | 55.97 | 48.98 | 1331.09 | 1402.56 | 6 | 0 |  |
+| [0.1.118](reports/0.1.118/darwin-arm64.md) | 57.92 | 58.96 | 1277.84 | 1356.56 | 7 | 0 | New: texture-share |
+| [0.1.116](reports/0.1.116/darwin-arm64.md) | 57.94 | 68.63 | 1177.02 | 1276.98 | 6 | 7 |  |
+| [0.1.114](reports/0.1.114/darwin-arm64.md) | 57.86 | 58.32 | 1279.49 | 1344.55 | — | — |  |
+| [0.1.110](reports/0.1.110/darwin-arm64.md) | 57.95 | 69.59 | 1221.79 | 1280.47 | — | — |  |
+| [0.1.105](reports/0.1.105/darwin-arm64.md) | 57.99 | 45.63 | 1347.41 | 1377.92 | — | — |  |
+
+### Notable changes on macOS arm64
+
+#### 0.1.129
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [prompt-shaper](operators/prompt-shaper-795265fe.md) | memory MiB | 875.38 | 1094.64 | +25% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 166.65 | 91.09 | -45% | Better |
+
+#### 0.1.127
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [text](operators/text-1e1d0f25.md) | CPU % | 87.58 | 124.93 | +43% | Worse |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 136.11 | 80.60 | -41% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 69.77 | 45.05 | -35% | Better |
+| [video-laser](operators/video-laser-433d538c.md) | CPU % | 143.28 | 99.15 | -31% | Better |
+
+#### 0.1.125
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [waveform](operators/waveform-fe418118.md) | CPU % | 67.56 | 136.32 | +102% | Worse |
+| [waveform](operators/waveform-fe418118.md) | memory MiB | 1210.20 | 1662.73 | +37% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | FPS | 51.92 | 33.97 | -35% | Worse |
+| [waveform](operators/waveform-fe418118.md) | peak memory MiB | 1301.80 | 1738.45 | +34% | Worse |
+| [video-laser](operators/video-laser-433d538c.md) | FPS | 47.98 | 35.95 | -25% | Worse |
+| [text-in](operators/text-in-d0bf4b95.md) | peak memory MiB | 1078.64 | 1319.67 | +22% | Worse |
+| [prompt-shaper](operators/prompt-shaper-795265fe.md) | peak memory MiB | 890.73 | 1082.17 | +21% | Worse |
+| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 83.37 | 41.53 | -50% | Better |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 147.72 | 96.52 | -35% | Better |
+
+#### 0.1.123
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | FPS | 51.97 | 37.85 | -27% | Worse |
+| [text](operators/text-1e1d0f25.md) | memory MiB | 1179.64 | 1473.67 | +25% | Worse |
+| [osc-out](operators/osc-out-49a9e9e2.md) | peak memory MiB | 800.39 | 988.83 | +24% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 160.94 | 197.21 | +23% | Worse |
+| [table](operators/table-3eb9810d.md) | memory MiB | 797.11 | 960.19 | +20% | Worse |
+| [table](operators/table-3eb9810d.md) | peak memory MiB | 814.00 | 979.87 | +20% | Worse |
+
+#### 0.1.118
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [comparator](operators/comparator-f3ffe11e.md) | peak memory MiB | 847.61 | 1129.25 | +33% | Worse |
+| [value](operators/value-a0b7821a.md) | memory MiB | 835.06 | 1092.61 | +31% | Worse |
+| [value](operators/value-a0b7821a.md) | peak memory MiB | 1074.37 | 1362.45 | +27% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 781.75 | 975.36 | +25% | Worse |
+| [number-text](operators/number-text-37b8aae7.md) | peak memory MiB | 849.98 | 1057.67 | +24% | Worse |
+| [number-text](operators/number-text-37b8aae7.md) | memory MiB | 829.80 | 1026.17 | +24% | Worse |
+| [comparator](operators/comparator-f3ffe11e.md) | memory MiB | 833.01 | 1010.08 | +21% | Worse |
+
+#### 0.1.116
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [audio-input](operators/audio-input-e67419db.md) | CPU % | 37.85 | 69.70 | +84% | Worse |
+| [shader](operators/shader-8d2155f4.md) | FPS | 28.99 | 10.55 | -64% | Worse |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | CPU % | 84.56 | 124.45 | +47% | Worse |
+| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 85.45 | 124.82 | +46% | Worse |
+| [granular](operators/granular-5ec7f7c5.md) | CPU % | 84.80 | 123.07 | +45% | Worse |
+| [shader](operators/shader-8d2155f4.md) | CPU % | 166.34 | 214.84 | +29% | Worse |
+| [video-input](operators/video-input-c2206e74.md) | memory MiB | 1600.34 | 1212.27 | -24% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 69.77 | 53.18 | -24% | Better |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | memory MiB | 1539.36 | 1174.86 | -24% | Better |
+| [shader](operators/shader-8d2155f4.md) | peak memory MiB | 1632.81 | 1280.33 | -22% | Better |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | peak memory MiB | 1573.45 | 1236.78 | -21% | Better |
+| [granular](operators/granular-5ec7f7c5.md) | memory MiB | 1624.39 | 1290.16 | -21% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | peak memory MiB | 1255.03 | 1001.48 | -20% | Better |
+
+## All reports
+
+| Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
-| [0.1.134](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.134-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 65 accepted | [Report](reports/0.1.134/win32-x64.md) |
-| [0.1.133](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.133) | darwin/arm64 | Apple M4 Pro | 31 | 79 accepted | [Report](reports/0.1.133/darwin-arm64.md) |
-| [0.1.132](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.132-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 74 accepted | [Report](reports/0.1.132/win32-x64.md) |
-| [0.1.131](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.131) | darwin/arm64 | Apple M4 Pro | 31 | 56 accepted | [Report](reports/0.1.131/darwin-arm64.md) |
-| [0.1.130](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.130-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 52 accepted | [Report](reports/0.1.130/win32-x64.md) |
-| [0.1.129](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.129) | darwin/arm64 | Apple M4 Pro | 31 | 98 accepted | [Report](reports/0.1.129/darwin-arm64.md) |
-| [0.1.128](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.128-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 42 accepted | [Report](reports/0.1.128/win32-x64.md) |
-| [0.1.127](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.127) | darwin/arm64 | Apple M4 Pro | 31 | 23 accepted | [Report](reports/0.1.127/darwin-arm64.md) |
-| [0.1.125](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.125) | darwin/arm64 | Apple M4 Pro | 29 | 71 accepted | [Report](reports/0.1.125/darwin-arm64.md) |
-| [0.1.124](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.124-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 29 | 61 accepted | [Report](reports/0.1.124/win32-x64.md) |
-| [0.1.123](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.123) | darwin/arm64 | Apple M4 Pro | 29 | 72 accepted | [Report](reports/0.1.123/darwin-arm64.md) |
-| [0.1.121](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.121-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 29 | 47 accepted | [Report](reports/0.1.121/win32-x64.md) |
-| [0.1.118](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.118) | darwin/arm64 | Apple M4 Pro | 29 | 74 accepted | [Report](reports/0.1.118/darwin-arm64.md) |
-| [0.1.117](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.117-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 28 | 78 accepted | [Report](reports/0.1.117/win32-x64.md) |
-| [0.1.116](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.116) | darwin/arm64 | Apple M4 Pro | 28 | 30 accepted | [Report](reports/0.1.116/darwin-arm64.md) |
+| [0.1.134](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.134-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 65 | [Report](reports/0.1.134/win32-x64.md) |
+| [0.1.133](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.133) | darwin/arm64 | Apple M4 Pro | 31 | 79 | [Report](reports/0.1.133/darwin-arm64.md) |
+| [0.1.132](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.132-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 74 | [Report](reports/0.1.132/win32-x64.md) |
+| [0.1.131](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.131) | darwin/arm64 | Apple M4 Pro | 31 | 56 | [Report](reports/0.1.131/darwin-arm64.md) |
+| [0.1.130](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.130-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 52 | [Report](reports/0.1.130/win32-x64.md) |
+| [0.1.129](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.129) | darwin/arm64 | Apple M4 Pro | 31 | 98 | [Report](reports/0.1.129/darwin-arm64.md) |
+| [0.1.128](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.128-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 42 | [Report](reports/0.1.128/win32-x64.md) |
+| [0.1.127](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.127) | darwin/arm64 | Apple M4 Pro | 31 | 23 | [Report](reports/0.1.127/darwin-arm64.md) |
+| [0.1.125](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.125) | darwin/arm64 | Apple M4 Pro | 29 | 71 | [Report](reports/0.1.125/darwin-arm64.md) |
+| [0.1.124](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.124-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 29 | 61 | [Report](reports/0.1.124/win32-x64.md) |
+| [0.1.123](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.123) | darwin/arm64 | Apple M4 Pro | 29 | 72 | [Report](reports/0.1.123/darwin-arm64.md) |
+| [0.1.121](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.121-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 29 | 47 | [Report](reports/0.1.121/win32-x64.md) |
+| [0.1.118](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.118) | darwin/arm64 | Apple M4 Pro | 29 | 74 | [Report](reports/0.1.118/darwin-arm64.md) |
+| [0.1.117](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.117-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 28 | 78 | [Report](reports/0.1.117/win32-x64.md) |
+| [0.1.116](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.116) | darwin/arm64 | Apple M4 Pro | 28 | 30 | [Report](reports/0.1.116/darwin-arm64.md) |
 | [0.1.115](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.115-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 28 | 0 | [Report](reports/0.1.115/win32-x64.md) |
-| [0.1.114](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.114) | darwin/arm64 | Apple M4 Pro | 28 | 89 accepted | [Report](reports/0.1.114/darwin-arm64.md) |
-| [0.1.110](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.110) | darwin/arm64 | Apple M4 Pro | 28 | 50 accepted | [Report](reports/0.1.110/darwin-arm64.md) |
+| [0.1.114](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.114) | darwin/arm64 | Apple M4 Pro | 28 | 89 | [Report](reports/0.1.114/darwin-arm64.md) |
+| [0.1.110](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.110) | darwin/arm64 | Apple M4 Pro | 28 | 50 | [Report](reports/0.1.110/darwin-arm64.md) |
 | [0.1.105](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.105) | darwin/arm64 | Apple M4 Pro | 28 | 0 | [Report](reports/0.1.105/darwin-arm64.md) |
+
+¹ Every measurement lower than in the previous release, however small. Most are ordinary variation between runs.
 
 ## Operator history
 
@@ -58,4 +214,4 @@ Measured release results, updated by the mandatory release gate. Intel Mac quali
 - [video-laser](operators/video-laser-433d538c.md)
 - [waveform](operators/waveform-fe418118.md)
 
-CPU, GPU, capture dimensions and workload hashes accompany the results. Compare only the same benchmark environment. New operators gain a baseline after their first published release.
+CPU, GPU, capture dimensions and workload hashes accompany the results. Compare only the same benchmark environment. Intel Mac qualification is currently deferred.
