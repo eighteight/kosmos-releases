@@ -2,6 +2,10 @@
 
 [All releases](../README.md)
 
+![stream-diffusion in each release](../charts/operators/stream-diffusion-91d1c375.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [0.1.134](../reports/0.1.134/win32-x64.md) | win32/x64 | 20.00 | — | 956.66 | 7378.23 | 7508.58 | 4418f3f5d513 | Full operator |

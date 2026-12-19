@@ -2,6 +2,10 @@
 
 [All releases](../README.md)
 
+![text-in in each release](../charts/operators/text-in-d0bf4b95.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [0.1.134](../reports/0.1.134/win32-x64.md) | win32/x64 | 60.73 | — | 7.79 | 1166.27 | 1501.56 | ee68d67aaf74 | Full operator |

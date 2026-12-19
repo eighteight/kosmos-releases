@@ -2,6 +2,10 @@
 
 [All releases](../README.md)
 
+![audio-input in each release](../charts/operators/audio-input-e67419db.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [0.1.134](../reports/0.1.134/win32-x64.md) | win32/x64 | 59.99 | — | 59.16 | 1435.84 | 1549.64 | cd4cc629a4e5 | Full operator |

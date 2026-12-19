@@ -2,6 +2,10 @@
 
 [All releases](../README.md)
 
+![slow-motion in each release](../charts/operators/slow-motion-05557280.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [0.1.134](../reports/0.1.134/win32-x64.md) | win32/x64 | 15.83 | — | 205.77 | 2268.54 | 2338.48 | 2d64826ac305 | Full operator |

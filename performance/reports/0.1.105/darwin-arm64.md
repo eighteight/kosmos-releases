@@ -6,6 +6,8 @@ CPU: Apple M4 Pro (14 cores). GPU: Apple M4 Pro. RAM: 24.00 GiB. OS: 27.2.0.
 
 15 samples per operator, 5000 ms warmup. Compared with no earlier release. Performance decreases: 0.
 
+![Each operator's FPS, CPU and peak memory](../../charts/reports/0.1.105/darwin-arm64.svg)
+
 | Operator | FPS | Camera FPS | CPU %¹ | Memory MiB | Peak MiB | Coverage | Change |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | movie | 55.99 | — | 72.08 | 1285.92 | 1311.84 | Full operator | New — no baseline |
@@ -38,3 +40,4 @@ CPU: Apple M4 Pro (14 cores). GPU: Apple M4 Pro. RAM: 24.00 GiB. OS: 27.2.0.
 | stream-diffusion | 54.81 | — | 90.66 | 5512.89 | 5567.41 | Full operator | New — no baseline |
 
 ¹ CPU 100% means one busy core. Memory is application-process-group physical footprint. FPS counts display draws or completed beat evaluations; camera capture FPS is separate. Measurements from different hardware/workloads are not directly comparable.
+

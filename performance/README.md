@@ -2,6 +2,10 @@
 
 Measured on every release by the release E2E check, which runs each operator in the packaged app. Results are recorded automatically; a slower result does not stop a release. Each release also carries readable and JSON performance assets.
 
+![Median FPS, CPU, memory and peak memory in each release](charts/overview.svg)
+
+A line breaks where the computer or the baseline changed. The two platforms are different computers; compare each with itself.
+
 A change is listed as notable when it is more than 5% outside the range of the last 5 comparable releases (at least 3) and at least 20% away from their median. Small differences are ordinary variation between runs. Comparable means the same computer and the same operator workload.
 
 ## Windows x64
@@ -18,6 +22,10 @@ Median over the 28 operators measured in every release.
 | [0.1.121](reports/0.1.121/win32-x64.md) | 56.98 | 74.65 | 1388.71 | 1476.54 | — | — | New: texture-share |
 | [0.1.117](reports/0.1.117/win32-x64.md) | 56.39 | 108.72 | 1420.25 | 1511.99 | — | — |  |
 | [0.1.115](reports/0.1.115/win32-x64.md) | 58.84 | 62.85 | 1413.95 | 1541.37 | — | — |  |
+
+### Latest release on Windows x64
+
+![Each operator's FPS, CPU and peak memory in 0.1.134, beside its usual value](charts/reports/0.1.134/win32-x64.svg)
 
 ### Notable changes on Windows x64
 
@@ -80,6 +88,10 @@ Median over the 28 operators measured in every release.
 | [0.1.114](reports/0.1.114/darwin-arm64.md) | 57.86 | 58.32 | 1279.49 | 1344.55 | — | — |  |
 | [0.1.110](reports/0.1.110/darwin-arm64.md) | 57.95 | 69.59 | 1221.79 | 1280.47 | — | — |  |
 | [0.1.105](reports/0.1.105/darwin-arm64.md) | 57.99 | 45.63 | 1347.41 | 1377.92 | — | — |  |
+
+### Latest release on macOS arm64
+
+![Each operator's FPS, CPU and peak memory in 0.1.133, beside its usual value](charts/reports/0.1.133/darwin-arm64.svg)
 
 ### Notable changes on macOS arm64
 

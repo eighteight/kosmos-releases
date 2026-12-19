@@ -6,6 +6,8 @@ CPU: Apple M4 Pro (14 cores). GPU: Apple M4 Pro. RAM: 24.00 GiB. OS: 27.2.0.
 
 15 samples per operator, 5000 ms warmup. Compared with 0.1.118. Performance decreases: 72 (explicitly accepted for this release).
 
+![Each operator's FPS, CPU and peak memory](../../charts/reports/0.1.123/darwin-arm64.svg)
+
 | Operator | FPS | Camera FPS | CPU %¹ | Memory MiB | Peak MiB | Coverage | Change |
 | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | movie | 56.43 | — | 68.69 | 1498.16 | 1578.92 | Full operator | memoryBytes: 1569438888.00 → 1570929688.00 (0.09%); peakMemoryBytes: 1618410592.00 → 1655618632.00 (2.30%) |

@@ -2,6 +2,10 @@
 
 [All releases](../README.md)
 
+![motion-blur in each release](../charts/operators/motion-blur-e33abaaa.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [0.1.134](../reports/0.1.134/win32-x64.md) | win32/x64 | 14.19 | — | 276.69 | 1740.21 | 1787.55 | 6952080b1c9b | Full operator |

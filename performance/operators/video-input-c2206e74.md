@@ -2,6 +2,10 @@
 
 [All releases](../README.md)
 
+![video-input in each release](../charts/operators/video-input-c2206e74.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [0.1.134](../reports/0.1.134/win32-x64.md) | win32/x64 | 46.92 | 7.61 | 171.68 | 1477.86 | 1528.26 | b2f6c2f23a6c | Full operator |

@@ -2,6 +2,10 @@
 
 [All releases](../README.md)
 
+![waveform in each release](../charts/operators/waveform-fe418118.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [0.1.134](../reports/0.1.134/win32-x64.md) | win32/x64 | 55.97 | — | 313.95 | 1590.93 | 1750.30 | ac1245ad773e | Full operator |

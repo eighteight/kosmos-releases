@@ -2,6 +2,10 @@
 
 [All releases](../README.md)
 
+![laser-output in each release](../charts/operators/laser-output-da33d1f1.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [0.1.134](../reports/0.1.134/win32-x64.md) | win32/x64 | 54.98 | — | 86.12 | 1488.80 | 1583.58 | ac85687e08d6 | GPU preview; Helios unavailable |

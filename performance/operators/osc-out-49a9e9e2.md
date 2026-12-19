@@ -2,6 +2,10 @@
 
 [All releases](../README.md)
 
+![osc-out in each release](../charts/operators/osc-out-49a9e9e2.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | [0.1.134](../reports/0.1.134/win32-x64.md) | win32/x64 | 60.78 | — | 9.00 | 1125.69 | 1175.00 | fc60716136da | Full operator |
