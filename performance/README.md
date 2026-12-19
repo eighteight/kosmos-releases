@@ -8,75 +8,13 @@ A line breaks where the computer or the baseline changed. The two platforms are 
 
 A change is listed as notable when it is more than 5% outside the range of the last 5 comparable releases (at least 3) and at least 20% away from their median. Small differences are ordinary variation between runs. Comparable means the same computer and the same operator workload.
 
-## Windows x64
-
-Median over the 28 operators measured in every release.
-
-| Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [0.1.134](reports/0.1.134/win32-x64.md) | 58.35 | 102.51 | 1443.11 | 1566.61 | 2 | 0 |  |
-| [0.1.132](reports/0.1.132/win32-x64.md) | 57.90 | 106.78 | 1332.99 | 1562.13 | 9 | 0 |  |
-| [0.1.130](reports/0.1.130/win32-x64.md) | 57.75 | 72.55 | 1371.54 | 1453.26 | 0 | 2 |  |
-| [0.1.128](reports/0.1.128/win32-x64.md) | 58.73 | 101.98 | 1362.47 | 1433.92 | 1 | 1 | New: slit-scan, feedback |
-| [0.1.124](reports/0.1.124/win32-x64.md) | 57.79 | 103.69 | 1417.47 | 1488.11 | 2 | 0 |  |
-| [0.1.121](reports/0.1.121/win32-x64.md) | 56.98 | 74.65 | 1388.71 | 1476.54 | — | — | New: texture-share |
-| [0.1.117](reports/0.1.117/win32-x64.md) | 56.39 | 108.72 | 1420.25 | 1511.99 | — | — |  |
-| [0.1.115](reports/0.1.115/win32-x64.md) | 58.84 | 62.85 | 1413.95 | 1541.37 | — | — |  |
-
-### Latest release on Windows x64
-
-![Each operator's FPS, CPU and peak memory in 0.1.134, beside its usual value](charts/reports/0.1.134/win32-x64.svg)
-
-### Notable changes on Windows x64
-
-#### 0.1.134
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [key-trigger](operators/key-trigger-4284e1a8.md) | peak memory MiB | 1394.82 | 2398.19 | +72% | Worse |
-| [speech-to-text](operators/speech-to-text-e45d2968.md) | peak memory MiB | 2207.64 | 3562.59 | +61% | Worse |
-
-#### 0.1.132
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [table](operators/table-3eb9810d.md) | peak memory MiB | 1098.27 | 2371.51 | +116% | Worse |
-| [osc-out](operators/osc-out-49a9e9e2.md) | peak memory MiB | 1105.93 | 2355.15 | +113% | Worse |
-| [number-text](operators/number-text-37b8aae7.md) | peak memory MiB | 1152.84 | 2400.94 | +108% | Worse |
-| [audio-output](operators/audio-output-ac0c86e8.md) | peak memory MiB | 1463.13 | 2916.27 | +99% | Worse |
-| [text-in](operators/text-in-d0bf4b95.md) | peak memory MiB | 1456.58 | 2445.13 | +68% | Worse |
-| [waveform](operators/waveform-fe418118.md) | peak memory MiB | 1535.24 | 2575.44 | +68% | Worse |
-| [granular](operators/granular-5ec7f7c5.md) | peak memory MiB | 1804.75 | 2992.86 | +66% | Worse |
-| [osc-in](operators/osc-in-67f38174.md) | peak memory MiB | 1105.46 | 1486.73 | +34% | Worse |
-| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 1074.78 | 1319.88 | +23% | Worse |
-
-#### 0.1.130
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 1550.20 | 941.01 | -39% | Better |
-| [waveform](operators/waveform-fe418118.md) | peak memory MiB | 1635.61 | 1304.75 | -20% | Better |
-
-#### 0.1.128
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [video-laser](operators/video-laser-433d538c.md) | FPS | 16.99 | 11.96 | -30% | Worse |
-| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 192.15 | 119.85 | -38% | Better |
-
-#### 0.1.124
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [osc-in](operators/osc-in-67f38174.md) | CPU % | 14.07 | 261.05 | +1756% | Worse |
-| [shader](operators/shader-8d2155f4.md) | peak memory MiB | 1591.99 | 3000.68 | +88% | Worse |
-
 ## macOS arm64
 
 Median over the 28 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.135](reports/0.1.135/darwin-arm64.md) | 55.95 | 48.85 | 1467.25 | 1523.36 | 0 | 0 |  |
 | [0.1.133](reports/0.1.133/darwin-arm64.md) | 55.98 | 48.65 | 1472.73 | 1532.75 | 0 | 0 |  |
 | [0.1.131](reports/0.1.131/darwin-arm64.md) | 57.42 | 47.93 | 1462.29 | 1534.38 | 0 | 0 |  |
 | [0.1.129](reports/0.1.129/darwin-arm64.md) | 55.92 | 46.02 | 1483.85 | 1544.34 | 1 | 1 |  |
@@ -91,7 +29,7 @@ Median over the 28 operators measured in every release.
 
 ### Latest release on macOS arm64
 
-![Each operator's FPS, CPU and peak memory in 0.1.133, beside its usual value](charts/reports/0.1.133/darwin-arm64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.135, beside its usual value](charts/reports/0.1.135/darwin-arm64.svg)
 
 ### Notable changes on macOS arm64
 
@@ -166,10 +104,74 @@ Median over the 28 operators measured in every release.
 | [granular](operators/granular-5ec7f7c5.md) | memory MiB | 1624.39 | 1290.16 | -21% | Better |
 | [media:audio](operators/media-audio-b1ac70dd.md) | peak memory MiB | 1255.03 | 1001.48 | -20% | Better |
 
+## Windows x64
+
+Median over the 28 operators measured in every release.
+
+| Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.134](reports/0.1.134/win32-x64.md) | 58.35 | 102.51 | 1443.11 | 1566.61 | 2 | 0 |  |
+| [0.1.132](reports/0.1.132/win32-x64.md) | 57.90 | 106.78 | 1332.99 | 1562.13 | 9 | 0 |  |
+| [0.1.130](reports/0.1.130/win32-x64.md) | 57.75 | 72.55 | 1371.54 | 1453.26 | 0 | 2 |  |
+| [0.1.128](reports/0.1.128/win32-x64.md) | 58.73 | 101.98 | 1362.47 | 1433.92 | 1 | 1 | New: slit-scan, feedback |
+| [0.1.124](reports/0.1.124/win32-x64.md) | 57.79 | 103.69 | 1417.47 | 1488.11 | 2 | 0 |  |
+| [0.1.121](reports/0.1.121/win32-x64.md) | 56.98 | 74.65 | 1388.71 | 1476.54 | — | — | New: texture-share |
+| [0.1.117](reports/0.1.117/win32-x64.md) | 56.39 | 108.72 | 1420.25 | 1511.99 | — | — |  |
+| [0.1.115](reports/0.1.115/win32-x64.md) | 58.84 | 62.85 | 1413.95 | 1541.37 | — | — |  |
+
+### Latest release on Windows x64
+
+![Each operator's FPS, CPU and peak memory in 0.1.134, beside its usual value](charts/reports/0.1.134/win32-x64.svg)
+
+### Notable changes on Windows x64
+
+#### 0.1.134
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [key-trigger](operators/key-trigger-4284e1a8.md) | peak memory MiB | 1394.82 | 2398.19 | +72% | Worse |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | peak memory MiB | 2207.64 | 3562.59 | +61% | Worse |
+
+#### 0.1.132
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [table](operators/table-3eb9810d.md) | peak memory MiB | 1098.27 | 2371.51 | +116% | Worse |
+| [osc-out](operators/osc-out-49a9e9e2.md) | peak memory MiB | 1105.93 | 2355.15 | +113% | Worse |
+| [number-text](operators/number-text-37b8aae7.md) | peak memory MiB | 1152.84 | 2400.94 | +108% | Worse |
+| [audio-output](operators/audio-output-ac0c86e8.md) | peak memory MiB | 1463.13 | 2916.27 | +99% | Worse |
+| [text-in](operators/text-in-d0bf4b95.md) | peak memory MiB | 1456.58 | 2445.13 | +68% | Worse |
+| [waveform](operators/waveform-fe418118.md) | peak memory MiB | 1535.24 | 2575.44 | +68% | Worse |
+| [granular](operators/granular-5ec7f7c5.md) | peak memory MiB | 1804.75 | 2992.86 | +66% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | peak memory MiB | 1105.46 | 1486.73 | +34% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 1074.78 | 1319.88 | +23% | Worse |
+
+#### 0.1.130
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 1550.20 | 941.01 | -39% | Better |
+| [waveform](operators/waveform-fe418118.md) | peak memory MiB | 1635.61 | 1304.75 | -20% | Better |
+
+#### 0.1.128
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [video-laser](operators/video-laser-433d538c.md) | FPS | 16.99 | 11.96 | -30% | Worse |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 192.15 | 119.85 | -38% | Better |
+
+#### 0.1.124
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [osc-in](operators/osc-in-67f38174.md) | CPU % | 14.07 | 261.05 | +1756% | Worse |
+| [shader](operators/shader-8d2155f4.md) | peak memory MiB | 1591.99 | 3000.68 | +88% | Worse |
+
 ## All reports
 
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.135](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.135) | darwin/arm64 | Apple M4 Pro | 31 | 64 | [Report](reports/0.1.135/darwin-arm64.md) |
 | [0.1.134](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.134-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 65 | [Report](reports/0.1.134/win32-x64.md) |
 | [0.1.133](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.133) | darwin/arm64 | Apple M4 Pro | 31 | 79 | [Report](reports/0.1.133/darwin-arm64.md) |
 | [0.1.132](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.132-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 74 | [Report](reports/0.1.132/win32-x64.md) |
