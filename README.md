@@ -63,7 +63,7 @@ Example shows are under **File ▸ Open Example…**. Together they demonstrate 
 | Rocket Science Demo | Movie, sound, GPU black-hole shader and camera | Space |
 | After Reich | Tables, text and OSC chords for phones running Augmented Theatre | Space |
 | Media Handovers | Picture, movie, Audio Player, Audio Output and Waveform | Space starts the movie; movie end starts the sound; audio end returns to the picture. Space also advances manually. |
-| Time Laboratory | Granular, Motion Blur and Slow Motion on moving GPU shapes | Space |
+| Time Laboratory | Granular, Motion Blur, Feedback, Levels, Curves, Slow Motion and Hue/Saturation on moving GPU shapes | Space |
 | Numbers and Tables | Value Curve, Value, Comparator, Number to Text, Table and Text | Space |
 | OSC Loopback | Send an animated value to OSC In inside the same Beat, over localhost, and display the received number | Single Beat; Space sends an extra packet |
 | Lines and Lasers | Contours, Vectorizer and Laser Output, with GPU preview when no controller is connected | Space |
@@ -161,9 +161,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
