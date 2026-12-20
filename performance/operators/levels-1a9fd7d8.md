@@ -8,6 +8,7 @@ A line breaks where the workload, computer or baseline changed, since the values
 
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.139](../reports/0.1.139/win32-x64.md) | win32/x64 | 17.27 | — | 208.05 | 1579.33 | 1666.86 | 6a3bf0191af0 | Full operator |
 | [0.1.137](../reports/0.1.137/darwin-arm64.md) | darwin/arm64 | 50.93 | — | 81.19 | 1509.81 | 1560.66 | 6a3bf0191af0 | Full operator |
 
 Hardware details are in each release report. CPU 100% means one busy core.
