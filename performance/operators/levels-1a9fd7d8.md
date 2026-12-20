@@ -1,0 +1,13 @@
+# levels performance history
+
+[All releases](../README.md)
+
+![levels in each release](../charts/operators/levels-1a9fd7d8.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.137](../reports/0.1.137/darwin-arm64.md) | darwin/arm64 | 50.93 | — | 81.19 | 1509.81 | 1560.66 | 6a3bf0191af0 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.
