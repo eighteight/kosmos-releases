@@ -54,7 +54,7 @@ To see your licence later, or to replace it with a new one, choose **Help ▸ Ko
 
 ## First steps
 
-Kosmos reopens the last show you worked on, with **Show Graph** in front and **Media Navigator** on the left. On a new installation, or if the previous show cannot be restored, it opens **Rocket Science Demo**. Open **Operator Designer** from the top bar when needed. The demo has four beats: **Movie**, **Audio**, **GLSL** (a space shader) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your computer, which takes a few seconds. Press **Run**, then **Space** for the next beat. In the Camera beat, choose your camera in the Video Input node's **Source**.
+Kosmos reopens the last show you worked on, with **Show Graph** in front and **Media Navigator** on the left. On a new installation, or if the previous show cannot be restored, it opens **Rocket Science Demo**. Open **Operator Designer** from the top bar when needed. The demo has four beats: **Movie**, **Audio**, **GLSL** (a space shader) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your computer, which takes a few seconds. Press **Run**, then **Space** for the next beat. In the Camera beat, choose your camera in the Image Input node's **Source**.
 
 Example shows are under **File ▸ Open Example…**. Together they demonstrate every standard operator with connected, runnable graphs. Open a Beat to read its setup notes.
 
@@ -68,7 +68,7 @@ Example shows are under **File ▸ Open Example…**. Together they demonstrate 
 | OSC Loopback | Send an animated value to OSC In inside the same Beat, over localhost, and display the received number | Single Beat; Space sends an extra packet |
 | Lines and Lasers | Contours, Vectorizer and Laser Output, with GPU preview when no controller is connected | Space |
 | Live Captions | Microphone into Waveform and Speech to Text, layered with captions | Single Beat; choose a microphone and complete the speech model download |
-| Generative Stage | Text In and Prompt Shaper into StreamDiffusion; camera transformation in the second Beat | Space; complete model setup and choose a camera for the second Beat |
+| Generative Stage | Text In and Prompt Shaper into Stream Diffusion; camera transformation in the second Beat | Space; complete model setup and choose a camera for the second Beat |
 
 Every multi-Beat example has an event wired to **Beat Output.ready** and a **Next when Ready** connection to the next Beat, including the final return. The new media example reuses the demo's generated movie and sound; its Picture uses the bundled Kosmos image. The OSC loopback needs no external sender or receiver. Laser emission keeps its normal confirmation, and generative examples use the normal model setup and licence prompts.
 
@@ -77,10 +77,10 @@ An example opens unsaved until you save it. Choosing an example that is already 
 Edit shared table data by expanding **Edit table** inside a Table operator in **Beat Graph**. There is no separate Tables view. Other operators move aside as an editor expands and readjust when it closes. **View ▸ Media Navigator** shows or hides the media sidebar.
 
 - **Movies:** HAP is the best choice for clips you scrub or trim. On a Mac, ProRes plays through macOS's own decoder; Kosmos for Windows does not play ProRes, so convert such clips to HAP. H.264 plays, but scrubbing it is slow.
-- **Cameras:** on a Mac, the first time a Video Input uses a camera, macOS asks whether *Kosmos Hardware* may use it. If you said no, allow it in System Settings ▸ Privacy & Security ▸ Camera, then choose **Check Camera Access** on the node. On Windows, if no camera appears, check that Settings ▸ Privacy & security ▸ Camera lets desktop apps use the camera.
-- **NDI®:** works on Mac and Windows without installing anything, because Kosmos includes the NDI runtime. To use a different NDI runtime, point **Locate Backend** on the Video Input node at its `libndi.dylib` (Mac) or `Processing.NDI.Lib.x64.dll` (Windows). More about NDI, and NDI's free tools, at [ndi.video](https://ndi.video/).
+- **Cameras:** on a Mac, the first time an Image Input uses a camera, macOS asks whether *Kosmos Hardware* may use it. If you said no, allow it in System Settings ▸ Privacy & Security ▸ Camera, then choose **Check Camera Access** on the node. On Windows, if no camera appears, check that Settings ▸ Privacy & security ▸ Camera lets desktop apps use the camera.
+- **NDI®:** works on Mac and Windows without installing anything, because Kosmos includes the NDI runtime. To use a different NDI runtime, point **Locate Backend** on the Image Input node at its `libndi.dylib` (Mac) or `Processing.NDI.Lib.x64.dll` (Windows). More about NDI, and NDI's free tools, at [ndi.video](https://ndi.video/).
 - **Syphon (Mac):** works without installing anything, because Kosmos includes the Syphon framework; it receives from any app that publishes a Syphon server. To use a different Syphon.framework, point **Locate Backend** at it.
-- **Spout (Windows):** works without installing anything, because Kosmos includes the Spout2 SDK; choose **Spout** as the Video Input node's **Provider** and it receives from any app that sends a Spout sender.
+- **Spout (Windows):** works without installing anything, because Kosmos includes the Spout2 SDK; choose **Spout** as the Image Input node's **Provider** and it receives from any app that sends a Spout sender.
 
 On a Mac, some features need Apple's developer tools. To install them, open Terminal and run:
 
@@ -161,9 +161,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
