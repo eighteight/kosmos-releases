@@ -14,6 +14,7 @@ Median over the 28 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.141](reports/0.1.141/win32-x64.md) | 56.74 | 103.91 | 1437.77 | 1607.14 | 5 | 1 |  |
 | [0.1.139](reports/0.1.139/win32-x64.md) | 58.36 | 102.92 | 1440.50 | 1538.22 | 0 | 0 | New: gaussian-blur, levels, curves, hue-saturation; Workload changed: display |
 | [0.1.136](reports/0.1.136/win32-x64.md) | 56.81 | 109.60 | 1450.59 | 1548.65 | 3 | 0 |  |
 | [0.1.134](reports/0.1.134/win32-x64.md) | 58.35 | 102.51 | 1443.11 | 1566.61 | 2 | 0 |  |
@@ -27,9 +28,20 @@ Median over the 28 operators measured in every release.
 
 ### Latest release on Windows x64
 
-![Each operator's FPS, CPU and peak memory in 0.1.139, beside its usual value](charts/reports/0.1.139/win32-x64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.141, beside its usual value](charts/reports/0.1.141/win32-x64.svg)
 
 ### Notable changes on Windows x64
+
+#### 0.1.141
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [video-input](operators/video-input-c2206e74.md) | CPU % | 177.25 | 378.49 | +114% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | FPS | 23.77 | 13.91 | -41% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | peak memory MiB | 1201.78 | 1611.94 | +34% | Worse |
+| [audio-input](operators/audio-input-e67419db.md) | CPU % | 59.16 | 73.49 | +24% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 1144.71 | 1421.88 | +24% | Worse |
+| [video-input](operators/video-input-c2206e74.md) | camera FPS | 7.62 | 10.03 | +32% | Better |
 
 #### 0.1.136
 
@@ -182,6 +194,7 @@ Median over the 28 operators measured in every release.
 
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.141](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.141-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 35 | 61 | [Report](reports/0.1.141/win32-x64.md) |
 | [0.1.139](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.139-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 35 | 0 | [Report](reports/0.1.139/win32-x64.md) |
 | [0.1.137](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.137) | darwin/arm64 | Apple M4 Pro | 35 | 0 | [Report](reports/0.1.137/darwin-arm64.md) |
 | [0.1.136](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.136-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 31 | 78 | [Report](reports/0.1.136/win32-x64.md) |
