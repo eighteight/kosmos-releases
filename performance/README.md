@@ -14,6 +14,7 @@ Median over the 28 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.143](reports/0.1.143/darwin-arm64.md) | 56.46 | 47.49 | 1491.99 | 1555.06 | — | — |  |
 | [0.1.142](reports/0.1.142/darwin-arm64.md) | 57.96 | 47.66 | 1495.18 | 1558.40 | — | — |  |
 | [0.1.137](reports/0.1.137/darwin-arm64.md) | 57.96 | 45.62 | 1485.26 | 1555.63 | — | — | New baseline; New: gaussian-blur, levels, curves, hue-saturation |
 | [0.1.135](reports/0.1.135/darwin-arm64.md) | 55.95 | 48.85 | 1467.25 | 1523.36 | 0 | 0 |  |
@@ -31,7 +32,7 @@ Median over the 28 operators measured in every release.
 
 ### Latest release on macOS arm64
 
-![Each operator's FPS, CPU and peak memory in 0.1.142, beside its usual value](charts/reports/0.1.142/darwin-arm64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.143, beside its usual value](charts/reports/0.1.143/darwin-arm64.svg)
 
 ### Notable changes on macOS arm64
 
@@ -195,6 +196,7 @@ Median over the 28 operators measured in every release.
 
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.143](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.143) | darwin/arm64 | Apple M4 Pro | 35 | 58 | [Report](reports/0.1.143/darwin-arm64.md) |
 | [0.1.142](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.142) | darwin/arm64 | Apple M4 Pro | 35 | 93 | [Report](reports/0.1.142/darwin-arm64.md) |
 | [0.1.141](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.141-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 35 | 61 | [Report](reports/0.1.141/win32-x64.md) |
 | [0.1.139](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.139-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 35 | 0 | [Report](reports/0.1.139/win32-x64.md) |
