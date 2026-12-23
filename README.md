@@ -72,7 +72,7 @@ Example shows are under **File ▸ Open Example…**. Together they demonstrate 
 
 Every multi-Beat example has an event wired to **Beat Output.ready** and a **Next when Ready** connection to the next Beat, including the final return. The new media example reuses the demo's generated movie and sound; its Picture uses the bundled Kosmos image. The OSC loopback needs no external sender or receiver. Laser emission keeps its normal confirmation, and generative examples use the normal model setup and licence prompts.
 
-An example opens unsaved until you save it. Choosing an example that is already open returns to that copy. After closing it, choosing the example again opens a fresh copy as shipped; open your saved version with **File ▸ Open…** or **Open Recent**. **Save** writes to its chosen file; **Save As** chooses a separate file.
+An example opens unsaved until you save it. Choosing an example that is already open returns to that copy. After closing it, choosing the example again opens a fresh copy as shipped; open your saved version by double-clicking its file, or with **File ▸ Open…** or **Open Recent**. **Save** writes to its chosen file; **Save As** chooses a separate file.
 
 Edit shared table data by expanding **Edit table** inside a Table operator in **Beat Graph**. There is no separate Tables view. Other operators move aside as an editor expands and readjust when it closes. **View ▸ Media Navigator** shows or hides the media sidebar.
 
@@ -161,9 +161,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
