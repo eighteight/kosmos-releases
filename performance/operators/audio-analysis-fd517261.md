@@ -1,0 +1,13 @@
+# audio-analysis performance history
+
+[All releases](../README.md)
+
+![audio-analysis in each release](../charts/operators/audio-analysis-fd517261.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.148](../reports/0.1.148/darwin-arm64.md) | darwin/arm64 | 55.97 | — | 26.08 | 1176.60 | 1194.95 | 24907f665485 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.

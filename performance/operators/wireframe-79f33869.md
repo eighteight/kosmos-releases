@@ -1,0 +1,13 @@
+# wireframe performance history
+
+[All releases](../README.md)
+
+![wireframe in each release](../charts/operators/wireframe-79f33869.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.148](../reports/0.1.148/darwin-arm64.md) | darwin/arm64 | 55.95 | — | 44.66 | 1534.74 | 1595.27 | d9446fa153a8 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.

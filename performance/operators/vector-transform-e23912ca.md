@@ -1,0 +1,13 @@
+# vector-transform performance history
+
+[All releases](../README.md)
+
+![vector-transform in each release](../charts/operators/vector-transform-e23912ca.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.148](../reports/0.1.148/darwin-arm64.md) | darwin/arm64 | 55.68 | — | 38.82 | 1550.99 | 1623.50 | 61db8a92ee1c | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.

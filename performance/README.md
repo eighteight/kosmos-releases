@@ -14,6 +14,7 @@ Median over the 28 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.148](reports/0.1.148/darwin-arm64.md) | 55.93 | 46.09 | 1501.50 | 1557.45 | 1 | 1 | New: audio-analysis, vector-shapes, model-player, wireframe, vector-transform, vector-image |
 | [0.1.145](reports/0.1.145/darwin-arm64.md) | 57.95 | 64.32 | 1313.35 | 1365.52 | 7 | 7 |  |
 | [0.1.143](reports/0.1.143/darwin-arm64.md) | 56.46 | 47.49 | 1491.99 | 1555.06 | — | — |  |
 | [0.1.142](reports/0.1.142/darwin-arm64.md) | 57.96 | 47.66 | 1495.18 | 1558.40 | — | — |  |
@@ -33,9 +34,16 @@ Median over the 28 operators measured in every release.
 
 ### Latest release on macOS arm64
 
-![Each operator's FPS, CPU and peak memory in 0.1.145, beside its usual value](charts/reports/0.1.145/darwin-arm64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.148, beside its usual value](charts/reports/0.1.148/darwin-arm64.svg)
 
 ### Notable changes on macOS arm64
+
+#### 0.1.148
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [video-input](operators/video-input-c2206e74.md) | camera FPS | 30.15 | 16.50 | -45% | Worse |
+| [waveform](operators/waveform-fe418118.md) | CPU % | 68.85 | 48.53 | -30% | Better |
 
 #### 0.1.145
 
@@ -225,6 +233,7 @@ Median over the 28 operators measured in every release.
 
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.148](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.148) | darwin/arm64 | Apple M4 Pro | 41 | 114 | [Report](reports/0.1.148/darwin-arm64.md) |
 | [0.1.145](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.145) | darwin/arm64 | Apple M4 Pro | 35 | 57 | [Report](reports/0.1.145/darwin-arm64.md) |
 | [0.1.145](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.145-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 35 | 77 | [Report](reports/0.1.145/win32-x64.md) |
 | [0.1.144](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.144-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 35 | 74 | [Report](reports/0.1.144/win32-x64.md) |
@@ -259,6 +268,7 @@ Median over the 28 operators measured in every release.
 
 ## Operator history
 
+- [audio-analysis](operators/audio-analysis-fd517261.md)
 - [audio-input](operators/audio-input-e67419db.md)
 - [audio-output](operators/audio-output-ac0c86e8.md)
 - [comparator](operators/comparator-f3ffe11e.md)
@@ -274,6 +284,7 @@ Median over the 28 operators measured in every release.
 - [levels](operators/levels-1a9fd7d8.md)
 - [media:audio](operators/media-audio-b1ac70dd.md)
 - [media:picture](operators/media-picture-729c3588.md)
+- [model-player](operators/model-player-dcfac43a.md)
 - [motion-blur](operators/motion-blur-e33abaaa.md)
 - [movie](operators/movie-624789dd.md)
 - [number-text](operators/number-text-37b8aae7.md)
@@ -291,8 +302,12 @@ Median over the 28 operators measured in every release.
 - [texture-share](operators/texture-share-ed1acba9.md)
 - [value](operators/value-a0b7821a.md)
 - [value-curve](operators/value-curve-a3b4ed3b.md)
+- [vector-image](operators/vector-image-117aafee.md)
+- [vector-shapes](operators/vector-shapes-a7c86c57.md)
+- [vector-transform](operators/vector-transform-e23912ca.md)
 - [video-input](operators/video-input-c2206e74.md)
 - [video-laser](operators/video-laser-433d538c.md)
 - [waveform](operators/waveform-fe418118.md)
+- [wireframe](operators/wireframe-79f33869.md)
 
 CPU, GPU, capture dimensions and workload hashes accompany the results. Compare only the same benchmark environment. Intel Mac qualification is currently deferred.

@@ -1,0 +1,13 @@
+# vector-shapes performance history
+
+[All releases](../README.md)
+
+![vector-shapes in each release](../charts/operators/vector-shapes-a7c86c57.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.148](../reports/0.1.148/darwin-arm64.md) | darwin/arm64 | 56.94 | — | 39.79 | 1545.38 | 1599.64 | 214f04e905d0 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.
