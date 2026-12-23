@@ -141,6 +141,7 @@ Median over the 28 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.148](reports/0.1.148/win32-x64.md) | 57.86 | 109.13 | 1560.04 | 1642.04 | 1 | 1 | New: audio-analysis, vector-shapes, model-player, wireframe, vector-transform, vector-image |
 | [0.1.145](reports/0.1.145/win32-x64.md) | 57.76 | 105.02 | 1470.15 | 1574.96 | 0 | 0 |  |
 | [0.1.144](reports/0.1.144/win32-x64.md) | 57.92 | 108.32 | 1444.54 | 1570.66 | 2 | 0 |  |
 | [0.1.141](reports/0.1.141/win32-x64.md) | 56.74 | 103.91 | 1437.77 | 1607.14 | 5 | 1 |  |
@@ -157,9 +158,16 @@ Median over the 28 operators measured in every release.
 
 ### Latest release on Windows x64
 
-![Each operator's FPS, CPU and peak memory in 0.1.145, beside its usual value](charts/reports/0.1.145/win32-x64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.148, beside its usual value](charts/reports/0.1.148/win32-x64.svg)
 
 ### Notable changes on Windows x64
+
+#### 0.1.148
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [text-in](operators/text-in-d0bf4b95.md) | memory MiB | 1128.11 | 1403.99 | +24% | Worse |
+| [video-laser](operators/video-laser-433d538c.md) | FPS | 17.97 | 24.99 | +39% | Better |
 
 #### 0.1.144
 
@@ -234,6 +242,7 @@ Median over the 28 operators measured in every release.
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
 | [0.1.148](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.148) | darwin/arm64 | Apple M4 Pro | 41 | 114 | [Report](reports/0.1.148/darwin-arm64.md) |
+| [0.1.148](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.148-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 41 | 105 | [Report](reports/0.1.148/win32-x64.md) |
 | [0.1.145](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.145) | darwin/arm64 | Apple M4 Pro | 35 | 57 | [Report](reports/0.1.145/darwin-arm64.md) |
 | [0.1.145](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.145-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 35 | 77 | [Report](reports/0.1.145/win32-x64.md) |
 | [0.1.144](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.144-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 35 | 74 | [Report](reports/0.1.144/win32-x64.md) |
