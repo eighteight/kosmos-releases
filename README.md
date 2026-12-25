@@ -54,13 +54,13 @@ To see your licence later, or to replace it with a new one, choose **Help ▸ Ko
 
 ## First steps
 
-Kosmos reopens the last show you worked on, with **Show Graph** in front and **Media Navigator** on the left. On a new installation, or if the previous show cannot be restored, it opens **Rocket Science Demo**. Open **Operator Designer** from the top bar when needed. The demo has four beats: **Movie**, **Audio**, **GLSL** (a space shader) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your computer, which takes a few seconds. Press **Run**, then **Space** for the next beat. In the Camera beat, choose your camera in the Image Input node's **Source**.
+Kosmos reopens the last show you worked on, with **Show Graph** in front and **Media Navigator** on the left. On a new installation, or if the previous show cannot be restored, it opens **Rocket Science Demo**. Open **Operator Designer** from the top bar when needed. The demo has four beats: **Movie**, **Audio**, **GLSL** (a flight into a fractal in space colours) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your computer, which takes a few seconds. Press **Run**, then **Space** for the next beat. In the Camera beat, choose your camera in the Image Input node's **Source**.
 
 Example shows are under **File ▸ Open Example…**. Together they demonstrate every standard operator with connected, runnable graphs. Open a Beat to read its setup notes.
 
 | Show | What to try | Advance |
 | --- | --- | --- |
-| Rocket Science Demo | Movie, sound, GPU black-hole shader and camera | Space |
+| Rocket Science Demo | Black-hole movie, sound, GPU space-fractal shader and camera | Space |
 | After Reich | Tables, text and OSC chords for phones running Augmented Theatre | Space |
 | Media Handovers | Picture, movie, Audio Player, Audio Output and Waveform | Space starts the movie; movie end starts the sound; audio end returns to the picture. Space also advances manually. |
 | Time Laboratory | Granular, Motion Blur, Feedback, Levels, Curves, Slow Motion and Hue/Saturation on moving GPU shapes | Space |
@@ -68,7 +68,7 @@ Example shows are under **File ▸ Open Example…**. Together they demonstrate 
 | OSC Loopback | Send an animated value to OSC In inside the same Beat, over localhost, and display the received number | Single Beat; Space sends an extra packet |
 | Lines and Lasers | Contours, Vectorizer and Laser Output, with GPU preview when no controller is connected | Space |
 | Live Captions | Microphone into Waveform and Speech to Text, layered with captions | Single Beat; choose a microphone and complete the speech model download |
-| Generative Stage | Text In and Prompt Shaper into Stream Diffusion; camera transformation in the second Beat | Space; complete model setup and choose a camera for the second Beat |
+| Generative Stage | Words typed into Prompt Shaper into Stream Diffusion; camera transformation in the second Beat | Space; complete model setup and choose a camera for the second Beat |
 
 Every multi-Beat example has an event wired to **Beat Output.ready** and a **Next when Ready** connection to the next Beat, including the final return. The new media example reuses the demo's generated movie and sound; its Picture uses the bundled Kosmos image. The OSC loopback needs no external sender or receiver. Laser emission keeps its normal confirmation, and generative examples use the normal model setup and licence prompts.
 
@@ -128,6 +128,8 @@ On Windows, Kosmos looks for the newest Windows build, which can be a version be
 
 ## Reporting a problem
 
+In Kosmos, choose **Help ▸ Report a Bug or Suggest a Feature…**. It opens the [forms on GitHub](https://github.com/eighteight/kosmos-releases/issues/new/choose) in your browser. For a slow show, use **Report to the Developer…** in **Help ▸ Diagnostics…** instead, which fills in the details for you.
+
 Please include:
 
 - the Kosmos version, which is in the release's name and in the dmg's or installer's name;
@@ -163,9 +165,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
