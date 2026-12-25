@@ -14,6 +14,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.157](reports/0.1.157/win32-x64.md) | 60.65 | 49.72 | 1348.82 | 1436.41 | 7 | 0 |  |
 | [0.1.156](reports/0.1.156/win32-x64.md) | 60.74 | 46.07 | 1382.24 | 1478.33 | 9 | 0 |  |
 | [0.1.154](reports/0.1.154/win32-x64.md) | 60.66 | 40.46 | 1299.95 | 1386.06 | 0 | 2 |  |
 | [0.1.151](reports/0.1.151/win32-x64.md) | 60.64 | 37.38 | 1297.77 | 1387.97 | 1 | 10 | Workload changed for 14 operators |
@@ -35,9 +36,21 @@ Median over the 27 operators measured in every release.
 
 ### Latest release on Windows x64
 
-![Each operator's FPS, CPU and peak memory in 0.1.156, beside its usual value](charts/reports/0.1.156/win32-x64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.157, beside its usual value](charts/reports/0.1.157/win32-x64.svg)
 
 ### Notable changes on Windows x64
+
+#### 0.1.157
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [shader](operators/shader-8d2155f4.md) | peak memory MiB | 1361.57 | 2605.60 | +91% | Worse |
+| [shader](operators/shader-8d2155f4.md) | memory MiB | 1259.58 | 2238.00 | +78% | Worse |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | peak memory MiB | 1396.82 | 2119.69 | +52% | Worse |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | memory MiB | 1304.83 | 1804.74 | +38% | Worse |
+| [feedback](operators/feedback-92da1327.md) | peak memory MiB | 1359.84 | 1877.52 | +38% | Worse |
+| [feedback](operators/feedback-92da1327.md) | memory MiB | 1285.09 | 1694.96 | +32% | Worse |
+| [slow-motion](operators/slow-motion-05557280.md) | memory MiB | 2152.71 | 2804.87 | +30% | Worse |
 
 #### 0.1.156
 
@@ -438,6 +451,7 @@ Median over the 27 operators measured in every release.
 
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.157](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.157-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 75 | [Report](reports/0.1.157/win32-x64.md) |
 | [0.1.156](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.156-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 105 | [Report](reports/0.1.156/win32-x64.md) |
 | [0.1.155](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.155) | darwin/arm64 | Apple M4 Pro | 40 | 138 | [Report](reports/0.1.155/darwin-arm64.md) |
 | [0.1.154](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.154-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 93 | [Report](reports/0.1.154/win32-x64.md) |
