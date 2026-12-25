@@ -184,6 +184,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.153](reports/0.1.153/darwin-arm64.md) | 57.98 | 44.19 | 1102.44 | 1129.14 | 2 | 8 |  |
 | [0.1.152](reports/0.1.152/darwin-arm64.md) | 58.01 | 43.98 | 1190.42 | 1240.10 | 2 | 6 | Workload changed for 14 operators |
 | [0.1.150](reports/0.1.150/darwin-arm64.md) | 58.80 | 35.04 | 1106.89 | 1179.58 | 0 | 67 | Workload changed: display |
 | [0.1.148](reports/0.1.148/darwin-arm64.md) | 55.93 | 48.53 | 1507.30 | 1578.53 | 1 | 1 | New: audio-analysis, vector-shapes, model-player, wireframe, vector-transform, vector-image |
@@ -206,9 +207,24 @@ Median over the 27 operators measured in every release.
 
 ### Latest release on macOS arm64
 
-![Each operator's FPS, CPU and peak memory in 0.1.152, beside its usual value](charts/reports/0.1.152/darwin-arm64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.153, beside its usual value](charts/reports/0.1.153/darwin-arm64.svg)
 
 ### Notable changes on macOS arm64
+
+#### 0.1.153
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [audio-output](operators/audio-output-ac0c86e8.md) | CPU % | 69.07 | 92.47 | +34% | Worse |
+| [movie](operators/movie-624789dd.md) | CPU % | 71.19 | 93.92 | +32% | Worse |
+| [media:picture](operators/media-picture-729c3588.md) | CPU % | 34.67 | 7.75 | -78% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 72.42 | 44.19 | -39% | Better |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | CPU % | 28.77 | 18.33 | -36% | Better |
+| [media:picture](operators/media-picture-729c3588.md) | memory MiB | 1265.87 | 816.94 | -35% | Better |
+| [movie](operators/movie-624789dd.md) | peak memory MiB | 1578.53 | 1092.09 | -31% | Better |
+| [movie](operators/movie-624789dd.md) | memory MiB | 1497.66 | 1068.61 | -29% | Better |
+| [media:picture](operators/media-picture-729c3588.md) | peak memory MiB | 1379.66 | 991.64 | -28% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | peak memory MiB | 1259.34 | 914.44 | -27% | Better |
 
 #### 0.1.152
 
@@ -397,6 +413,7 @@ Median over the 27 operators measured in every release.
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
 | [0.1.154](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.154-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 93 | [Report](reports/0.1.154/win32-x64.md) |
+| [0.1.153](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.153) | darwin/arm64 | Apple M4 Pro | 40 | 48 | [Report](reports/0.1.153/darwin-arm64.md) |
 | [0.1.152](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.152) | darwin/arm64 | Apple M4 Pro | 40 | 109 | [Report](reports/0.1.152/darwin-arm64.md) |
 | [0.1.151](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.151-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 57 | [Report](reports/0.1.151/win32-x64.md) |
 | [0.1.150](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.150) | darwin/arm64 | Apple M4 Pro | 41 | 11 | [Report](reports/0.1.150/darwin-arm64.md) |
