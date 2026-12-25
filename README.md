@@ -54,7 +54,7 @@ To see your licence later, or to replace it with a new one, choose **Help ▸ Ko
 
 ## First steps
 
-Kosmos reopens the last show you worked on, with **Show Graph** in front and **Media Navigator** on the left. On a new installation, or if the previous show cannot be restored, it opens **Rocket Science Demo**. Open **Operator Designer** from the top bar when needed. The demo has four beats: **Movie**, **Audio**, **GLSL** (a flight into a fractal in space colours) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your computer, which takes a few seconds. Press **Run**, then **Space** for the next beat. In the Camera beat, choose your camera in the Image Input node's **Source**.
+Kosmos reopens the last show you worked on, with **Show Graph** in front and **Media Navigator** on the right. On a new installation, or if the previous show cannot be restored, it opens **Rocket Science Demo**. Open **Operator Designer** from the top bar when needed. The demo has four beats: **Movie**, **Audio**, **GLSL** (a flight into a fractal in space colours) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your computer, which takes a few seconds. Press **Run**, then **Space** for the next beat. In the Camera beat, choose your camera in the Image Input node's **Source**.
 
 Example shows are under **File ▸ Open Example…**. Together they demonstrate every standard operator with connected, runnable graphs. Open a Beat to read its setup notes.
 
@@ -165,9 +165,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
