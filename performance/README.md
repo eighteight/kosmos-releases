@@ -14,6 +14,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Average change (FPS / CPU / memory) | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |
+| [0.1.164](reports/0.1.164/win32-x64.md) | 60.74 | 25.67 | 1217.46 | 1331.29 | -0.12% / -25.04% / +1.34% | 3 | 23 |  |
 | [0.1.163](reports/0.1.163/win32-x64.md) | 60.74 | 44.79 | 1255.11 | 1330.10 | +0.26% / -25.03% / -10.98% | 0 | 13 |  |
 | [0.1.161](reports/0.1.161/win32-x64.md) | 60.62 | 52.18 | 1374.23 | 1464.45 | +0.09% / +56.80% / -2.12% | 6 | 1 |  |
 | [0.1.159](reports/0.1.159/win32-x64.md) | 60.68 | 44.60 | 1410.59 | 1511.78 | -0.05% / +3.61% / +1.94% | 1 | 1 |  |
@@ -41,9 +42,40 @@ Average change is the signed mean of each matched operator's percentage change f
 
 ### Latest release on Windows x64
 
-![Each operator's FPS, CPU and peak memory in 0.1.163, beside its usual value](charts/reports/0.1.163/win32-x64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.164, beside its usual value](charts/reports/0.1.164/win32-x64.svg)
 
 ### Notable changes on Windows x64
+
+#### 0.1.164
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [display](operators/display-5c6ce4ba.md) | CPU % | 34.58 | 89.11 | +158% | Worse |
+| [key-trigger](operators/key-trigger-4284e1a8.md) | peak memory MiB | 1238.12 | 2301.52 | +86% | Worse |
+| [value](operators/value-a0b7821a.md) | peak memory MiB | 1279.61 | 2366.23 | +85% | Worse |
+| [vector-image](operators/vector-image-117aafee.md) | CPU % | 301.81 | 17.61 | -94% | Better |
+| [feedback](operators/feedback-92da1327.md) | CPU % | 322.05 | 18.91 | -94% | Better |
+| [hue-saturation](operators/hue-saturation-a6c278f1.md) | CPU % | 313.66 | 20.73 | -93% | Better |
+| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 321.45 | 22.64 | -93% | Better |
+| [shader](operators/shader-8d2155f4.md) | CPU % | 332.19 | 27.74 | -92% | Better |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | CPU % | 320.84 | 27.79 | -91% | Better |
+| [video-input](operators/video-input-c2206e74.md) | CPU % | 59.79 | 15.54 | -74% | Better |
+| [curves](operators/curves-8e8e9409.md) | CPU % | 76.07 | 21.74 | -71% | Better |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 74.61 | 22.81 | -69% | Better |
+| [text](operators/text-1e1d0f25.md) | CPU % | 78.96 | 25.67 | -67% | Better |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 66.89 | 22.28 | -67% | Better |
+| [levels](operators/levels-1a9fd7d8.md) | CPU % | 70.57 | 24.41 | -65% | Better |
+| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 71.15 | 27.38 | -62% | Better |
+| [granular](operators/granular-5ec7f7c5.md) | CPU % | 70.49 | 28.16 | -60% | Better |
+| [vector-shapes](operators/vector-shapes-a7c86c57.md) | CPU % | 44.31 | 18.66 | -58% | Better |
+| [vector-transform](operators/vector-transform-e23912ca.md) | CPU % | 37.29 | 16.62 | -55% | Better |
+| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 38.66 | 17.59 | -54% | Better |
+| [waveform](operators/waveform-fe418118.md) | CPU % | 78.83 | 36.82 | -53% | Better |
+| [vector-image](operators/vector-image-117aafee.md) | memory MiB | 2084.14 | 1218.37 | -42% | Better |
+| [wireframe](operators/wireframe-79f33869.md) | CPU % | 46.80 | 30.32 | -35% | Better |
+| [video-laser](operators/video-laser-433d538c.md) | CPU % | 75.79 | 49.34 | -35% | Better |
+| [video-input](operators/video-input-c2206e74.md) | peak memory MiB | 1788.18 | 1331.29 | -26% | Better |
+| [video-input](operators/video-input-c2206e74.md) | memory MiB | 1596.48 | 1194.18 | -25% | Better |
 
 #### 0.1.163
 
@@ -510,6 +542,7 @@ Average change is the signed mean of each matched operator's percentage change f
 
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.164](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.164-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 89 | [Report](reports/0.1.164/win32-x64.md) |
 | [0.1.163](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.163-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 21 | [Report](reports/0.1.163/win32-x64.md) |
 | [0.1.162](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.162) | darwin/arm64 | Apple M4 Pro | 40 | 129 | [Report](reports/0.1.162/darwin-arm64.md) |
 | [0.1.161](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.161-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 68 | [Report](reports/0.1.161/win32-x64.md) |
