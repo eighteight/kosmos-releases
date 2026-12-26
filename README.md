@@ -82,17 +82,16 @@ Edit shared table data by expanding **Edit table** inside a Table operator in **
 - **Syphon (Mac):** works without installing anything, because Kosmos includes the Syphon framework; it receives from any app that publishes a Syphon server. To use a different Syphon.framework, point **Locate Backend** at it.
 - **Spout (Windows):** works without installing anything, because Kosmos includes the Spout2 SDK; choose **Spout** as the Image Input node's **Provider** and it receives from any app that sends a Spout sender.
 
-On a Mac, some features need Apple's developer tools. To install them, open Terminal and run:
+Kosmos includes its own C++ to WebAssembly compiler. On Windows and on macOS 14 or later, a C++ operator built for WebAssembly needs no separate compiler or CMake: **Build & Check** compiles it inside Kosmos. Choosing the native C++ target still needs a C++17 compiler and CMake.
+
+Apple silicon Macs running macOS 12 or 13 still run Kosmos and every built-in operator, but the bundled compiler needs macOS 14. To write a custom C++ operator on those Macs, install Apple's developer tools and CMake and use a native C++ operator; otherwise point **Kosmos: Wasm Toolchain** at a compatible clang++ and wasm-ld. To install Apple's tools and CMake, open Terminal and run:
 
 ```bash
 xcode-select --install
+brew install cmake
 ```
 
-- **Generate Show App** needs them. It is not available on Windows yet.
-- So do operators written in Python.
-- Operators written in C++ also need CMake (`brew install cmake`).
-
-Operators in JavaScript need nothing extra.
+Python operators need Python 3; Apple's developer tools install it on macOS, while on Windows install Python 3. JavaScript operators need nothing extra. **Generate Show App** is available on a Mac only, and a show containing native C++ operators needs their compiler and CMake to generate it.
 
 ## Terms of use
 
@@ -108,7 +107,7 @@ Kosmos is pre-release software lent to you for testing. By installing it you agr
 
 ## Updates
 
-Kosmos checks for a new version shortly after startup and every 10 minutes while it is open, on Mac and Windows alike. A small download icon appears in the bottom status bar beside the performance indicators when an update is available. Hover over it to see the version; click it to download the update. Kosmos checks that it is the genuine, notarised release, then asks you to restart. It prompts to save unsaved work before quitting, replaces itself and opens again. To check immediately, choose **Help ▸ Check for Updates…**; an available update appears through the same icon.
+Kosmos checks for a new version shortly after startup and every 10 minutes while it is open, on Mac and Windows alike. A small download icon appears in the bottom status bar beside the performance indicators when an update is available. Hover over it to see the version; click it to download the update. If the connection drops or you change networks while it downloads, Kosmos keeps the bytes it already received, reconnects by itself where it stopped and shows **Reconnecting** in the footer; Cancel also stops it while it waits. If the download has to stop, click the update icon again to continue from where it stopped. Kosmos checks that it is the genuine, notarised release, then asks you to restart. It prompts to save unsaved work before quitting, replaces itself and opens again. To check immediately, choose **Help ▸ Check for Updates…**; an available update appears through the same icon.
 
 If you installed the Intel version on a Mac with Apple silicon, Kosmos 0.1.149 and later offer the Apple silicon version as an update, which runs faster on that Mac.
 
@@ -165,9 +164,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
