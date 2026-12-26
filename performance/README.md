@@ -14,6 +14,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.160](reports/0.1.160/darwin-arm64.md) | 58.01 | 42.57 | 1346.83 | 1397.28 | 0 | 1 |  |
 | [0.1.158](reports/0.1.158/darwin-arm64.md) | 58.02 | 43.42 | 1351.87 | 1404.14 | 0 | 1 |  |
 | [0.1.155](reports/0.1.155/darwin-arm64.md) | 56.01 | 43.77 | 1359.05 | 1403.91 | 5 | 0 |  |
 | [0.1.153](reports/0.1.153/darwin-arm64.md) | 57.98 | 44.19 | 1102.44 | 1129.14 | 2 | 8 |  |
@@ -39,9 +40,15 @@ Median over the 27 operators measured in every release.
 
 ### Latest release on macOS arm64
 
-![Each operator's FPS, CPU and peak memory in 0.1.158, beside its usual value](charts/reports/0.1.158/darwin-arm64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.160, beside its usual value](charts/reports/0.1.160/darwin-arm64.svg)
 
 ### Notable changes on macOS arm64
+
+#### 0.1.160
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 54.91 | 42.80 | -22% | Better |
 
 #### 0.1.158
 
@@ -458,6 +465,7 @@ Median over the 27 operators measured in every release.
 
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.160](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.160) | darwin/arm64 | Apple M4 Pro | 40 | 78 | [Report](reports/0.1.160/darwin-arm64.md) |
 | [0.1.158](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.158) | darwin/arm64 | Apple M4 Pro | 40 | 59 | [Report](reports/0.1.158/darwin-arm64.md) |
 | [0.1.157](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.157-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 75 | [Report](reports/0.1.157/win32-x64.md) |
 | [0.1.156](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.156-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 105 | [Report](reports/0.1.156/win32-x64.md) |
