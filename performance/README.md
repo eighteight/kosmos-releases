@@ -14,6 +14,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Average change (FPS / CPU / memory) | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |
+| [0.1.166](reports/0.1.166/darwin-arm64.md) | 55.96 | 35.02 | 1397.82 | 1472.94 | -3.73% / +61.51% / +15.34% | 8 | 5 |  |
 | [0.1.165](reports/0.1.165/darwin-arm64.md) | 57.99 | 33.48 | 1179.60 | 1241.25 | +4.02% / -21.98% / -7.12% | 4 | 14 |  |
 | [0.1.162](reports/0.1.162/darwin-arm64.md) | 55.95 | 42.80 | 1360.98 | 1437.06 | -3.50% / +3.77% / +1.13% | 0 | 0 |  |
 | [0.1.160](reports/0.1.160/darwin-arm64.md) | 58.01 | 42.57 | 1346.83 | 1397.28 | +0.29% / -0.74% / +0.14% | 0 | 1 |  |
@@ -44,9 +45,27 @@ Average change is the signed mean of each matched operator's percentage change f
 
 ### Latest release on macOS arm64
 
-![Each operator's FPS, CPU and peak memory in 0.1.165, beside its usual value](charts/reports/0.1.165/darwin-arm64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.166, beside its usual value](charts/reports/0.1.166/darwin-arm64.svg)
 
 ### Notable changes on macOS arm64
+
+#### 0.1.166
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [osc-in](operators/osc-in-67f38174.md) | CPU % | 15.29 | 77.02 | +404% | Worse |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | CPU % | 22.02 | 83.58 | +280% | Worse |
+| [audio-analysis](operators/audio-analysis-fd517261.md) | CPU % | 28.54 | 94.39 | +231% | Worse |
+| [waveform](operators/waveform-fe418118.md) | CPU % | 52.99 | 106.09 | +100% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | peak memory MiB | 939.70 | 1267.30 | +35% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 916.47 | 1179.11 | +29% | Worse |
+| [media:audio](operators/media-audio-b1ac70dd.md) | peak memory MiB | 1056.41 | 1291.81 | +22% | Worse |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | peak memory MiB | 1782.47 | 2153.13 | +21% | Worse |
+| [vector-image](operators/vector-image-117aafee.md) | CPU % | 60.64 | 24.64 | -59% | Better |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 62.75 | 27.52 | -56% | Better |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 55.09 | 25.97 | -53% | Better |
+| [wireframe](operators/wireframe-79f33869.md) | CPU % | 50.00 | 33.66 | -33% | Better |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 50.32 | 35.91 | -29% | Better |
 
 #### 0.1.165
 
@@ -566,6 +585,7 @@ Average change is the signed mean of each matched operator's percentage change f
 
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.166](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.166) | darwin/arm64 | Apple M4 Pro | 40 | 132 | [Report](reports/0.1.166/darwin-arm64.md) |
 | [0.1.165](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.165) | darwin/arm64 | Apple M4 Pro | 40 | 37 | [Report](reports/0.1.165/darwin-arm64.md) |
 | [0.1.164](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.164-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 89 | [Report](reports/0.1.164/win32-x64.md) |
 | [0.1.163](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.163-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 21 | [Report](reports/0.1.163/win32-x64.md) |
