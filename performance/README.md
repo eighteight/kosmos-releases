@@ -14,6 +14,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Peak MiB | Average change (FPS / CPU / memory) | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | --- | ---: | ---: | --- |
+| [0.1.174](reports/0.1.174/win32-x64.md) | 60.69 | 26.29 | 1269.05 | 1354.19 | +0.15% / +11.29% / -2.39% | 0 | 0 |  |
 | [0.1.173](reports/0.1.173/win32-x64.md) | 60.74 | 23.42 | 1293.25 | 1373.24 | +0.10% / +6.20% / +2.71% | 0 | 1 | New: remap, switch |
 | [0.1.171](reports/0.1.171/win32-x64.md) | 60.76 | 19.33 | 1243.78 | 1340.71 | -0.07% / -0.47% / +1.33% | 0 | 1 |  |
 | [0.1.169](reports/0.1.169/win32-x64.md) | 60.73 | 21.54 | 1225.41 | 1305.37 | -0.19% / +3.58% / -1.05% | 0 | 4 |  |
@@ -46,7 +47,7 @@ Average change is the signed mean of each matched operator's percentage change f
 
 ### Latest release on Windows x64
 
-![Each operator's FPS, CPU and peak memory in 0.1.173, beside its usual value](charts/reports/0.1.173/win32-x64.svg)
+![Each operator's FPS, CPU and peak memory in 0.1.174, beside its usual value](charts/reports/0.1.174/win32-x64.svg)
 
 ### Notable changes on Windows x64
 
@@ -643,6 +644,7 @@ Average change is the signed mean of each matched operator's percentage change f
 
 | Release | Platform | CPU | Operators | Any decrease¹ | Results |
 | --- | --- | --- | ---: | ---: | --- |
+| [0.1.174](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.174-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 42 | 53 | [Report](reports/0.1.174/win32-x64.md) |
 | [0.1.173](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.173-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 42 | 114 | [Report](reports/0.1.173/win32-x64.md) |
 | [0.1.172](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.172) | darwin/arm64 | Apple M4 Pro | 42 | 74 | [Report](reports/0.1.172/darwin-arm64.md) |
 | [0.1.171](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.171-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 40 | 109 | [Report](reports/0.1.171/win32-x64.md) |
