@@ -1,0 +1,13 @@
+# remap performance history
+
+[All releases](../README.md)
+
+![remap in each release](../charts/operators/remap-9f96730c.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.172](../reports/0.1.172/darwin-arm64.md) | darwin/arm64 | 57.97 | — | 15.22 | 1056.81 | 1068.47 | a127c5693e33 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core.
