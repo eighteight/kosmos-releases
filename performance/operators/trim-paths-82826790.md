@@ -1,0 +1,13 @@
+# trim-paths performance history
+
+[All releases](../README.md)
+
+![trim-paths in each release](../charts/operators/trim-paths-82826790.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Sustained peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.182](../reports/0.1.182/win32-x64.md) | win32/x64 | 59.80 | — | 21.04 | 1317.55 | 1387.29 | 2a9eef79e77f | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core. Camera FPS is informational and is not used for regression counts or notable changes.

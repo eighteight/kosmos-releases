@@ -6,50 +6,51 @@
 
 A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
 
-| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Peak MiB | Workload hash | Coverage |
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Sustained peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
-| [0.1.181](../reports/0.1.181/darwin-arm64.md) | darwin/arm64 | 58.91 | — | 29.06 | 1431.84 | 1475.09 | 11e70fc6ac29 | Full operator |
-| [0.1.180](../reports/0.1.180/win32-x64.md) | win32/x64 | 59.70 | — | 24.55 | 1300.96 | 1376.97 | 11e70fc6ac29 | Full operator |
-| [0.1.179](../reports/0.1.179/darwin-arm64.md) | darwin/arm64 | 58.05 | — | 54.05 | 1173.23 | 1197.41 | 11e70fc6ac29 | Full operator |
-| [0.1.178](../reports/0.1.178/win32-x64.md) | win32/x64 | 59.97 | — | 21.86 | 1242.15 | 1312.44 | 11e70fc6ac29 | Full operator |
-| [0.1.177](../reports/0.1.177/darwin-arm64.md) | darwin/arm64 | 58.89 | — | 40.25 | 1065.69 | 1091.19 | 11e70fc6ac29 | Full operator |
-| [0.1.176](../reports/0.1.176/win32-x64.md) | win32/x64 | 59.91 | — | 15.98 | 1290.37 | 1352.43 | 11e70fc6ac29 | Full operator |
-| [0.1.175](../reports/0.1.175/darwin-arm64.md) | darwin/arm64 | 58.00 | — | 57.97 | 1106.59 | 1142.44 | 11e70fc6ac29 | Full operator |
-| [0.1.174](../reports/0.1.174/win32-x64.md) | win32/x64 | 61.74 | — | 23.01 | 1264.99 | 1371.83 | 11e70fc6ac29 | Full operator |
-| [0.1.173](../reports/0.1.173/win32-x64.md) | win32/x64 | 61.00 | — | 25.01 | 1289.87 | 1377.54 | 11e70fc6ac29 | Full operator |
-| [0.1.172](../reports/0.1.172/darwin-arm64.md) | darwin/arm64 | 58.94 | — | 31.69 | 1456.02 | 1497.34 | 11e70fc6ac29 | Full operator |
-| [0.1.171](../reports/0.1.171/win32-x64.md) | win32/x64 | 60.00 | — | 24.55 | 1297.82 | 1356.27 | 11e70fc6ac29 | Full operator |
-| [0.1.170](../reports/0.1.170/darwin-arm64.md) | darwin/arm64 | 58.96 | — | 32.39 | 1450.41 | 1528.49 | 11e70fc6ac29 | Full operator |
-| [0.1.169](../reports/0.1.169/win32-x64.md) | win32/x64 | 60.72 | — | 23.27 | 1283.95 | 1333.50 | 11e70fc6ac29 | Full operator |
-| [0.1.168](../reports/0.1.168/darwin-arm64.md) | darwin/arm64 | 58.93 | — | 30.48 | 1427.73 | 1479.91 | 11e70fc6ac29 | Full operator |
-| [0.1.167](../reports/0.1.167/win32-x64.md) | win32/x64 | 61.72 | — | 19.03 | 1264.05 | 1353.16 | 11e70fc6ac29 | Full operator |
-| [0.1.166](../reports/0.1.166/darwin-arm64.md) | darwin/arm64 | 55.93 | — | 29.11 | 1371.45 | 1432.92 | 11e70fc6ac29 | Full operator |
-| [0.1.165](../reports/0.1.165/darwin-arm64.md) | darwin/arm64 | 58.94 | — | 29.55 | 1415.89 | 1462.70 | 11e70fc6ac29 | Full operator |
-| [0.1.164](../reports/0.1.164/win32-x64.md) | win32/x64 | 60.77 | — | 21.74 | 1235.48 | 1307.28 | 11e70fc6ac29 | Full operator |
-| [0.1.163](../reports/0.1.163/win32-x64.md) | win32/x64 | 60.73 | — | 74.93 | 1202.11 | 1328.91 | 11e70fc6ac29 | Full operator |
-| [0.1.162](../reports/0.1.162/darwin-arm64.md) | darwin/arm64 | 56.04 | — | 63.11 | 1392.80 | 1476.44 | 11e70fc6ac29 | Full operator |
-| [0.1.161](../reports/0.1.161/win32-x64.md) | win32/x64 | 60.68 | — | 81.49 | 1323.24 | 1431.59 | 11e70fc6ac29 | Full operator |
-| [0.1.160](../reports/0.1.160/darwin-arm64.md) | darwin/arm64 | 58.96 | — | 63.59 | 1373.88 | 1411.67 | 11e70fc6ac29 | Full operator |
-| [0.1.159](../reports/0.1.159/win32-x64.md) | win32/x64 | 60.93 | — | 81.43 | 1387.00 | 1470.41 | 11e70fc6ac29 | Full operator |
-| [0.1.158](../reports/0.1.158/darwin-arm64.md) | darwin/arm64 | 58.95 | — | 62.29 | 1378.13 | 1477.91 | 11e70fc6ac29 | Full operator |
-| [0.1.157](../reports/0.1.157/win32-x64.md) | win32/x64 | 60.98 | — | 74.41 | 1305.27 | 1460.32 | 11e70fc6ac29 | Full operator |
-| [0.1.156](../reports/0.1.156/win32-x64.md) | win32/x64 | 60.72 | — | 76.07 | 1331.64 | 1481.41 | 11e70fc6ac29 | Full operator |
-| [0.1.155](../reports/0.1.155/darwin-arm64.md) | darwin/arm64 | 58.96 | — | 65.38 | 1408.22 | 1466.09 | 11e70fc6ac29 | Full operator |
-| [0.1.154](../reports/0.1.154/win32-x64.md) | win32/x64 | 60.08 | — | 73.59 | 1225.99 | 1321.52 | 11e70fc6ac29 | Full operator |
-| [0.1.153](../reports/0.1.153/darwin-arm64.md) | darwin/arm64 | 58.87 | — | 42.42 | 1061.89 | 1072.59 | 11e70fc6ac29 | Full operator |
-| [0.1.152](../reports/0.1.152/darwin-arm64.md) | darwin/arm64 | 58.96 | — | 49.66 | 1322.69 | 1413.34 | 11e70fc6ac29 | Full operator |
-| [0.1.151](../reports/0.1.151/win32-x64.md) | win32/x64 | 60.74 | — | 77.98 | 1228.79 | 1326.46 | 11e70fc6ac29 | Full operator |
-| [0.1.150](../reports/0.1.150/darwin-arm64.md) | darwin/arm64 | 58.03 | — | 35.37 | 1036.16 | 1051.72 | 999ea95317cc | Full operator |
-| [0.1.150](../reports/0.1.150/win32-x64.md) | win32/x64 | 59.80 | — | 32.36 | 1315.36 | 1408.12 | 999ea95317cc | Full operator |
-| [0.1.148](../reports/0.1.148/darwin-arm64.md) | darwin/arm64 | 47.90 | — | 90.56 | 1619.42 | 1667.81 | 999ea95317cc | Full operator |
-| [0.1.148](../reports/0.1.148/win32-x64.md) | win32/x64 | 15.02 | — | 212.05 | 1529.28 | 1621.39 | 999ea95317cc | Full operator |
-| [0.1.145](../reports/0.1.145/darwin-arm64.md) | darwin/arm64 | 49.96 | — | 89.68 | 1502.00 | 1542.75 | 999ea95317cc | Full operator |
-| [0.1.145](../reports/0.1.145/win32-x64.md) | win32/x64 | 16.90 | — | 202.63 | 1476.22 | 1580.73 | 999ea95317cc | Full operator |
-| [0.1.144](../reports/0.1.144/win32-x64.md) | win32/x64 | 16.09 | — | 203.55 | 1509.94 | 1565.13 | 999ea95317cc | Full operator |
-| [0.1.143](../reports/0.1.143/darwin-arm64.md) | darwin/arm64 | 49.94 | — | 90.86 | 1495.78 | 1522.86 | 999ea95317cc | Full operator |
-| [0.1.142](../reports/0.1.142/darwin-arm64.md) | darwin/arm64 | 49.91 | — | 88.79 | 1489.88 | 1548.64 | 999ea95317cc | Full operator |
-| [0.1.141](../reports/0.1.141/win32-x64.md) | win32/x64 | 15.94 | — | 210.57 | 1443.00 | 1557.85 | 999ea95317cc | Full operator |
-| [0.1.139](../reports/0.1.139/win32-x64.md) | win32/x64 | 16.97 | — | 197.36 | 1554.32 | 1609.63 | 999ea95317cc | Full operator |
-| [0.1.137](../reports/0.1.137/darwin-arm64.md) | darwin/arm64 | 50.02 | — | 80.72 | 1523.98 | 1568.27 | 999ea95317cc | Full operator |
+| [0.1.182](../reports/0.1.182/win32-x64.md) | win32/x64 | 59.74 | — | 24.83 | 1279.34 | 1332.99 | 11e70fc6ac29 | Full operator |
+| [0.1.181](../reports/0.1.181/darwin-arm64.md) | darwin/arm64 | 58.91 | — | 29.06 | 1431.84 | — | 11e70fc6ac29 | Full operator |
+| [0.1.180](../reports/0.1.180/win32-x64.md) | win32/x64 | 59.70 | — | 24.55 | 1300.96 | — | 11e70fc6ac29 | Full operator |
+| [0.1.179](../reports/0.1.179/darwin-arm64.md) | darwin/arm64 | 58.05 | — | 54.05 | 1173.23 | — | 11e70fc6ac29 | Full operator |
+| [0.1.178](../reports/0.1.178/win32-x64.md) | win32/x64 | 59.97 | — | 21.86 | 1242.15 | — | 11e70fc6ac29 | Full operator |
+| [0.1.177](../reports/0.1.177/darwin-arm64.md) | darwin/arm64 | 58.89 | — | 40.25 | 1065.69 | — | 11e70fc6ac29 | Full operator |
+| [0.1.176](../reports/0.1.176/win32-x64.md) | win32/x64 | 59.91 | — | 15.98 | 1290.37 | — | 11e70fc6ac29 | Full operator |
+| [0.1.175](../reports/0.1.175/darwin-arm64.md) | darwin/arm64 | 58.00 | — | 57.97 | 1106.59 | — | 11e70fc6ac29 | Full operator |
+| [0.1.174](../reports/0.1.174/win32-x64.md) | win32/x64 | 61.74 | — | 23.01 | 1264.99 | — | 11e70fc6ac29 | Full operator |
+| [0.1.173](../reports/0.1.173/win32-x64.md) | win32/x64 | 61.00 | — | 25.01 | 1289.87 | — | 11e70fc6ac29 | Full operator |
+| [0.1.172](../reports/0.1.172/darwin-arm64.md) | darwin/arm64 | 58.94 | — | 31.69 | 1456.02 | — | 11e70fc6ac29 | Full operator |
+| [0.1.171](../reports/0.1.171/win32-x64.md) | win32/x64 | 60.00 | — | 24.55 | 1297.82 | — | 11e70fc6ac29 | Full operator |
+| [0.1.170](../reports/0.1.170/darwin-arm64.md) | darwin/arm64 | 58.96 | — | 32.39 | 1450.41 | — | 11e70fc6ac29 | Full operator |
+| [0.1.169](../reports/0.1.169/win32-x64.md) | win32/x64 | 60.72 | — | 23.27 | 1283.95 | — | 11e70fc6ac29 | Full operator |
+| [0.1.168](../reports/0.1.168/darwin-arm64.md) | darwin/arm64 | 58.93 | — | 30.48 | 1427.73 | — | 11e70fc6ac29 | Full operator |
+| [0.1.167](../reports/0.1.167/win32-x64.md) | win32/x64 | 61.72 | — | 19.03 | 1264.05 | — | 11e70fc6ac29 | Full operator |
+| [0.1.166](../reports/0.1.166/darwin-arm64.md) | darwin/arm64 | 55.93 | — | 29.11 | 1371.45 | — | 11e70fc6ac29 | Full operator |
+| [0.1.165](../reports/0.1.165/darwin-arm64.md) | darwin/arm64 | 58.94 | — | 29.55 | 1415.89 | — | 11e70fc6ac29 | Full operator |
+| [0.1.164](../reports/0.1.164/win32-x64.md) | win32/x64 | 60.77 | — | 21.74 | 1235.48 | — | 11e70fc6ac29 | Full operator |
+| [0.1.163](../reports/0.1.163/win32-x64.md) | win32/x64 | 60.73 | — | 74.93 | 1202.11 | — | 11e70fc6ac29 | Full operator |
+| [0.1.162](../reports/0.1.162/darwin-arm64.md) | darwin/arm64 | 56.04 | — | 63.11 | 1392.80 | — | 11e70fc6ac29 | Full operator |
+| [0.1.161](../reports/0.1.161/win32-x64.md) | win32/x64 | 60.68 | — | 81.49 | 1323.24 | — | 11e70fc6ac29 | Full operator |
+| [0.1.160](../reports/0.1.160/darwin-arm64.md) | darwin/arm64 | 58.96 | — | 63.59 | 1373.88 | — | 11e70fc6ac29 | Full operator |
+| [0.1.159](../reports/0.1.159/win32-x64.md) | win32/x64 | 60.93 | — | 81.43 | 1387.00 | — | 11e70fc6ac29 | Full operator |
+| [0.1.158](../reports/0.1.158/darwin-arm64.md) | darwin/arm64 | 58.95 | — | 62.29 | 1378.13 | — | 11e70fc6ac29 | Full operator |
+| [0.1.157](../reports/0.1.157/win32-x64.md) | win32/x64 | 60.98 | — | 74.41 | 1305.27 | — | 11e70fc6ac29 | Full operator |
+| [0.1.156](../reports/0.1.156/win32-x64.md) | win32/x64 | 60.72 | — | 76.07 | 1331.64 | — | 11e70fc6ac29 | Full operator |
+| [0.1.155](../reports/0.1.155/darwin-arm64.md) | darwin/arm64 | 58.96 | — | 65.38 | 1408.22 | — | 11e70fc6ac29 | Full operator |
+| [0.1.154](../reports/0.1.154/win32-x64.md) | win32/x64 | 60.08 | — | 73.59 | 1225.99 | — | 11e70fc6ac29 | Full operator |
+| [0.1.153](../reports/0.1.153/darwin-arm64.md) | darwin/arm64 | 58.87 | — | 42.42 | 1061.89 | — | 11e70fc6ac29 | Full operator |
+| [0.1.152](../reports/0.1.152/darwin-arm64.md) | darwin/arm64 | 58.96 | — | 49.66 | 1322.69 | — | 11e70fc6ac29 | Full operator |
+| [0.1.151](../reports/0.1.151/win32-x64.md) | win32/x64 | 60.74 | — | 77.98 | 1228.79 | — | 11e70fc6ac29 | Full operator |
+| [0.1.150](../reports/0.1.150/darwin-arm64.md) | darwin/arm64 | 58.03 | — | 35.37 | 1036.16 | — | 999ea95317cc | Full operator |
+| [0.1.150](../reports/0.1.150/win32-x64.md) | win32/x64 | 59.80 | — | 32.36 | 1315.36 | — | 999ea95317cc | Full operator |
+| [0.1.148](../reports/0.1.148/darwin-arm64.md) | darwin/arm64 | 47.90 | — | 90.56 | 1619.42 | — | 999ea95317cc | Full operator |
+| [0.1.148](../reports/0.1.148/win32-x64.md) | win32/x64 | 15.02 | — | 212.05 | 1529.28 | — | 999ea95317cc | Full operator |
+| [0.1.145](../reports/0.1.145/darwin-arm64.md) | darwin/arm64 | 49.96 | — | 89.68 | 1502.00 | — | 999ea95317cc | Full operator |
+| [0.1.145](../reports/0.1.145/win32-x64.md) | win32/x64 | 16.90 | — | 202.63 | 1476.22 | — | 999ea95317cc | Full operator |
+| [0.1.144](../reports/0.1.144/win32-x64.md) | win32/x64 | 16.09 | — | 203.55 | 1509.94 | — | 999ea95317cc | Full operator |
+| [0.1.143](../reports/0.1.143/darwin-arm64.md) | darwin/arm64 | 49.94 | — | 90.86 | 1495.78 | — | 999ea95317cc | Full operator |
+| [0.1.142](../reports/0.1.142/darwin-arm64.md) | darwin/arm64 | 49.91 | — | 88.79 | 1489.88 | — | 999ea95317cc | Full operator |
+| [0.1.141](../reports/0.1.141/win32-x64.md) | win32/x64 | 15.94 | — | 210.57 | 1443.00 | — | 999ea95317cc | Full operator |
+| [0.1.139](../reports/0.1.139/win32-x64.md) | win32/x64 | 16.97 | — | 197.36 | 1554.32 | — | 999ea95317cc | Full operator |
+| [0.1.137](../reports/0.1.137/darwin-arm64.md) | darwin/arm64 | 50.02 | — | 80.72 | 1523.98 | — | 999ea95317cc | Full operator |
 
-Hardware details are in each release report. CPU 100% means one busy core.
+Hardware details are in each release report. CPU 100% means one busy core. Camera FPS is informational and is not used for regression counts or notable changes.
