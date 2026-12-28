@@ -1,0 +1,405 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 1048" width="880" height="1048" role="img" aria-label="Kosmos 0.1.184 on Windows x64, by operator. FPS, CPU % (100 = one core), Sustained peak MiB for each operator.">
+<style>
+svg{color-scheme:light dark;--surface:#fff;--ink:#191919;--soft:#666;--grid:#e7e7e7;--base:#c2c2c2;--mac:#257de0;--win:#f47230;--other:#00b894}
+@media(prefers-color-scheme:dark){svg{--surface:#191919;--ink:#efefef;--soft:#9c9c9c;--grid:#303030;--base:#474747;--mac:#338ced;--win:#e76624;--other:#00a888}}
+text{font:12px system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--soft)}
+.title{font-size:15px;font-weight:600;fill:var(--ink)}.head{font-size:13px;font-weight:600;fill:var(--ink)}.ink{fill:var(--ink)}.strong{font-weight:700;fill:var(--ink)}
+.end{text-anchor:end}.mid{text-anchor:middle}.grid{stroke:var(--grid)}.base{stroke:var(--base)}
+.line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}.dot{stroke:var(--surface);stroke-width:2}.usual{stroke:var(--ink);stroke-width:2}
+</style>
+<rect width="880" height="1048" rx="6" fill="var(--surface)"/>
+<text x="24" y="30" class="title">Kosmos 0.1.184 on Windows x64, by operator</text>
+<line x1="25" y1="44" x2="25" y2="56" class="usual"/>
+<text x="33" y="54">Usual: median of the previous comparable releases. Bold values are notable changes.</text>
+<text x="136" y="99" class="end ink">audio-analysis</text>
+<text x="136" y="121" class="end ink">audio-input</text>
+<text x="136" y="143" class="end ink">audio-output</text>
+<text x="136" y="165" class="end ink">comparator</text>
+<text x="136" y="187" class="end ink">contours</text>
+<text x="136" y="209" class="end ink">curves</text>
+<text x="136" y="231" class="end ink">display</text>
+<text x="136" y="253" class="end ink">feedback</text>
+<text x="136" y="275" class="end ink">gaussian-blur</text>
+<text x="136" y="297" class="end ink">granular</text>
+<text x="136" y="319" class="end ink">hue-saturation</text>
+<text x="136" y="341" class="end ink">key-trigger</text>
+<text x="136" y="363" class="end ink">laser-output</text>
+<text x="136" y="385" class="end ink">levels</text>
+<text x="136" y="407" class="end ink">media:audio</text>
+<text x="136" y="429" class="end ink">media:picture</text>
+<text x="136" y="451" class="end ink">model-player</text>
+<text x="136" y="473" class="end ink">motion-blur</text>
+<text x="136" y="495" class="end ink">movie</text>
+<text x="136" y="517" class="end ink">number-text</text>
+<text x="136" y="539" class="end ink">osc-in</text>
+<text x="136" y="561" class="end ink">osc-out</text>
+<text x="136" y="583" class="end ink">prompt-shaper</text>
+<text x="136" y="605" class="end ink">remap</text>
+<text x="136" y="627" class="end ink">shader</text>
+<text x="136" y="649" class="end ink">slit-scan</text>
+<text x="136" y="671" class="end ink">slow-motion</text>
+<text x="136" y="693" class="end ink">speech-to-text</text>
+<text x="136" y="715" class="end ink">stream-diffusion</text>
+<text x="136" y="737" class="end ink">switch</text>
+<text x="136" y="759" class="end ink">table</text>
+<text x="136" y="781" class="end ink">text</text>
+<text x="136" y="803" class="end ink">texture-share</text>
+<text x="136" y="825" class="end ink">trim-paths</text>
+<text x="136" y="847" class="end ink">value</text>
+<text x="136" y="869" class="end ink">value-curve</text>
+<text x="136" y="891" class="end ink">vector-image</text>
+<text x="136" y="913" class="end ink">vector-shapes</text>
+<text x="136" y="935" class="end ink">vector-transform</text>
+<text x="136" y="957" class="end ink">video-input</text>
+<text x="136" y="979" class="end ink">video-laser</text>
+<text x="136" y="1001" class="end ink">waveform</text>
+<text x="136" y="1023" class="end ink">wireframe</text>
+<text x="149" y="76" class="head">FPS</text>
+<path fill="var(--win)" d="M149 88h171.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-171.6z"/>
+<line x1="325.5" y1="86" x2="325.5" y2="104" class="usual"/>
+<text x="331.5" y="99">59.5</text>
+<path fill="var(--win)" d="M149 110h173a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-173z"/>
+<line x1="328.4" y1="108" x2="328.4" y2="126" class="usual"/>
+<text x="334.4" y="121">60.0</text>
+<path fill="var(--win)" d="M149 132h175.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-175.3z"/>
+<line x1="329" y1="130" x2="329" y2="148" class="usual"/>
+<text x="335" y="143">60.8</text>
+<path fill="var(--win)" d="M149 154h172.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.3z"/>
+<line x1="325.7" y1="152" x2="325.7" y2="170" class="usual"/>
+<text x="331.7" y="165">59.8</text>
+<path fill="var(--win)" d="M149 176h173a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-173z"/>
+<line x1="327.3" y1="174" x2="327.3" y2="192" class="usual"/>
+<text x="333.3" y="187">60.0</text>
+<path fill="var(--win)" d="M149 198h172.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.1z"/>
+<line x1="325.7" y1="196" x2="325.7" y2="214" class="usual"/>
+<text x="331.7" y="209">59.7</text>
+<path fill="var(--win)" d="M149 220h172.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.8z"/>
+<line x1="326.1" y1="218" x2="326.1" y2="236" class="usual"/>
+<text x="332.1" y="231">59.9</text>
+<path fill="var(--win)" d="M149 242h173a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-173z"/>
+<line x1="327.7" y1="240" x2="327.7" y2="258" class="usual"/>
+<text x="333.7" y="253">60.0</text>
+<path fill="var(--win)" d="M149 264h172.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.6z"/>
+<line x1="325" y1="262" x2="325" y2="280" class="usual"/>
+<text x="331.6" y="275">59.9</text>
+<path fill="var(--win)" d="M149 286h174.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-174.8z"/>
+<line x1="327.1" y1="284" x2="327.1" y2="302" class="usual"/>
+<text x="333.8" y="297">60.6</text>
+<path fill="var(--win)" d="M149 308h171.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-171.6z"/>
+<line x1="325.3" y1="306" x2="325.3" y2="324" class="usual"/>
+<text x="331.3" y="319">59.5</text>
+<path fill="var(--win)" d="M149 330h172.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.6z"/>
+<line x1="325.7" y1="328" x2="325.7" y2="346" class="usual"/>
+<text x="331.7" y="341">59.8</text>
+<path fill="var(--win)" d="M149 352h172.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.8z"/>
+<line x1="325.4" y1="350" x2="325.4" y2="368" class="usual"/>
+<text x="331.8" y="363">59.9</text>
+<path fill="var(--win)" d="M149 374h172.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.8z"/>
+<line x1="325.4" y1="372" x2="325.4" y2="390" class="usual"/>
+<text x="331.8" y="385">59.9</text>
+<path fill="var(--win)" d="M149 396h172.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.6z"/>
+<line x1="325.8" y1="394" x2="325.8" y2="412" class="usual"/>
+<text x="331.8" y="407">59.8</text>
+<path fill="var(--win)" d="M149 418h172.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.8z"/>
+<line x1="325.6" y1="416" x2="325.6" y2="434" class="usual"/>
+<text x="331.8" y="429">59.9</text>
+<path fill="var(--win)" d="M149 440h172.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.6z"/>
+<line x1="325.5" y1="438" x2="325.5" y2="456" class="usual"/>
+<text x="331.6" y="451">59.8</text>
+<path fill="var(--win)" d="M149 462h173.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-173.3z"/>
+<line x1="326" y1="460" x2="326" y2="478" class="usual"/>
+<text x="332.3" y="473">60.1</text>
+<path fill="var(--win)" d="M149 484h166.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-166.8z"/>
+<line x1="319.4" y1="482" x2="319.4" y2="500" class="usual"/>
+<text x="325.8" y="495">57.9</text>
+<path fill="var(--win)" d="M149 506h173a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-173z"/>
+<line x1="326" y1="504" x2="326" y2="522" class="usual"/>
+<text x="332" y="517">60.0</text>
+<path fill="var(--win)" d="M149 528h172.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.6z"/>
+<line x1="325.5" y1="526" x2="325.5" y2="544" class="usual"/>
+<text x="331.6" y="539">59.9</text>
+<path fill="var(--win)" d="M149 550h172a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172z"/>
+<line x1="325.8" y1="548" x2="325.8" y2="566" class="usual"/>
+<text x="331.8" y="561">59.7</text>
+<path fill="var(--win)" d="M149 572h172.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.2z"/>
+<line x1="325.4" y1="570" x2="325.4" y2="588" class="usual"/>
+<text x="331.4" y="583">59.7</text>
+<path fill="var(--win)" d="M149 594h172.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.4z"/>
+<line x1="325.8" y1="592" x2="325.8" y2="610" class="usual"/>
+<text x="331.8" y="605">59.8</text>
+<path fill="var(--win)" d="M149 616h174.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-174.9z"/>
+<line x1="327" y1="614" x2="327" y2="632" class="usual"/>
+<text x="333.9" y="627">60.6</text>
+<path fill="var(--win)" d="M149 638h175.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-175.2z"/>
+<line x1="326" y1="636" x2="326" y2="654" class="usual"/>
+<text x="334.2" y="649">60.8</text>
+<path fill="var(--win)" d="M149 660h174.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-174.3z"/>
+<line x1="327.7" y1="658" x2="327.7" y2="676" class="usual"/>
+<text x="333.7" y="671">60.5</text>
+<path fill="var(--win)" d="M149 682h171.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-171.8z"/>
+<line x1="325.5" y1="680" x2="325.5" y2="698" class="usual"/>
+<text x="331.5" y="693">59.6</text>
+<path fill="var(--win)" d="M149 704h173a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-173z"/>
+<line x1="325.9" y1="702" x2="325.9" y2="720" class="usual"/>
+<text x="332" y="715">60.0</text>
+<path fill="var(--win)" d="M149 726h172.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.3z"/>
+<line x1="325.6" y1="724" x2="325.6" y2="742" class="usual"/>
+<text x="331.6" y="737">59.8</text>
+<path fill="var(--win)" d="M149 748h171.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-171.8z"/>
+<line x1="326.2" y1="746" x2="326.2" y2="764" class="usual"/>
+<text x="332.2" y="759">59.6</text>
+<path fill="var(--win)" d="M149 770h174.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-174.6z"/>
+<line x1="326.6" y1="768" x2="326.6" y2="786" class="usual"/>
+<text x="333.6" y="781">60.5</text>
+<path fill="var(--win)" d="M149 792h174.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-174.7z"/>
+<line x1="328.7" y1="790" x2="328.7" y2="808" class="usual"/>
+<text x="334.7" y="803">60.6</text>
+<path fill="var(--win)" d="M149 814h172.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.8z"/>
+<text x="331.8" y="825">59.9</text>
+<path fill="var(--win)" d="M149 836h172.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.6z"/>
+<line x1="327" y1="834" x2="327" y2="852" class="usual"/>
+<text x="333" y="847">59.8</text>
+<path fill="var(--win)" d="M149 858h172.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.8z"/>
+<line x1="326.5" y1="856" x2="326.5" y2="874" class="usual"/>
+<text x="332.5" y="869">59.9</text>
+<path fill="var(--win)" d="M149 880h171.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-171.9z"/>
+<line x1="325.4" y1="878" x2="325.4" y2="896" class="usual"/>
+<text x="331.4" y="891">59.6</text>
+<path fill="var(--win)" d="M149 902h172.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.9z"/>
+<line x1="326.8" y1="900" x2="326.8" y2="918" class="usual"/>
+<text x="332.8" y="913">59.9</text>
+<path fill="var(--win)" d="M149 924h172.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.5z"/>
+<line x1="325.4" y1="922" x2="325.4" y2="940" class="usual"/>
+<text x="331.5" y="935">59.8</text>
+<path fill="var(--win)" d="M149 946h172.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-172.6z"/>
+<line x1="328.2" y1="944" x2="328.2" y2="962" class="usual"/>
+<text x="334.2" y="957">59.8</text>
+<path fill="var(--win)" d="M149 968h174.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-174.4z"/>
+<line x1="328" y1="966" x2="328" y2="984" class="usual"/>
+<text x="334" y="979">60.5</text>
+<path fill="var(--win)" d="M149 990h175.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-175.3z"/>
+<line x1="327.9" y1="988" x2="327.9" y2="1006" class="usual"/>
+<text x="334.3" y="1001">60.8</text>
+<path fill="var(--win)" d="M149 1012h174.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-174.7z"/>
+<line x1="327.6" y1="1010" x2="327.6" y2="1028" class="usual"/>
+<text x="333.7" y="1023">60.6</text>
+<line x1="149" y1="84" x2="149" y2="1030" class="base"/>
+<text x="387" y="76" class="head">CPU % (100 = one core)</text>
+<path fill="var(--win)" d="M387 88h25.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-25.9z"/>
+<line x1="421.6" y1="86" x2="421.6" y2="104" class="usual"/>
+<text x="427.6" y="99">21.8</text>
+<path fill="var(--win)" d="M387 110h42.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-42.6z"/>
+<line x1="437.9" y1="108" x2="437.9" y2="126" class="usual"/>
+<text x="443.9" y="121">33.9</text>
+<path fill="var(--win)" d="M387 132h36.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-36.8z"/>
+<line x1="427.6" y1="130" x2="427.6" y2="148" class="usual"/>
+<text x="433.8" y="143">29.7</text>
+<path fill="var(--win)" d="M387 154h15.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-15.9z"/>
+<line x1="406.3" y1="152" x2="406.3" y2="170" class="usual"/>
+<text x="412.9" y="165">14.5</text>
+<path fill="var(--win)" d="M387 176h25.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-25.9z"/>
+<line x1="420" y1="174" x2="420" y2="192" class="usual"/>
+<text x="426" y="187">21.8</text>
+<path fill="var(--win)" d="M387 198h25.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-25.2z"/>
+<line x1="418.6" y1="196" x2="418.6" y2="214" class="usual"/>
+<text x="424.6" y="209">21.3</text>
+<path fill="var(--win)" d="M387 220h95.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-95.3z"/>
+<line x1="482.6" y1="218" x2="482.6" y2="236" class="usual"/>
+<text x="492.3" y="231">72.3</text>
+<path fill="var(--win)" d="M387 242h29.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-29.5z"/>
+<line x1="421.3" y1="240" x2="421.3" y2="258" class="usual"/>
+<text x="427.3" y="253">24.4</text>
+<path fill="var(--win)" d="M387 264h26.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-26.2z"/>
+<line x1="416.8" y1="262" x2="416.8" y2="280" class="usual"/>
+<text x="423.2" y="275">21.9</text>
+<path fill="var(--win)" d="M387 286h34a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-34z"/>
+<line x1="423.7" y1="284" x2="423.7" y2="302" class="usual"/>
+<text x="431" y="297">27.7</text>
+<path fill="var(--win)" d="M387 308h30.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-30.3z"/>
+<line x1="417.1" y1="306" x2="417.1" y2="324" class="usual"/>
+<text x="427.3" y="319">24.9</text>
+<path fill="var(--win)" d="M387 330h19.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-19.3z"/>
+<line x1="406.8" y1="328" x2="406.8" y2="346" class="usual"/>
+<text x="416.3" y="341">16.9</text>
+<path fill="var(--win)" d="M387 352h25.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-25.3z"/>
+<line x1="413.7" y1="350" x2="413.7" y2="368" class="usual"/>
+<text x="422.3" y="363">21.3</text>
+<path fill="var(--win)" d="M387 374h31.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-31.9z"/>
+<line x1="421.7" y1="372" x2="421.7" y2="390" class="usual"/>
+<text x="428.9" y="385">26.1</text>
+<path fill="var(--win)" d="M387 396h143a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-143z"/>
+<line x1="565.1" y1="394" x2="565.1" y2="412" class="usual"/>
+<text x="571.1" y="407">107</text>
+<path fill="var(--win)" d="M387 418h11.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-11.2z"/>
+<line x1="398.2" y1="416" x2="398.2" y2="434" class="usual"/>
+<text x="408.2" y="429">11.0</text>
+<path fill="var(--win)" d="M387 440h34.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-34.3z"/>
+<line x1="424.2" y1="438" x2="424.2" y2="456" class="usual"/>
+<text x="431.3" y="451">27.9</text>
+<path fill="var(--win)" d="M387 462h28.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-28.7z"/>
+<line x1="418.5" y1="460" x2="418.5" y2="478" class="usual"/>
+<text x="425.7" y="473">23.8</text>
+<path fill="var(--win)" d="M387 484h110.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-110.6z"/>
+<line x1="501.3" y1="482" x2="501.3" y2="500" class="usual"/>
+<text x="507.6" y="495">83.4</text>
+<path fill="var(--win)" d="M387 506h13.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-13.8z"/>
+<line x1="407.3" y1="504" x2="407.3" y2="522" class="usual"/>
+<text x="413.3" y="517">13.0</text>
+<path fill="var(--win)" d="M387 528h13.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-13.4z"/>
+<line x1="407.6" y1="526" x2="407.6" y2="544" class="usual"/>
+<text x="413.6" y="539">12.7</text>
+<path fill="var(--win)" d="M387 550h10.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-10.5z"/>
+<line x1="401.1" y1="548" x2="401.1" y2="566" class="usual"/>
+<text x="407.5" y="561">10.6</text>
+<path fill="var(--win)" d="M387 572h17.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-17.8z"/>
+<line x1="409.5" y1="570" x2="409.5" y2="588" class="usual"/>
+<text x="415.5" y="583">15.8</text>
+<path fill="var(--win)" d="M387 594h15.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-15.4z"/>
+<line x1="407.5" y1="592" x2="407.5" y2="610" class="usual"/>
+<text x="413.5" y="605">14.1</text>
+<path fill="var(--win)" d="M387 616h34.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-34.8z"/>
+<line x1="426.2" y1="614" x2="426.2" y2="632" class="usual"/>
+<text x="432.2" y="627">28.2</text>
+<path fill="var(--win)" d="M387 638h26.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-26.1z"/>
+<line x1="420" y1="636" x2="420" y2="654" class="usual"/>
+<text x="426" y="649">21.9</text>
+<path fill="var(--win)" d="M387 660h30.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-30.6z"/>
+<line x1="421" y1="658" x2="421" y2="676" class="usual"/>
+<text x="427.6" y="671">25.2</text>
+<path fill="var(--win)" d="M387 682h49.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-49.7z"/>
+<line x1="439.6" y1="680" x2="439.6" y2="698" class="usual"/>
+<text x="446.7" y="693">39.1</text>
+<path fill="var(--win)" d="M387 704h173a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-173z"/>
+<line x1="567" y1="702" x2="567" y2="720" class="usual"/>
+<text x="573" y="715">129</text>
+<path fill="var(--win)" d="M387 726h13.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-13.4z"/>
+<line x1="405.2" y1="724" x2="405.2" y2="742" class="usual"/>
+<text x="411.2" y="737">12.6</text>
+<path fill="var(--win)" d="M387 748h13.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-13.1z"/>
+<line x1="404.9" y1="746" x2="404.9" y2="764" class="usual"/>
+<text x="410.9" y="759">12.4</text>
+<path fill="var(--win)" d="M387 770h27.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-27.9z"/>
+<line x1="423.2" y1="768" x2="423.2" y2="786" class="usual"/>
+<text x="429.2" y="781">23.2</text>
+<path fill="var(--win)" d="M387 792h30.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-30.2z"/>
+<line x1="420" y1="790" x2="420" y2="808" class="usual"/>
+<text x="427.2" y="803">24.9</text>
+<path fill="var(--win)" d="M387 814h18.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-18.8z"/>
+<text x="415.8" y="825">16.6</text>
+<path fill="var(--win)" d="M387 836h16.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-16.1z"/>
+<line x1="404.7" y1="834" x2="404.7" y2="852" class="usual"/>
+<text x="413.1" y="847">14.6</text>
+<path fill="var(--win)" d="M387 858h18.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-18.4z"/>
+<line x1="404.8" y1="856" x2="404.8" y2="874" class="usual"/>
+<text x="415.4" y="869">16.3</text>
+<path fill="var(--win)" d="M387 880h21a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-21z"/>
+<line x1="416.8" y1="878" x2="416.8" y2="896" class="usual"/>
+<text x="422.8" y="891">18.2</text>
+<path fill="var(--win)" d="M387 902h24.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-24.9z"/>
+<line x1="421.3" y1="900" x2="421.3" y2="918" class="usual"/>
+<text x="427.3" y="913">21.0</text>
+<path fill="var(--win)" d="M387 924h22a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-22z"/>
+<line x1="413.3" y1="922" x2="413.3" y2="940" class="usual"/>
+<text x="419.3" y="935">19.0</text>
+<path fill="var(--win)" d="M387 946h17.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-17.7z"/>
+<line x1="411.9" y1="944" x2="411.9" y2="962" class="usual"/>
+<text x="417.9" y="957">15.8</text>
+<path fill="var(--win)" d="M387 968h51.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-51.4z"/>
+<line x1="443.1" y1="966" x2="443.1" y2="984" class="usual"/>
+<text x="449.1" y="979">40.3</text>
+<path fill="var(--win)" d="M387 990h39.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-39.9z"/>
+<line x1="433.5" y1="988" x2="433.5" y2="1006" class="usual"/>
+<text x="439.5" y="1001">32.0</text>
+<path fill="var(--win)" d="M387 1012h30.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-30.6z"/>
+<line x1="423.7" y1="1010" x2="423.7" y2="1028" class="usual"/>
+<text x="429.7" y="1023">25.2</text>
+<line x1="387" y1="84" x2="387" y2="1030" class="base"/>
+<text x="625" y="76" class="head">Sustained peak MiB</text>
+<path fill="var(--win)" d="M625 88h28a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-28z"/>
+<text x="663" y="99">1,305</text>
+<path fill="var(--win)" d="M625 110h26.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-26.2z"/>
+<text x="661.2" y="121">1,232</text>
+<path fill="var(--win)" d="M625 132h28.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-28.5z"/>
+<text x="663.5" y="143">1,327</text>
+<path fill="var(--win)" d="M625 154h24.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-24.6z"/>
+<text x="659.6" y="165">1,166</text>
+<path fill="var(--win)" d="M625 176h31.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-31.2z"/>
+<text x="666.2" y="187">1,438</text>
+<path fill="var(--win)" d="M625 198h27.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-27.5z"/>
+<text x="662.5" y="209">1,284</text>
+<path fill="var(--win)" d="M625 220h31.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-31.4z"/>
+<text x="666.4" y="231">1,444</text>
+<path fill="var(--win)" d="M625 242h27.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-27.9z"/>
+<text x="662.9" y="253">1,302</text>
+<path fill="var(--win)" d="M625 264h27.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-27.8z"/>
+<text x="662.8" y="275">1,300</text>
+<path fill="var(--win)" d="M625 286h32.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-32.9z"/>
+<text x="667.9" y="297">1,506</text>
+<path fill="var(--win)" d="M625 308h28.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-28.2z"/>
+<text x="663.2" y="319">1,313</text>
+<path fill="var(--win)" d="M625 330h24.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-24.9z"/>
+<text x="659.9" y="341">1,180</text>
+<path fill="var(--win)" d="M625 352h28.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-28.1z"/>
+<text x="663.1" y="363">1,312</text>
+<path fill="var(--win)" d="M625 374h27.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-27.1z"/>
+<text x="662.1" y="385">1,271</text>
+<path fill="var(--win)" d="M625 396h23.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-23.4z"/>
+<text x="658.4" y="407">1,120</text>
+<path fill="var(--win)" d="M625 418h23.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-23.4z"/>
+<text x="658.4" y="429">1,120</text>
+<path fill="var(--win)" d="M625 440h29a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-29z"/>
+<text x="664" y="451">1,348</text>
+<path fill="var(--win)" d="M625 462h29.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-29.6z"/>
+<text x="664.6" y="473">1,371</text>
+<path fill="var(--win)" d="M625 484h33.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-33.7z"/>
+<text x="668.7" y="495">1,538</text>
+<path fill="var(--win)" d="M625 506h23.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-23.8z"/>
+<text x="658.8" y="517">1,134</text>
+<path fill="var(--win)" d="M625 528h22.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-22.2z"/>
+<text x="657.2" y="539">1,070</text>
+<path fill="var(--win)" d="M625 550h23.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-23.5z"/>
+<text x="658.5" y="561">1,121</text>
+<path fill="var(--win)" d="M625 572h26.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-26.6z"/>
+<text x="661.6" y="583">1,250</text>
+<path fill="var(--win)" d="M625 594h24.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-24.3z"/>
+<text x="659.3" y="605">1,153</text>
+<path fill="var(--win)" d="M625 616h27.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-27.3z"/>
+<text x="662.3" y="627">1,276</text>
+<path fill="var(--win)" d="M625 638h27.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-27.4z"/>
+<text x="662.4" y="649">1,282</text>
+<path fill="var(--win)" d="M625 660h46.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-46.8z"/>
+<text x="681.8" y="671">2,074</text>
+<path fill="var(--win)" d="M625 682h52.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-52.8z"/>
+<text x="687.8" y="693">2,317</text>
+<path fill="var(--win)" d="M625 704h176a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-176z"/>
+<text x="811" y="715">7,349</text>
+<path fill="var(--win)" d="M625 726h25.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-25.1z"/>
+<text x="660.1" y="737">1,188</text>
+<path fill="var(--win)" d="M625 748h22.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-22.3z"/>
+<text x="657.3" y="759">1,074</text>
+<path fill="var(--win)" d="M625 770h26.5a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-26.5z"/>
+<text x="661.5" y="781">1,245</text>
+<path fill="var(--win)" d="M625 792h30.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-30.9z"/>
+<text x="665.9" y="803">1,423</text>
+<path fill="var(--win)" d="M625 814h29.8a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-29.8z"/>
+<text x="664.8" y="825">1,380</text>
+<path fill="var(--win)" d="M625 836h23.6a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-23.6z"/>
+<text x="658.6" y="847">1,127</text>
+<path fill="var(--win)" d="M625 858h24a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-24z"/>
+<text x="659" y="869">1,143</text>
+<path fill="var(--win)" d="M625 880h29.3a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-29.3z"/>
+<text x="664.3" y="891">1,359</text>
+<path fill="var(--win)" d="M625 902h27.7a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-27.7z"/>
+<text x="662.7" y="913">1,295</text>
+<path fill="var(--win)" d="M625 924h28.9a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-28.9z"/>
+<text x="663.9" y="935">1,345</text>
+<path fill="var(--win)" d="M625 946h26.1a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-26.1z"/>
+<text x="661.1" y="957">1,227</text>
+<path fill="var(--win)" d="M625 968h29.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-29.2z"/>
+<text x="664.2" y="979">1,357</text>
+<path fill="var(--win)" d="M625 990h26.4a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-26.4z"/>
+<text x="661.4" y="1001">1,240</text>
+<path fill="var(--win)" d="M625 1012h29.2a4 4 0 0 1 4 4v6a4 4 0 0 1 -4 4h-29.2z"/>
+<text x="664.2" y="1023">1,355</text>
+<line x1="625" y1="84" x2="625" y2="1030" class="base"/>
+</svg>
