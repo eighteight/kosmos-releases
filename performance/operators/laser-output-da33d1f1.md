@@ -8,6 +8,7 @@ A line breaks where the workload, computer or baseline changed, since the values
 
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Sustained peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.185](../reports/0.1.185/darwin-arm64.md) | darwin/arm64 | 58.04 | — | 14.53 | 1244.61 | 1262.03 | ac85687e08d6 | GPU preview; Helios unavailable |
 | [0.1.184](../reports/0.1.184/win32-x64.md) | win32/x64 | 59.91 | — | 21.34 | 1206.59 | 1312.35 | ac85687e08d6 | GPU preview; Helios unavailable |
 | [0.1.183](../reports/0.1.183/darwin-arm64.md) | darwin/arm64 | 57.94 | — | 18.23 | 1170.11 | 1181.56 | ac85687e08d6 | GPU preview; Helios unavailable |
 | [0.1.182](../reports/0.1.182/win32-x64.md) | win32/x64 | 59.80 | — | 19.40 | 1305.20 | 1419.12 | ac85687e08d6 | GPU preview; Helios unavailable |
