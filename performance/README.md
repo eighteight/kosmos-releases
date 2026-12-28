@@ -12,6 +12,358 @@ Comparisons use the median over the shared operators and only notable changes. T
 
 A change is listed as notable when it is more than 5% outside the range of the last 5 comparable releases (at least 3) and at least 20% away from their median. Small differences are ordinary variation between runs. Comparable means the same computer and the same operator workload.
 
+## macOS arm64
+
+Median over the 27 operators measured in every release.
+
+| Release | FPS | CPU % | Memory MiB | Sustained peak MiB | Notably worse | Notably better | Notes |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.183](reports/0.1.183/darwin-arm64.md) | 57.98 | 43.00 | 1054.56 | 1072.38 | 5 | 7 | New: trim-paths |
+| [0.1.181](reports/0.1.181/darwin-arm64.md) | 57.96 | 33.89 | 1395.85 | — | 2 | 2 |  |
+| [0.1.179](reports/0.1.179/darwin-arm64.md) | 57.98 | 35.93 | 1300.33 | — | 1 | 0 |  |
+| [0.1.177](reports/0.1.177/darwin-arm64.md) | 57.97 | 37.05 | 1143.77 | — | 0 | 10 |  |
+| [0.1.175](reports/0.1.175/darwin-arm64.md) | 58.00 | 39.04 | 1158.41 | — | 13 | 14 |  |
+| [0.1.172](reports/0.1.172/darwin-arm64.md) | 58.84 | 35.23 | 1412.28 | — | 0 | 0 | New: remap, switch |
+| [0.1.170](reports/0.1.170/darwin-arm64.md) | 56.85 | 34.32 | 1398.86 | — | 1 | 0 |  |
+| [0.1.168](reports/0.1.168/darwin-arm64.md) | 58.07 | 37.26 | 1363.64 | — | 0 | 2 |  |
+| [0.1.166](reports/0.1.166/darwin-arm64.md) | 55.96 | 35.02 | 1397.82 | — | 5 | 5 |  |
+| [0.1.165](reports/0.1.165/darwin-arm64.md) | 57.99 | 33.48 | 1179.60 | — | 4 | 11 |  |
+| [0.1.162](reports/0.1.162/darwin-arm64.md) | 55.95 | 42.80 | 1360.98 | — | 0 | 0 |  |
+| [0.1.160](reports/0.1.160/darwin-arm64.md) | 58.01 | 42.57 | 1346.83 | — | 0 | 1 |  |
+| [0.1.158](reports/0.1.158/darwin-arm64.md) | 58.02 | 43.42 | 1351.87 | — | 0 | 1 |  |
+| [0.1.155](reports/0.1.155/darwin-arm64.md) | 56.01 | 43.77 | 1359.05 | — | 4 | 0 |  |
+| [0.1.153](reports/0.1.153/darwin-arm64.md) | 57.98 | 44.19 | 1102.44 | — | 2 | 5 |  |
+| [0.1.152](reports/0.1.152/darwin-arm64.md) | 58.01 | 43.98 | 1190.42 | — | 2 | 4 | Workload changed for 14 operators |
+| [0.1.150](reports/0.1.150/darwin-arm64.md) | 58.80 | 35.04 | 1106.89 | — | 0 | 45 | Workload changed: display |
+| [0.1.148](reports/0.1.148/darwin-arm64.md) | 55.93 | 48.53 | 1507.30 | — | 0 | 1 | New: audio-analysis, vector-shapes, model-player, wireframe, vector-transform, vector-image |
+| [0.1.145](reports/0.1.145/darwin-arm64.md) | 57.95 | 68.31 | 1331.56 | — | 7 | 4 |  |
+| [0.1.143](reports/0.1.143/darwin-arm64.md) | 55.99 | 51.61 | 1498.99 | — | — | — |  |
+| [0.1.142](reports/0.1.142/darwin-arm64.md) | 57.96 | 51.59 | 1498.14 | — | — | — |  |
+| [0.1.137](reports/0.1.137/darwin-arm64.md) | 57.95 | 49.39 | 1493.09 | — | — | — | New baseline; New: gaussian-blur, levels, curves, hue-saturation |
+| [0.1.135](reports/0.1.135/darwin-arm64.md) | 55.94 | 52.83 | 1477.16 | — | 0 | 0 |  |
+| [0.1.133](reports/0.1.133/darwin-arm64.md) | 55.97 | 54.65 | 1480.66 | — | 0 | 0 |  |
+| [0.1.131](reports/0.1.131/darwin-arm64.md) | 56.91 | 52.40 | 1479.72 | — | 0 | 0 |  |
+| [0.1.129](reports/0.1.129/darwin-arm64.md) | 55.92 | 50.41 | 1492.06 | — | 1 | 1 |  |
+| [0.1.127](reports/0.1.127/darwin-arm64.md) | 57.94 | 45.05 | 1430.42 | — | 1 | 3 | New: slit-scan, feedback |
+| [0.1.125](reports/0.1.125/darwin-arm64.md) | 55.89 | 50.51 | 1481.95 | — | 4 | 2 |  |
+| [0.1.123](reports/0.1.123/darwin-arm64.md) | 55.96 | 50.46 | 1332.89 | — | 4 | 0 |  |
+| [0.1.118](reports/0.1.118/darwin-arm64.md) | 57.92 | 64.70 | 1306.61 | — | 4 | 0 | New: texture-share |
+| [0.1.116](reports/0.1.116/darwin-arm64.md) | 57.94 | 69.70 | 1179.19 | — | 6 | 4 |  |
+| [0.1.114](reports/0.1.114/darwin-arm64.md) | 57.80 | 59.33 | 1304.38 | — | — | — |  |
+| [0.1.110](reports/0.1.110/darwin-arm64.md) | 57.95 | 73.59 | 1266.17 | — | — | — |  |
+| [0.1.105](reports/0.1.105/darwin-arm64.md) | 57.99 | 49.53 | 1352.78 | — | — | — |  |
+
+Values are medians over the shared operators. Sustained peak is the second-highest of the 15 one-second memory samples; releases that predate this measurement show —, and their single-sample maximum remains in the JSON.
+
+### Latest release on macOS arm64
+
+![Each operator's FPS, CPU and sustained peak memory in 0.1.183, beside its usual value](charts/reports/0.1.183/darwin-arm64.svg)
+
+### Notable changes on macOS arm64
+
+#### 0.1.183
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 31.50 | 56.59 | +80% | Worse |
+| [video-laser](operators/video-laser-433d538c.md) | CPU % | 38.55 | 60.27 | +56% | Worse |
+| [granular](operators/granular-5ec7f7c5.md) | CPU % | 38.40 | 59.61 | +55% | Worse |
+| [movie](operators/movie-624789dd.md) | CPU % | 73.57 | 113.52 | +54% | Worse |
+| [vector-image](operators/vector-image-117aafee.md) | CPU % | 26.07 | 37.92 | +45% | Worse |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | CPU % | 85.75 | 20.32 | -76% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | memory MiB | 1196.94 | 647.81 | -46% | Better |
+| [movie](operators/movie-624789dd.md) | memory MiB | 1335.50 | 992.28 | -26% | Better |
+| [value](operators/value-a0b7821a.md) | memory MiB | 980.28 | 771.91 | -21% | Better |
+| [vector-transform](operators/vector-transform-e23912ca.md) | memory MiB | 1422.24 | 1125.33 | -21% | Better |
+| [video-input](operators/video-input-c2206e74.md) | memory MiB | 1465.06 | 1162.14 | -21% | Better |
+| [vector-image](operators/vector-image-117aafee.md) | memory MiB | 1463.85 | 1162.67 | -21% | Better |
+
+#### 0.1.181
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 49.64 | 93.52 | +88% | Worse |
+| [feedback](operators/feedback-92da1327.md) | CPU % | 50.56 | 94.58 | +87% | Worse |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 40.52 | 29.11 | -28% | Better |
+| [curves](operators/curves-8e8e9409.md) | CPU % | 40.25 | 29.06 | -28% | Better |
+
+#### 0.1.179
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [granular](operators/granular-5ec7f7c5.md) | CPU % | 38.21 | 48.81 | +28% | Worse |
+
+#### 0.1.177
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [audio-analysis](operators/audio-analysis-fd517261.md) | CPU % | 93.76 | 29.43 | -69% | Better |
+| [feedback](operators/feedback-92da1327.md) | CPU % | 86.87 | 36.28 | -58% | Better |
+| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 84.97 | 38.03 | -55% | Better |
+| [waveform](operators/waveform-fe418118.md) | CPU % | 105.37 | 47.31 | -55% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | memory MiB | 1189.95 | 696.89 | -41% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 89.74 | 57.06 | -36% | Better |
+| [audio-analysis](operators/audio-analysis-fd517261.md) | memory MiB | 1233.92 | 862.20 | -30% | Better |
+| [prompt-shaper](operators/prompt-shaper-795265fe.md) | memory MiB | 1131.78 | 830.55 | -27% | Better |
+| [media:picture](operators/media-picture-729c3588.md) | memory MiB | 884.09 | 659.08 | -25% | Better |
+| [contours](operators/contours-dd4e621f.md) | memory MiB | 1530.96 | 1218.45 | -20% | Better |
+
+#### 0.1.175
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [curves](operators/curves-8e8e9409.md) | CPU % | 30.48 | 57.97 | +90% | Worse |
+| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 34.25 | 60.69 | +77% | Worse |
+| [hue-saturation](operators/hue-saturation-a6c278f1.md) | CPU % | 29.49 | 50.73 | +72% | Worse |
+| [levels](operators/levels-1a9fd7d8.md) | CPU % | 32.37 | 53.73 | +66% | Worse |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 31.65 | 51.87 | +64% | Worse |
+| [audio-output](operators/audio-output-ac0c86e8.md) | CPU % | 59.25 | 94.02 | +59% | Worse |
+| [audio-input](operators/audio-input-e67419db.md) | CPU % | 44.04 | 66.10 | +50% | Worse |
+| [texture-share](operators/texture-share-ed1acba9.md) | CPU % | 26.54 | 39.01 | +47% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 39.76 | 56.96 | +43% | Worse |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 31.50 | 44.97 | +43% | Worse |
+| [wireframe](operators/wireframe-79f33869.md) | CPU % | 33.66 | 47.96 | +42% | Worse |
+| [video-laser](operators/video-laser-433d538c.md) | CPU % | 39.18 | 54.70 | +40% | Worse |
+| [video-input](operators/video-input-c2206e74.md) | CPU % | 37.26 | 51.61 | +38% | Worse |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | CPU % | 99.45 | 34.62 | -65% | Better |
+| [shader](operators/shader-8d2155f4.md) | CPU % | 102.24 | 41.67 | -59% | Better |
+| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 86.14 | 49.64 | -42% | Better |
+| [feedback](operators/feedback-92da1327.md) | CPU % | 86.87 | 50.56 | -42% | Better |
+| [shader](operators/shader-8d2155f4.md) | memory MiB | 1561.78 | 1069.16 | -32% | Better |
+| [feedback](operators/feedback-92da1327.md) | memory MiB | 1585.69 | 1137.66 | -28% | Better |
+| [slit-scan](operators/slit-scan-79011bf9.md) | memory MiB | 1543.33 | 1117.34 | -28% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 90.81 | 66.73 | -27% | Better |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | memory MiB | 1581.61 | 1167.58 | -26% | Better |
+| [granular](operators/granular-5ec7f7c5.md) | memory MiB | 1613.17 | 1230.20 | -24% | Better |
+| [curves](operators/curves-8e8e9409.md) | memory MiB | 1427.73 | 1106.59 | -22% | Better |
+| [hue-saturation](operators/hue-saturation-a6c278f1.md) | memory MiB | 1397.30 | 1088.59 | -22% | Better |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | memory MiB | 1430.84 | 1117.67 | -22% | Better |
+| [texture-share](operators/texture-share-ed1acba9.md) | memory MiB | 1479.99 | 1177.89 | -20% | Better |
+
+#### 0.1.170
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [osc-in](operators/osc-in-67f38174.md) | CPU % | 16.20 | 84.82 | +423% | Worse |
+
+#### 0.1.168
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [vector-image](operators/vector-image-117aafee.md) | CPU % | 60.64 | 23.04 | -62% | Better |
+| [hue-saturation](operators/hue-saturation-a6c278f1.md) | CPU % | 51.77 | 26.99 | -48% | Better |
+
+#### 0.1.166
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [osc-in](operators/osc-in-67f38174.md) | CPU % | 15.29 | 77.02 | +404% | Worse |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | CPU % | 22.02 | 83.58 | +280% | Worse |
+| [audio-analysis](operators/audio-analysis-fd517261.md) | CPU % | 28.54 | 94.39 | +231% | Worse |
+| [waveform](operators/waveform-fe418118.md) | CPU % | 52.99 | 106.09 | +100% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 916.47 | 1179.11 | +29% | Worse |
+| [vector-image](operators/vector-image-117aafee.md) | CPU % | 60.64 | 24.64 | -59% | Better |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 62.75 | 27.52 | -56% | Better |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 55.09 | 25.97 | -53% | Better |
+| [wireframe](operators/wireframe-79f33869.md) | CPU % | 50.00 | 33.66 | -33% | Better |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 50.32 | 35.91 | -29% | Better |
+
+#### 0.1.165
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [shader](operators/shader-8d2155f4.md) | CPU % | 66.08 | 100.31 | +52% | Worse |
+| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 61.17 | 90.73 | +48% | Worse |
+| [feedback](operators/feedback-92da1327.md) | CPU % | 62.63 | 86.15 | +38% | Worse |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 70.80 | 94.77 | +34% | Worse |
+| [levels](operators/levels-1a9fd7d8.md) | CPU % | 64.50 | 29.96 | -54% | Better |
+| [curves](operators/curves-8e8e9409.md) | CPU % | 63.11 | 29.55 | -53% | Better |
+| [hue-saturation](operators/hue-saturation-a6c278f1.md) | CPU % | 61.34 | 29.49 | -52% | Better |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 62.75 | 32.36 | -48% | Better |
+| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 60.87 | 33.48 | -45% | Better |
+| [granular](operators/granular-5ec7f7c5.md) | CPU % | 62.98 | 35.54 | -44% | Better |
+| [vector-shapes](operators/vector-shapes-a7c86c57.md) | CPU % | 47.13 | 26.73 | -43% | Better |
+| [video-input](operators/video-input-c2206e74.md) | CPU % | 60.73 | 36.38 | -40% | Better |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 55.09 | 39.99 | -27% | Better |
+| [wireframe](operators/wireframe-79f33869.md) | CPU % | 50.00 | 37.48 | -25% | Better |
+| [vector-image](operators/vector-image-117aafee.md) | memory MiB | 1503.96 | 1171.10 | -22% | Better |
+
+#### 0.1.160
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 54.91 | 42.80 | -22% | Better |
+
+#### 0.1.158
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [video-laser](operators/video-laser-433d538c.md) | CPU % | 62.99 | 44.34 | -30% | Better |
+
+#### 0.1.155
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [prompt-shaper](operators/prompt-shaper-795265fe.md) | CPU % | 5.77 | 17.12 | +197% | Worse |
+| [vector-transform](operators/vector-transform-e23912ca.md) | CPU % | 20.10 | 45.07 | +124% | Worse |
+| [vector-image](operators/vector-image-117aafee.md) | CPU % | 31.22 | 58.88 | +89% | Worse |
+| [vector-shapes](operators/vector-shapes-a7c86c57.md) | CPU % | 31.84 | 49.85 | +57% | Worse |
+
+#### 0.1.153
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [audio-output](operators/audio-output-ac0c86e8.md) | CPU % | 69.07 | 92.47 | +34% | Worse |
+| [movie](operators/movie-624789dd.md) | CPU % | 71.19 | 93.92 | +32% | Worse |
+| [media:picture](operators/media-picture-729c3588.md) | CPU % | 34.67 | 7.75 | -78% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 72.42 | 44.19 | -39% | Better |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | CPU % | 28.77 | 18.33 | -36% | Better |
+| [media:picture](operators/media-picture-729c3588.md) | memory MiB | 1265.87 | 816.94 | -35% | Better |
+| [movie](operators/movie-624789dd.md) | memory MiB | 1497.66 | 1068.61 | -29% | Better |
+
+#### 0.1.152
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [audio-input](operators/audio-input-e67419db.md) | CPU % | 43.65 | 60.72 | +39% | Worse |
+| [audio-output](operators/audio-output-ac0c86e8.md) | CPU % | 67.90 | 86.46 | +27% | Worse |
+| [media:picture](operators/media-picture-729c3588.md) | CPU % | 36.86 | 8.62 | -77% | Better |
+| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 43.36 | 15.46 | -64% | Better |
+| [media:picture](operators/media-picture-729c3588.md) | memory MiB | 1265.87 | 959.09 | -24% | Better |
+| [laser-output](operators/laser-output-da33d1f1.md) | memory MiB | 1536.69 | 1190.42 | -23% | Better |
+
+#### 0.1.150
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [shader](operators/shader-8d2155f4.md) | FPS | 27.97 | 58.80 | +110% | Better |
+| [video-input](operators/video-input-c2206e74.md) | CPU % | 260.25 | 38.37 | -85% | Better |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 153.15 | 33.51 | -78% | Better |
+| [shader](operators/shader-8d2155f4.md) | CPU % | 169.98 | 39.23 | -77% | Better |
+| [media:picture](operators/media-picture-729c3588.md) | CPU % | 37.86 | 10.51 | -72% | Better |
+| [hue-saturation](operators/hue-saturation-a6c278f1.md) | CPU % | 86.73 | 32.58 | -62% | Better |
+| [curves](operators/curves-8e8e9409.md) | CPU % | 89.68 | 35.37 | -61% | Better |
+| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 86.84 | 35.35 | -59% | Better |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | CPU % | 85.79 | 35.04 | -59% | Better |
+| [feedback](operators/feedback-92da1327.md) | CPU % | 87.80 | 36.48 | -58% | Better |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 85.14 | 35.42 | -58% | Better |
+| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 91.95 | 39.77 | -57% | Better |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 92.71 | 40.88 | -56% | Better |
+| [granular](operators/granular-5ec7f7c5.md) | CPU % | 85.94 | 39.23 | -54% | Better |
+| [text](operators/text-1e1d0f25.md) | CPU % | 54.06 | 27.20 | -50% | Better |
+| [levels](operators/levels-1a9fd7d8.md) | CPU % | 90.71 | 46.45 | -49% | Better |
+| [texture-share](operators/texture-share-ed1acba9.md) | CPU % | 52.71 | 28.80 | -45% | Better |
+| [video-laser](operators/video-laser-433d538c.md) | CPU % | 101.97 | 57.12 | -44% | Better |
+| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 43.36 | 24.29 | -44% | Better |
+| [shader](operators/shader-8d2155f4.md) | memory MiB | 1583.80 | 1013.33 | -36% | Better |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | memory MiB | 1646.34 | 1064.52 | -35% | Better |
+| [video-input](operators/video-input-c2206e74.md) | memory MiB | 1791.67 | 1169.27 | -35% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | memory MiB | 1033.70 | 712.61 | -31% | Better |
+| [curves](operators/curves-8e8e9409.md) | memory MiB | 1502.00 | 1036.16 | -31% | Better |
+| [key-trigger](operators/key-trigger-4284e1a8.md) | memory MiB | 1004.00 | 701.36 | -30% | Better |
+| [hue-saturation](operators/hue-saturation-a6c278f1.md) | memory MiB | 1476.05 | 1035.22 | -30% | Better |
+| [table](operators/table-3eb9810d.md) | memory MiB | 987.36 | 693.38 | -30% | Better |
+| [slit-scan](operators/slit-scan-79011bf9.md) | memory MiB | 1516.06 | 1064.91 | -30% | Better |
+| [granular](operators/granular-5ec7f7c5.md) | memory MiB | 1657.11 | 1166.72 | -30% | Better |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | memory MiB | 1562.14 | 1106.89 | -29% | Better |
+| [video-laser](operators/video-laser-433d538c.md) | memory MiB | 1633.91 | 1161.02 | -29% | Better |
+| [text](operators/text-1e1d0f25.md) | memory MiB | 1492.22 | 1060.99 | -29% | Better |
+| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 1000.78 | 714.63 | -29% | Better |
+| [texture-share](operators/texture-share-ed1acba9.md) | memory MiB | 1562.84 | 1123.83 | -28% | Better |
+| [feedback](operators/feedback-92da1327.md) | memory MiB | 1506.98 | 1089.48 | -28% | Better |
+| [contours](operators/contours-dd4e621f.md) | memory MiB | 1614.75 | 1173.31 | -27% | Better |
+| [number-text](operators/number-text-37b8aae7.md) | memory MiB | 1029.34 | 754.63 | -27% | Better |
+| [value](operators/value-a0b7821a.md) | memory MiB | 1011.25 | 742.69 | -27% | Better |
+| [comparator](operators/comparator-f3ffe11e.md) | memory MiB | 1020.17 | 761.19 | -25% | Better |
+| [osc-out](operators/osc-out-49a9e9e2.md) | memory MiB | 984.95 | 748.30 | -24% | Better |
+| [audio-input](operators/audio-input-e67419db.md) | memory MiB | 1583.67 | 1206.17 | -24% | Better |
+| [audio-output](operators/audio-output-ac0c86e8.md) | memory MiB | 1578.20 | 1205.58 | -24% | Better |
+| [slow-motion](operators/slow-motion-05557280.md) | memory MiB | 1994.91 | 1545.05 | -23% | Better |
+| [levels](operators/levels-1a9fd7d8.md) | memory MiB | 1510.16 | 1177.59 | -22% | Better |
+| [video-laser](operators/video-laser-433d538c.md) | FPS | 48.97 | 58.97 | +20% | Better |
+
+#### 0.1.148
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [waveform](operators/waveform-fe418118.md) | CPU % | 68.85 | 48.53 | -30% | Better |
+
+#### 0.1.145
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 43.36 | 86.26 | +99% | Worse |
+| [texture-share](operators/texture-share-ed1acba9.md) | CPU % | 52.71 | 97.32 | +85% | Worse |
+| [text](operators/text-1e1d0f25.md) | CPU % | 54.06 | 94.66 | +75% | Worse |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 84.95 | 129.73 | +53% | Worse |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | CPU % | 28.77 | 43.85 | +52% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 92.26 | 134.09 | +45% | Worse |
+| [video-laser](operators/video-laser-433d538c.md) | CPU % | 101.97 | 137.85 | +35% | Worse |
+| [text-in](operators/text-in-d0bf4b95.md) | memory MiB | 1158.31 | 844.39 | -27% | Better |
+| [value](operators/value-a0b7821a.md) | memory MiB | 1059.56 | 817.22 | -23% | Better |
+| [prompt-shaper](operators/prompt-shaper-795265fe.md) | memory MiB | 1058.31 | 829.31 | -22% | Better |
+| [number-text](operators/number-text-37b8aae7.md) | memory MiB | 1034.03 | 823.84 | -20% | Better |
+
+#### 0.1.129
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [prompt-shaper](operators/prompt-shaper-795265fe.md) | memory MiB | 875.38 | 1094.64 | +25% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 166.65 | 91.09 | -45% | Better |
+
+#### 0.1.127
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [text](operators/text-1e1d0f25.md) | CPU % | 87.58 | 124.93 | +43% | Worse |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 136.11 | 80.60 | -41% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 69.77 | 45.05 | -35% | Better |
+| [video-laser](operators/video-laser-433d538c.md) | CPU % | 143.28 | 99.15 | -31% | Better |
+
+#### 0.1.125
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [waveform](operators/waveform-fe418118.md) | CPU % | 67.56 | 136.32 | +102% | Worse |
+| [waveform](operators/waveform-fe418118.md) | memory MiB | 1210.20 | 1662.73 | +37% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | FPS | 51.92 | 33.97 | -35% | Worse |
+| [video-laser](operators/video-laser-433d538c.md) | FPS | 47.98 | 35.95 | -25% | Worse |
+| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 83.37 | 41.53 | -50% | Better |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 147.72 | 96.52 | -35% | Better |
+
+#### 0.1.123
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | FPS | 51.97 | 37.85 | -27% | Worse |
+| [text](operators/text-1e1d0f25.md) | memory MiB | 1179.64 | 1473.67 | +25% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 160.94 | 197.21 | +23% | Worse |
+| [table](operators/table-3eb9810d.md) | memory MiB | 797.11 | 960.19 | +20% | Worse |
+
+#### 0.1.118
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [value](operators/value-a0b7821a.md) | memory MiB | 835.06 | 1092.61 | +31% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 781.75 | 975.36 | +25% | Worse |
+| [number-text](operators/number-text-37b8aae7.md) | memory MiB | 829.80 | 1026.17 | +24% | Worse |
+| [comparator](operators/comparator-f3ffe11e.md) | memory MiB | 833.01 | 1010.08 | +21% | Worse |
+
+#### 0.1.116
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [audio-input](operators/audio-input-e67419db.md) | CPU % | 37.85 | 69.70 | +84% | Worse |
+| [shader](operators/shader-8d2155f4.md) | FPS | 28.99 | 10.55 | -64% | Worse |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | CPU % | 84.56 | 124.45 | +47% | Worse |
+| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 85.45 | 124.82 | +46% | Worse |
+| [granular](operators/granular-5ec7f7c5.md) | CPU % | 84.80 | 123.07 | +45% | Worse |
+| [shader](operators/shader-8d2155f4.md) | CPU % | 166.34 | 214.84 | +29% | Worse |
+| [video-input](operators/video-input-c2206e74.md) | memory MiB | 1600.34 | 1212.27 | -24% | Better |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 69.77 | 53.18 | -24% | Better |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | memory MiB | 1539.36 | 1174.86 | -24% | Better |
+| [granular](operators/granular-5ec7f7c5.md) | memory MiB | 1624.39 | 1290.16 | -21% | Better |
+
 ## Windows x64
 
 Median over the 27 operators measured in every release.
@@ -304,344 +656,11 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 | --- | --- | ---: | ---: | ---: | --- |
 | [osc-in](operators/osc-in-67f38174.md) | CPU % | 14.07 | 261.05 | +1756% | Worse |
 
-## macOS arm64
-
-Median over the 27 operators measured in every release.
-
-| Release | FPS | CPU % | Memory MiB | Sustained peak MiB | Notably worse | Notably better | Notes |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| [0.1.181](reports/0.1.181/darwin-arm64.md) | 57.96 | 33.89 | 1395.85 | — | 2 | 2 |  |
-| [0.1.179](reports/0.1.179/darwin-arm64.md) | 57.98 | 35.93 | 1300.33 | — | 1 | 0 |  |
-| [0.1.177](reports/0.1.177/darwin-arm64.md) | 57.97 | 37.05 | 1143.77 | — | 0 | 10 |  |
-| [0.1.175](reports/0.1.175/darwin-arm64.md) | 58.00 | 39.04 | 1158.41 | — | 13 | 14 |  |
-| [0.1.172](reports/0.1.172/darwin-arm64.md) | 58.84 | 35.23 | 1412.28 | — | 0 | 0 | New: remap, switch |
-| [0.1.170](reports/0.1.170/darwin-arm64.md) | 56.85 | 34.32 | 1398.86 | — | 1 | 0 |  |
-| [0.1.168](reports/0.1.168/darwin-arm64.md) | 58.07 | 37.26 | 1363.64 | — | 0 | 2 |  |
-| [0.1.166](reports/0.1.166/darwin-arm64.md) | 55.96 | 35.02 | 1397.82 | — | 5 | 5 |  |
-| [0.1.165](reports/0.1.165/darwin-arm64.md) | 57.99 | 33.48 | 1179.60 | — | 4 | 11 |  |
-| [0.1.162](reports/0.1.162/darwin-arm64.md) | 55.95 | 42.80 | 1360.98 | — | 0 | 0 |  |
-| [0.1.160](reports/0.1.160/darwin-arm64.md) | 58.01 | 42.57 | 1346.83 | — | 0 | 1 |  |
-| [0.1.158](reports/0.1.158/darwin-arm64.md) | 58.02 | 43.42 | 1351.87 | — | 0 | 1 |  |
-| [0.1.155](reports/0.1.155/darwin-arm64.md) | 56.01 | 43.77 | 1359.05 | — | 4 | 0 |  |
-| [0.1.153](reports/0.1.153/darwin-arm64.md) | 57.98 | 44.19 | 1102.44 | — | 2 | 5 |  |
-| [0.1.152](reports/0.1.152/darwin-arm64.md) | 58.01 | 43.98 | 1190.42 | — | 2 | 4 | Workload changed for 14 operators |
-| [0.1.150](reports/0.1.150/darwin-arm64.md) | 58.80 | 35.04 | 1106.89 | — | 0 | 45 | Workload changed: display |
-| [0.1.148](reports/0.1.148/darwin-arm64.md) | 55.93 | 48.53 | 1507.30 | — | 0 | 1 | New: audio-analysis, vector-shapes, model-player, wireframe, vector-transform, vector-image |
-| [0.1.145](reports/0.1.145/darwin-arm64.md) | 57.95 | 68.31 | 1331.56 | — | 7 | 4 |  |
-| [0.1.143](reports/0.1.143/darwin-arm64.md) | 55.99 | 51.61 | 1498.99 | — | — | — |  |
-| [0.1.142](reports/0.1.142/darwin-arm64.md) | 57.96 | 51.59 | 1498.14 | — | — | — |  |
-| [0.1.137](reports/0.1.137/darwin-arm64.md) | 57.95 | 49.39 | 1493.09 | — | — | — | New baseline; New: gaussian-blur, levels, curves, hue-saturation |
-| [0.1.135](reports/0.1.135/darwin-arm64.md) | 55.94 | 52.83 | 1477.16 | — | 0 | 0 |  |
-| [0.1.133](reports/0.1.133/darwin-arm64.md) | 55.97 | 54.65 | 1480.66 | — | 0 | 0 |  |
-| [0.1.131](reports/0.1.131/darwin-arm64.md) | 56.91 | 52.40 | 1479.72 | — | 0 | 0 |  |
-| [0.1.129](reports/0.1.129/darwin-arm64.md) | 55.92 | 50.41 | 1492.06 | — | 1 | 1 |  |
-| [0.1.127](reports/0.1.127/darwin-arm64.md) | 57.94 | 45.05 | 1430.42 | — | 1 | 3 | New: slit-scan, feedback |
-| [0.1.125](reports/0.1.125/darwin-arm64.md) | 55.89 | 50.51 | 1481.95 | — | 4 | 2 |  |
-| [0.1.123](reports/0.1.123/darwin-arm64.md) | 55.96 | 50.46 | 1332.89 | — | 4 | 0 |  |
-| [0.1.118](reports/0.1.118/darwin-arm64.md) | 57.92 | 64.70 | 1306.61 | — | 4 | 0 | New: texture-share |
-| [0.1.116](reports/0.1.116/darwin-arm64.md) | 57.94 | 69.70 | 1179.19 | — | 6 | 4 |  |
-| [0.1.114](reports/0.1.114/darwin-arm64.md) | 57.80 | 59.33 | 1304.38 | — | — | — |  |
-| [0.1.110](reports/0.1.110/darwin-arm64.md) | 57.95 | 73.59 | 1266.17 | — | — | — |  |
-| [0.1.105](reports/0.1.105/darwin-arm64.md) | 57.99 | 49.53 | 1352.78 | — | — | — |  |
-
-Values are medians over the shared operators. Sustained peak is the second-highest of the 15 one-second memory samples; releases that predate this measurement show —, and their single-sample maximum remains in the JSON.
-
-### Latest release on macOS arm64
-
-![Each operator's FPS, CPU and sustained peak memory in 0.1.181, beside its usual value](charts/reports/0.1.181/darwin-arm64.svg)
-
-### Notable changes on macOS arm64
-
-#### 0.1.181
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 49.64 | 93.52 | +88% | Worse |
-| [feedback](operators/feedback-92da1327.md) | CPU % | 50.56 | 94.58 | +87% | Worse |
-| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 40.52 | 29.11 | -28% | Better |
-| [curves](operators/curves-8e8e9409.md) | CPU % | 40.25 | 29.06 | -28% | Better |
-
-#### 0.1.179
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [granular](operators/granular-5ec7f7c5.md) | CPU % | 38.21 | 48.81 | +28% | Worse |
-
-#### 0.1.177
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [audio-analysis](operators/audio-analysis-fd517261.md) | CPU % | 93.76 | 29.43 | -69% | Better |
-| [feedback](operators/feedback-92da1327.md) | CPU % | 86.87 | 36.28 | -58% | Better |
-| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 84.97 | 38.03 | -55% | Better |
-| [waveform](operators/waveform-fe418118.md) | CPU % | 105.37 | 47.31 | -55% | Better |
-| [media:audio](operators/media-audio-b1ac70dd.md) | memory MiB | 1189.95 | 696.89 | -41% | Better |
-| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 89.74 | 57.06 | -36% | Better |
-| [audio-analysis](operators/audio-analysis-fd517261.md) | memory MiB | 1233.92 | 862.20 | -30% | Better |
-| [prompt-shaper](operators/prompt-shaper-795265fe.md) | memory MiB | 1131.78 | 830.55 | -27% | Better |
-| [media:picture](operators/media-picture-729c3588.md) | memory MiB | 884.09 | 659.08 | -25% | Better |
-| [contours](operators/contours-dd4e621f.md) | memory MiB | 1530.96 | 1218.45 | -20% | Better |
-
-#### 0.1.175
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [curves](operators/curves-8e8e9409.md) | CPU % | 30.48 | 57.97 | +90% | Worse |
-| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 34.25 | 60.69 | +77% | Worse |
-| [hue-saturation](operators/hue-saturation-a6c278f1.md) | CPU % | 29.49 | 50.73 | +72% | Worse |
-| [levels](operators/levels-1a9fd7d8.md) | CPU % | 32.37 | 53.73 | +66% | Worse |
-| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 31.65 | 51.87 | +64% | Worse |
-| [audio-output](operators/audio-output-ac0c86e8.md) | CPU % | 59.25 | 94.02 | +59% | Worse |
-| [audio-input](operators/audio-input-e67419db.md) | CPU % | 44.04 | 66.10 | +50% | Worse |
-| [texture-share](operators/texture-share-ed1acba9.md) | CPU % | 26.54 | 39.01 | +47% | Worse |
-| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 39.76 | 56.96 | +43% | Worse |
-| [contours](operators/contours-dd4e621f.md) | CPU % | 31.50 | 44.97 | +43% | Worse |
-| [wireframe](operators/wireframe-79f33869.md) | CPU % | 33.66 | 47.96 | +42% | Worse |
-| [video-laser](operators/video-laser-433d538c.md) | CPU % | 39.18 | 54.70 | +40% | Worse |
-| [video-input](operators/video-input-c2206e74.md) | CPU % | 37.26 | 51.61 | +38% | Worse |
-| [motion-blur](operators/motion-blur-e33abaaa.md) | CPU % | 99.45 | 34.62 | -65% | Better |
-| [shader](operators/shader-8d2155f4.md) | CPU % | 102.24 | 41.67 | -59% | Better |
-| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 86.14 | 49.64 | -42% | Better |
-| [feedback](operators/feedback-92da1327.md) | CPU % | 86.87 | 50.56 | -42% | Better |
-| [shader](operators/shader-8d2155f4.md) | memory MiB | 1561.78 | 1069.16 | -32% | Better |
-| [feedback](operators/feedback-92da1327.md) | memory MiB | 1585.69 | 1137.66 | -28% | Better |
-| [slit-scan](operators/slit-scan-79011bf9.md) | memory MiB | 1543.33 | 1117.34 | -28% | Better |
-| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 90.81 | 66.73 | -27% | Better |
-| [motion-blur](operators/motion-blur-e33abaaa.md) | memory MiB | 1581.61 | 1167.58 | -26% | Better |
-| [granular](operators/granular-5ec7f7c5.md) | memory MiB | 1613.17 | 1230.20 | -24% | Better |
-| [curves](operators/curves-8e8e9409.md) | memory MiB | 1427.73 | 1106.59 | -22% | Better |
-| [hue-saturation](operators/hue-saturation-a6c278f1.md) | memory MiB | 1397.30 | 1088.59 | -22% | Better |
-| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | memory MiB | 1430.84 | 1117.67 | -22% | Better |
-| [texture-share](operators/texture-share-ed1acba9.md) | memory MiB | 1479.99 | 1177.89 | -20% | Better |
-
-#### 0.1.170
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [osc-in](operators/osc-in-67f38174.md) | CPU % | 16.20 | 84.82 | +423% | Worse |
-
-#### 0.1.168
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [vector-image](operators/vector-image-117aafee.md) | CPU % | 60.64 | 23.04 | -62% | Better |
-| [hue-saturation](operators/hue-saturation-a6c278f1.md) | CPU % | 51.77 | 26.99 | -48% | Better |
-
-#### 0.1.166
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [osc-in](operators/osc-in-67f38174.md) | CPU % | 15.29 | 77.02 | +404% | Worse |
-| [speech-to-text](operators/speech-to-text-e45d2968.md) | CPU % | 22.02 | 83.58 | +280% | Worse |
-| [audio-analysis](operators/audio-analysis-fd517261.md) | CPU % | 28.54 | 94.39 | +231% | Worse |
-| [waveform](operators/waveform-fe418118.md) | CPU % | 52.99 | 106.09 | +100% | Worse |
-| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 916.47 | 1179.11 | +29% | Worse |
-| [vector-image](operators/vector-image-117aafee.md) | CPU % | 60.64 | 24.64 | -59% | Better |
-| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 62.75 | 27.52 | -56% | Better |
-| [contours](operators/contours-dd4e621f.md) | CPU % | 55.09 | 25.97 | -53% | Better |
-| [wireframe](operators/wireframe-79f33869.md) | CPU % | 50.00 | 33.66 | -33% | Better |
-| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 50.32 | 35.91 | -29% | Better |
-
-#### 0.1.165
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [shader](operators/shader-8d2155f4.md) | CPU % | 66.08 | 100.31 | +52% | Worse |
-| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 61.17 | 90.73 | +48% | Worse |
-| [feedback](operators/feedback-92da1327.md) | CPU % | 62.63 | 86.15 | +38% | Worse |
-| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 70.80 | 94.77 | +34% | Worse |
-| [levels](operators/levels-1a9fd7d8.md) | CPU % | 64.50 | 29.96 | -54% | Better |
-| [curves](operators/curves-8e8e9409.md) | CPU % | 63.11 | 29.55 | -53% | Better |
-| [hue-saturation](operators/hue-saturation-a6c278f1.md) | CPU % | 61.34 | 29.49 | -52% | Better |
-| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 62.75 | 32.36 | -48% | Better |
-| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 60.87 | 33.48 | -45% | Better |
-| [granular](operators/granular-5ec7f7c5.md) | CPU % | 62.98 | 35.54 | -44% | Better |
-| [vector-shapes](operators/vector-shapes-a7c86c57.md) | CPU % | 47.13 | 26.73 | -43% | Better |
-| [video-input](operators/video-input-c2206e74.md) | CPU % | 60.73 | 36.38 | -40% | Better |
-| [contours](operators/contours-dd4e621f.md) | CPU % | 55.09 | 39.99 | -27% | Better |
-| [wireframe](operators/wireframe-79f33869.md) | CPU % | 50.00 | 37.48 | -25% | Better |
-| [vector-image](operators/vector-image-117aafee.md) | memory MiB | 1503.96 | 1171.10 | -22% | Better |
-
-#### 0.1.160
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 54.91 | 42.80 | -22% | Better |
-
-#### 0.1.158
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [video-laser](operators/video-laser-433d538c.md) | CPU % | 62.99 | 44.34 | -30% | Better |
-
-#### 0.1.155
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [prompt-shaper](operators/prompt-shaper-795265fe.md) | CPU % | 5.77 | 17.12 | +197% | Worse |
-| [vector-transform](operators/vector-transform-e23912ca.md) | CPU % | 20.10 | 45.07 | +124% | Worse |
-| [vector-image](operators/vector-image-117aafee.md) | CPU % | 31.22 | 58.88 | +89% | Worse |
-| [vector-shapes](operators/vector-shapes-a7c86c57.md) | CPU % | 31.84 | 49.85 | +57% | Worse |
-
-#### 0.1.153
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [audio-output](operators/audio-output-ac0c86e8.md) | CPU % | 69.07 | 92.47 | +34% | Worse |
-| [movie](operators/movie-624789dd.md) | CPU % | 71.19 | 93.92 | +32% | Worse |
-| [media:picture](operators/media-picture-729c3588.md) | CPU % | 34.67 | 7.75 | -78% | Better |
-| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 72.42 | 44.19 | -39% | Better |
-| [speech-to-text](operators/speech-to-text-e45d2968.md) | CPU % | 28.77 | 18.33 | -36% | Better |
-| [media:picture](operators/media-picture-729c3588.md) | memory MiB | 1265.87 | 816.94 | -35% | Better |
-| [movie](operators/movie-624789dd.md) | memory MiB | 1497.66 | 1068.61 | -29% | Better |
-
-#### 0.1.152
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [audio-input](operators/audio-input-e67419db.md) | CPU % | 43.65 | 60.72 | +39% | Worse |
-| [audio-output](operators/audio-output-ac0c86e8.md) | CPU % | 67.90 | 86.46 | +27% | Worse |
-| [media:picture](operators/media-picture-729c3588.md) | CPU % | 36.86 | 8.62 | -77% | Better |
-| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 43.36 | 15.46 | -64% | Better |
-| [media:picture](operators/media-picture-729c3588.md) | memory MiB | 1265.87 | 959.09 | -24% | Better |
-| [laser-output](operators/laser-output-da33d1f1.md) | memory MiB | 1536.69 | 1190.42 | -23% | Better |
-
-#### 0.1.150
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [shader](operators/shader-8d2155f4.md) | FPS | 27.97 | 58.80 | +110% | Better |
-| [video-input](operators/video-input-c2206e74.md) | CPU % | 260.25 | 38.37 | -85% | Better |
-| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 153.15 | 33.51 | -78% | Better |
-| [shader](operators/shader-8d2155f4.md) | CPU % | 169.98 | 39.23 | -77% | Better |
-| [media:picture](operators/media-picture-729c3588.md) | CPU % | 37.86 | 10.51 | -72% | Better |
-| [hue-saturation](operators/hue-saturation-a6c278f1.md) | CPU % | 86.73 | 32.58 | -62% | Better |
-| [curves](operators/curves-8e8e9409.md) | CPU % | 89.68 | 35.37 | -61% | Better |
-| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 86.84 | 35.35 | -59% | Better |
-| [motion-blur](operators/motion-blur-e33abaaa.md) | CPU % | 85.79 | 35.04 | -59% | Better |
-| [feedback](operators/feedback-92da1327.md) | CPU % | 87.80 | 36.48 | -58% | Better |
-| [contours](operators/contours-dd4e621f.md) | CPU % | 85.14 | 35.42 | -58% | Better |
-| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 91.95 | 39.77 | -57% | Better |
-| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 92.71 | 40.88 | -56% | Better |
-| [granular](operators/granular-5ec7f7c5.md) | CPU % | 85.94 | 39.23 | -54% | Better |
-| [text](operators/text-1e1d0f25.md) | CPU % | 54.06 | 27.20 | -50% | Better |
-| [levels](operators/levels-1a9fd7d8.md) | CPU % | 90.71 | 46.45 | -49% | Better |
-| [texture-share](operators/texture-share-ed1acba9.md) | CPU % | 52.71 | 28.80 | -45% | Better |
-| [video-laser](operators/video-laser-433d538c.md) | CPU % | 101.97 | 57.12 | -44% | Better |
-| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 43.36 | 24.29 | -44% | Better |
-| [shader](operators/shader-8d2155f4.md) | memory MiB | 1583.80 | 1013.33 | -36% | Better |
-| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | memory MiB | 1646.34 | 1064.52 | -35% | Better |
-| [video-input](operators/video-input-c2206e74.md) | memory MiB | 1791.67 | 1169.27 | -35% | Better |
-| [media:audio](operators/media-audio-b1ac70dd.md) | memory MiB | 1033.70 | 712.61 | -31% | Better |
-| [curves](operators/curves-8e8e9409.md) | memory MiB | 1502.00 | 1036.16 | -31% | Better |
-| [key-trigger](operators/key-trigger-4284e1a8.md) | memory MiB | 1004.00 | 701.36 | -30% | Better |
-| [hue-saturation](operators/hue-saturation-a6c278f1.md) | memory MiB | 1476.05 | 1035.22 | -30% | Better |
-| [table](operators/table-3eb9810d.md) | memory MiB | 987.36 | 693.38 | -30% | Better |
-| [slit-scan](operators/slit-scan-79011bf9.md) | memory MiB | 1516.06 | 1064.91 | -30% | Better |
-| [granular](operators/granular-5ec7f7c5.md) | memory MiB | 1657.11 | 1166.72 | -30% | Better |
-| [motion-blur](operators/motion-blur-e33abaaa.md) | memory MiB | 1562.14 | 1106.89 | -29% | Better |
-| [video-laser](operators/video-laser-433d538c.md) | memory MiB | 1633.91 | 1161.02 | -29% | Better |
-| [text](operators/text-1e1d0f25.md) | memory MiB | 1492.22 | 1060.99 | -29% | Better |
-| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 1000.78 | 714.63 | -29% | Better |
-| [texture-share](operators/texture-share-ed1acba9.md) | memory MiB | 1562.84 | 1123.83 | -28% | Better |
-| [feedback](operators/feedback-92da1327.md) | memory MiB | 1506.98 | 1089.48 | -28% | Better |
-| [contours](operators/contours-dd4e621f.md) | memory MiB | 1614.75 | 1173.31 | -27% | Better |
-| [number-text](operators/number-text-37b8aae7.md) | memory MiB | 1029.34 | 754.63 | -27% | Better |
-| [value](operators/value-a0b7821a.md) | memory MiB | 1011.25 | 742.69 | -27% | Better |
-| [comparator](operators/comparator-f3ffe11e.md) | memory MiB | 1020.17 | 761.19 | -25% | Better |
-| [osc-out](operators/osc-out-49a9e9e2.md) | memory MiB | 984.95 | 748.30 | -24% | Better |
-| [audio-input](operators/audio-input-e67419db.md) | memory MiB | 1583.67 | 1206.17 | -24% | Better |
-| [audio-output](operators/audio-output-ac0c86e8.md) | memory MiB | 1578.20 | 1205.58 | -24% | Better |
-| [slow-motion](operators/slow-motion-05557280.md) | memory MiB | 1994.91 | 1545.05 | -23% | Better |
-| [levels](operators/levels-1a9fd7d8.md) | memory MiB | 1510.16 | 1177.59 | -22% | Better |
-| [video-laser](operators/video-laser-433d538c.md) | FPS | 48.97 | 58.97 | +20% | Better |
-
-#### 0.1.148
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [waveform](operators/waveform-fe418118.md) | CPU % | 68.85 | 48.53 | -30% | Better |
-
-#### 0.1.145
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 43.36 | 86.26 | +99% | Worse |
-| [texture-share](operators/texture-share-ed1acba9.md) | CPU % | 52.71 | 97.32 | +85% | Worse |
-| [text](operators/text-1e1d0f25.md) | CPU % | 54.06 | 94.66 | +75% | Worse |
-| [contours](operators/contours-dd4e621f.md) | CPU % | 84.95 | 129.73 | +53% | Worse |
-| [speech-to-text](operators/speech-to-text-e45d2968.md) | CPU % | 28.77 | 43.85 | +52% | Worse |
-| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 92.26 | 134.09 | +45% | Worse |
-| [video-laser](operators/video-laser-433d538c.md) | CPU % | 101.97 | 137.85 | +35% | Worse |
-| [text-in](operators/text-in-d0bf4b95.md) | memory MiB | 1158.31 | 844.39 | -27% | Better |
-| [value](operators/value-a0b7821a.md) | memory MiB | 1059.56 | 817.22 | -23% | Better |
-| [prompt-shaper](operators/prompt-shaper-795265fe.md) | memory MiB | 1058.31 | 829.31 | -22% | Better |
-| [number-text](operators/number-text-37b8aae7.md) | memory MiB | 1034.03 | 823.84 | -20% | Better |
-
-#### 0.1.129
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [prompt-shaper](operators/prompt-shaper-795265fe.md) | memory MiB | 875.38 | 1094.64 | +25% | Worse |
-| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 166.65 | 91.09 | -45% | Better |
-
-#### 0.1.127
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [text](operators/text-1e1d0f25.md) | CPU % | 87.58 | 124.93 | +43% | Worse |
-| [contours](operators/contours-dd4e621f.md) | CPU % | 136.11 | 80.60 | -41% | Better |
-| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 69.77 | 45.05 | -35% | Better |
-| [video-laser](operators/video-laser-433d538c.md) | CPU % | 143.28 | 99.15 | -31% | Better |
-
-#### 0.1.125
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [waveform](operators/waveform-fe418118.md) | CPU % | 67.56 | 136.32 | +102% | Worse |
-| [waveform](operators/waveform-fe418118.md) | memory MiB | 1210.20 | 1662.73 | +37% | Worse |
-| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | FPS | 51.92 | 33.97 | -35% | Worse |
-| [video-laser](operators/video-laser-433d538c.md) | FPS | 47.98 | 35.95 | -25% | Worse |
-| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 83.37 | 41.53 | -50% | Better |
-| [contours](operators/contours-dd4e621f.md) | CPU % | 147.72 | 96.52 | -35% | Better |
-
-#### 0.1.123
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | FPS | 51.97 | 37.85 | -27% | Worse |
-| [text](operators/text-1e1d0f25.md) | memory MiB | 1179.64 | 1473.67 | +25% | Worse |
-| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 160.94 | 197.21 | +23% | Worse |
-| [table](operators/table-3eb9810d.md) | memory MiB | 797.11 | 960.19 | +20% | Worse |
-
-#### 0.1.118
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [value](operators/value-a0b7821a.md) | memory MiB | 835.06 | 1092.61 | +31% | Worse |
-| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 781.75 | 975.36 | +25% | Worse |
-| [number-text](operators/number-text-37b8aae7.md) | memory MiB | 829.80 | 1026.17 | +24% | Worse |
-| [comparator](operators/comparator-f3ffe11e.md) | memory MiB | 833.01 | 1010.08 | +21% | Worse |
-
-#### 0.1.116
-
-| Operator | Measure | Usual | This release | Change | |
-| --- | --- | ---: | ---: | ---: | --- |
-| [audio-input](operators/audio-input-e67419db.md) | CPU % | 37.85 | 69.70 | +84% | Worse |
-| [shader](operators/shader-8d2155f4.md) | FPS | 28.99 | 10.55 | -64% | Worse |
-| [motion-blur](operators/motion-blur-e33abaaa.md) | CPU % | 84.56 | 124.45 | +47% | Worse |
-| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 85.45 | 124.82 | +46% | Worse |
-| [granular](operators/granular-5ec7f7c5.md) | CPU % | 84.80 | 123.07 | +45% | Worse |
-| [shader](operators/shader-8d2155f4.md) | CPU % | 166.34 | 214.84 | +29% | Worse |
-| [video-input](operators/video-input-c2206e74.md) | memory MiB | 1600.34 | 1212.27 | -24% | Better |
-| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 69.77 | 53.18 | -24% | Better |
-| [motion-blur](operators/motion-blur-e33abaaa.md) | memory MiB | 1539.36 | 1174.86 | -24% | Better |
-| [granular](operators/granular-5ec7f7c5.md) | memory MiB | 1624.39 | 1290.16 | -21% | Better |
-
 ## All reports
 
 | Release | Platform | CPU | Operators | Results |
 | --- | --- | --- | ---: | --- |
+| [0.1.183](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.183) | darwin/arm64 | Apple M4 Pro | 43 | [Report](reports/0.1.183/darwin-arm64.md) |
 | [0.1.182](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.182-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 43 | [Report](reports/0.1.182/win32-x64.md) |
 | [0.1.181](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.181) | darwin/arm64 | Apple M4 Pro | 42 | [Report](reports/0.1.181/darwin-arm64.md) |
 | [0.1.180](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.180-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 42 | [Report](reports/0.1.180/win32-x64.md) |
