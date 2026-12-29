@@ -113,7 +113,7 @@ If you installed the Intel version on a Mac with Apple silicon, Kosmos 0.1.149 a
 
 An update started from Kosmos 0.1.0 or 0.1.1 installs the new version but does not open it. When Kosmos has closed, open it yourself from Applications. From 0.1.2 on, Kosmos opens again by itself.
 
-Kosmos can only replace itself when it is in a folder you can change, such as Applications, and not when it was opened from the dmg; if it cannot, it says what to do. To stop the automatic checks, choose **Preferences** in the Kosmos toolbar, turn off **Check for updates every 10 minutes** and choose **Save Preferences**.
+Kosmos can only replace itself when it is in a folder you can change, such as Applications, and not when it was opened from the dmg; if it cannot, it says what to do. To stop the automatic checks, choose **Kosmos Settings** (on macOS, **Settings…** in the Kosmos menu or ⌘,), turn off **Check for updates every 10 minutes** and choose **Save**.
 
 You can also update by hand from the [release page](https://github.com/eighteight/kosmos-releases/releases), where each build is listed with what changed:
 
@@ -164,9 +164,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
