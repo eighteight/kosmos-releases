@@ -80,7 +80,7 @@ Edit shared table data by expanding **Edit table** inside a Table operator in **
 - **Cameras:** on a Mac, the first time an Image Input uses a camera, macOS asks whether *Kosmos Hardware* may use it. If you said no, allow it in System Settings ▸ Privacy & Security ▸ Camera, then choose **Check Camera Access** on the node. On Windows, if no camera appears, check that Settings ▸ Privacy & security ▸ Camera lets desktop apps use the camera.
 - **NDI®:** works on Mac and Windows without installing anything, because Kosmos includes the NDI runtime. To use a different NDI runtime, point **Locate Backend** on the Image Input node at its `libndi.dylib` (Mac) or `Processing.NDI.Lib.x64.dll` (Windows). More about NDI, and NDI's free tools, at [ndi.video](https://ndi.video/).
 - **Syphon (Mac):** works without installing anything, because Kosmos includes the Syphon framework; it receives from any app that publishes a Syphon server. To use a different Syphon.framework, point **Locate Backend** at it.
-- **Spout (Windows):** works without installing anything, because Kosmos includes the Spout2 SDK; choose **Spout** as the Image Input node's **Provider** and it receives from any app that sends a Spout sender.
+- **Spout (Windows):** works without installing anything, because Kosmos includes the Spout2 SDK; choose **Spout** as the Image Input node's **Provider** and it receives from any app that sends a Spout sender. Spout shares GPU textures only between applications on the same graphics processor: on a laptop with two GPUs, set the other Spout application to the same GPU as Kosmos in Windows Settings ▸ System ▸ Display ▸ Graphics (Kosmos follows its own **Graphics processor** preference). Stream Diffusion's own Spout publisher is aligned with Kosmos automatically.
 
 Kosmos includes its own C++ to WebAssembly compiler. On Windows and on macOS 14 or later, a C++ operator built for WebAssembly needs no separate compiler or CMake: **Build & Check** compiles it inside Kosmos. Choosing the native C++ target still needs a C++17 compiler and CMake.
 
@@ -164,9 +164,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
