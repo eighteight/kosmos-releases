@@ -18,6 +18,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Sustained peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.186](reports/0.1.186/darwin-arm64.md) | 55.95 | 32.26 | 1349.56 | 1415.97 | 2 | 2 |  |
 | [0.1.185](reports/0.1.185/darwin-arm64.md) | 58.00 | 32.91 | 1121.44 | 1126.59 | 0 | 1 |  |
 | [0.1.183](reports/0.1.183/darwin-arm64.md) | 57.98 | 43.00 | 1054.56 | 1072.38 | 5 | 7 | New: trim-paths |
 | [0.1.181](reports/0.1.181/darwin-arm64.md) | 57.96 | 33.89 | 1395.85 | — | 2 | 2 |  |
@@ -58,9 +59,18 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 
 ### Latest release on macOS arm64
 
-![Each operator's FPS, CPU and sustained peak memory in 0.1.185, beside its usual value](charts/reports/0.1.185/darwin-arm64.svg)
+![Each operator's FPS, CPU and sustained peak memory in 0.1.186, beside its usual value](charts/reports/0.1.186/darwin-arm64.svg)
 
 ### Notable changes on macOS arm64
+
+#### 0.1.186
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [vector-image](operators/vector-image-117aafee.md) | CPU % | 28.01 | 82.81 | +196% | Worse |
+| [vector-image](operators/vector-image-117aafee.md) | memory MiB | 1270.64 | 1651.47 | +30% | Worse |
+| [levels](operators/levels-1a9fd7d8.md) | CPU % | 49.96 | 29.96 | -40% | Better |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 43.00 | 32.26 | -25% | Better |
 
 #### 0.1.185
 
@@ -668,6 +678,7 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 
 | Release | Platform | CPU | Operators | Results |
 | --- | --- | --- | ---: | --- |
+| [0.1.186](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.186) | darwin/arm64 | Apple M4 Pro | 43 | [Report](reports/0.1.186/darwin-arm64.md) |
 | [0.1.185](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.185) | darwin/arm64 | Apple M4 Pro | 43 | [Report](reports/0.1.185/darwin-arm64.md) |
 | [0.1.184](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.184-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 43 | [Report](reports/0.1.184/win32-x64.md) |
 | [0.1.183](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.183) | darwin/arm64 | Apple M4 Pro | 43 | [Report](reports/0.1.183/darwin-arm64.md) |

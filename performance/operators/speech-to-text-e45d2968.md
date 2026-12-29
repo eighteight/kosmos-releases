@@ -8,6 +8,7 @@ A line breaks where the workload, computer or baseline changed, since the values
 
 | Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Sustained peak MiB | Workload hash | Coverage |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.186](../reports/0.1.186/darwin-arm64.md) | darwin/arm64 | 54.95 | — | 90.34 | 2127.00 | 2160.16 | 521186348e6e | Full operator |
 | [0.1.185](../reports/0.1.185/darwin-arm64.md) | darwin/arm64 | 58.00 | — | 17.33 | 1660.24 | 1670.10 | 521186348e6e | Full operator |
 | [0.1.184](../reports/0.1.184/win32-x64.md) | win32/x64 | 59.58 | — | 39.08 | 2255.09 | 2317.11 | 0e187a56131b | Full operator |
 | [0.1.183](../reports/0.1.183/darwin-arm64.md) | darwin/arm64 | 58.90 | — | 20.32 | 1532.33 | 1606.03 | 521186348e6e | Full operator |
