@@ -18,6 +18,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Sustained peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.200](reports/0.1.200/win32-x64.md) | 59.98 | 31.82 | 1296.78 | 1373.39 | 0 | 0 |  |
 | [0.1.199](reports/0.1.199/win32-x64.md) | 59.95 | 29.75 | 1345.66 | 1391.54 | 0 | 0 |  |
 | [0.1.196](reports/0.1.196/win32-x64.md) | 59.92 | 31.60 | 1242.40 | 1309.76 | 0 | 0 |  |
 | [0.1.194](reports/0.1.194/win32-x64.md) | 60.04 | 29.26 | 1305.89 | 1376.19 | 1 | 0 | New: crop |
@@ -63,7 +64,7 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 
 ### Latest release on Windows x64
 
-![Each operator's FPS, CPU and sustained peak memory in 0.1.199, beside its usual value](charts/reports/0.1.199/win32-x64.svg)
+![Each operator's FPS, CPU and sustained peak memory in 0.1.200, beside its usual value](charts/reports/0.1.200/win32-x64.svg)
 
 ### Notable changes on Windows x64
 
@@ -727,6 +728,7 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 
 | Release | Platform | CPU | Operators | Results |
 | --- | --- | --- | ---: | --- |
+| [0.1.200](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.200-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 44 | [Report](reports/0.1.200/win32-x64.md) |
 | [0.1.199](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.199-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 44 | [Report](reports/0.1.199/win32-x64.md) |
 | [0.1.198](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.198) | darwin/arm64 | Apple M4 Pro | 44 | [Report](reports/0.1.198/darwin-arm64.md) |
 | [0.1.197](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.197) | darwin/arm64 | Apple M4 Pro | 44 | [Report](reports/0.1.197/darwin-arm64.md) |
