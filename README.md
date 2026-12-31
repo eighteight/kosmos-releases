@@ -54,19 +54,21 @@ To see your licence later, or to replace it with a new one, choose **Help ▸ Ko
 
 ## First steps
 
-Kosmos reopens the last show you worked on, with **Show Graph** in front and **Media Navigator** on the right. On a new installation, or if the previous show cannot be restored, it opens **Rocket Science Demo**. Open **Operator Designer** from the top bar when needed. The demo has four beats: **Movie**, **Audio**, **GLSL** (a flight into a fractal in space colours) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your computer, which takes a few seconds. Press **Run**, then **Space** for the next beat. In the Camera beat, choose your camera in the Image Input node's **Source**.
+Kosmos reopens the last show you worked on, with **Show Graph** in front and **Media Navigator** on the right. On a new installation, or if the previous show cannot be restored, it opens **Rocket Science**. Open **Operator Designer** from the top bar when needed. The demo has four beats: **Movie**, **Audio**, **GLSL** (a flight into a fractal in space colours) and **Camera**. The first time it opens, Kosmos makes the demo's movie and sound on your computer, which takes a few seconds. Press **Run**, then **Space** for the next beat. In the Camera beat, choose your camera in the Image Input node's **Source**.
 
 Example shows are under **File ▸ Open Example…**. Together they demonstrate every standard operator with connected, runnable graphs. Open a Beat to read its setup notes.
 
 | Show | What to try | Advance |
 | --- | --- | --- |
-| Rocket Science Demo | Black-hole movie, sound, GPU space-fractal shader and camera | Space |
+| Rocket Science | Black-hole movie, sound, GPU space-fractal shader and camera | Space |
 | After Reich | Tables, text and OSC chords for phones running Augmented Theatre | Space |
 | Media Handovers | Picture, movie, Audio Player, Audio Output and Waveform | Space starts the movie; movie end starts the sound; audio end returns to the picture. Space also advances manually. |
 | Time Laboratory | Granular, Motion Blur, Feedback, Levels, Curves, Slow Motion and Hue/Saturation on moving GPU shapes | Space |
 | Numbers and Tables | Value Curve, Value, Comparator, Number to Text, Table and Text | Space |
 | OSC Loopback | Send an animated value to OSC In inside the same Beat, over localhost, and display the received number | Single Beat; Space sends an extra packet |
 | Lines and Lasers | Contours, Vectorizer and Laser Output, with GPU preview when no controller is connected | Space |
+| Bouncing Ball | An operator written in JavaScript that makes a ball fall and bounce, drawn by the built-in Shader. In the second Beat, right-click a Bouncing Ball card and choose **Edit in Operator Designer…**; one change to its code changes both balls | Space |
+| Game of Life | One built-in Shader that reads its own previous picture to play Conway's Game of Life. Move **rate** and **sparks** while it plays | Single Beat |
 | Live Captions | Microphone into Waveform and Speech to Text, layered with captions | Single Beat; choose a microphone and complete the speech model download |
 | Generative Stage | Words typed into Prompt Shaper into Stream Diffusion; camera transformation in the second Beat | Space; complete model setup and choose a camera for the second Beat |
 
@@ -76,6 +78,8 @@ An example has no file until you save it, and Kosmos asks about saving it only a
 
 Edit shared table data by expanding **Edit table** inside a Table operator in **Beat Graph**. There is no separate Tables view. Other operators move aside as an editor expands and readjust when it closes. **View ▸ Media Navigator** shows or hides the media sidebar.
 
+An operator you write belongs to the show you wrote it in. To use it in every show, right-click its card in **Beat Graph** and choose **Add to My Kosmos**. It then appears in the toolbox of each show you open in its own **My Kosmos** group, with a rocket as its icon unless you picked another in Operator Designer. Operators that belong to the open show only are in the **This Show** group. Both groups come before the built-in operators. A show always carries its own copy, so it plays on a computer that does not have your library. After you improve an operator, its card offers **Update My Kosmos**; other shows that use it offer **Update This Show**, and none changes until you ask.
+
 - **Movies:** HAP is the best choice for clips you scrub or trim. On a Mac, ProRes plays through macOS's own decoder; Kosmos for Windows does not play ProRes, so convert such clips to HAP. H.264 plays, but scrubbing it is slow.
 - **Cameras:** on a Mac, the first time an Image Input uses a camera, macOS asks whether *Kosmos Hardware* may use it. If you said no, allow it in System Settings ▸ Privacy & Security ▸ Camera, then choose **Check Camera Access** on the node. On Windows, if no camera appears, check that Settings ▸ Privacy & security ▸ Camera lets desktop apps use the camera.
 - **NDI®:** works on Mac and Windows without installing anything, because Kosmos includes the NDI runtime. To use a different NDI runtime, point **Locate Backend** on the Image Input node at its `libndi.dylib` (Mac) or `Processing.NDI.Lib.x64.dll` (Windows). More about NDI, and NDI's free tools, at [ndi.video](https://ndi.video/).
@@ -84,7 +88,7 @@ Edit shared table data by expanding **Edit table** inside a Table operator in **
 
 Kosmos includes its own C++ to WebAssembly compiler. On Windows and on macOS 14 or later, a C++ operator built for WebAssembly needs no separate compiler or CMake: **Build & Check** compiles it inside Kosmos. Choosing the native C++ target still needs a C++17 compiler and CMake.
 
-Apple silicon Macs running macOS 12 or 13 still run Kosmos and every built-in operator, but the bundled compiler needs macOS 14. To write a custom C++ operator on those Macs, install Apple's developer tools and CMake and use a native C++ operator; otherwise point **Kosmos: Wasm Toolchain** at a compatible clang++ and wasm-ld. To install Apple's tools and CMake, open Terminal and run:
+Apple silicon Macs running macOS 12 or 13 still run Kosmos and every built-in operator, but the bundled compiler needs macOS 14. To write your own C++ operator on those Macs, install Apple's developer tools and CMake and use a native C++ operator; otherwise point **Kosmos: Wasm Toolchain** at a compatible clang++ and wasm-ld. To install Apple's tools and CMake, open Terminal and run:
 
 ```bash
 xcode-select --install
@@ -147,8 +151,9 @@ On a Mac:
 | Licence, trial record | `~/Library/Application Support/io.eight.eightpp` |
 | Second copy of the trial record | `~/Library/Preferences/io.eight.eightpp.trial.yaml` |
 | Editor extensions | `~/.kosmos-ide` |
+| Your own operators (My Kosmos) | `~/Documents/My Kosmos` |
 
-To remove Kosmos completely, quit it, move Kosmos.app to the Trash, and remove these four items.
+To remove Kosmos completely, quit it, move Kosmos.app to the Trash, and remove these items. Keep the My Kosmos folder if you want to keep the operators you wrote.
 
 On Windows:
 
@@ -158,15 +163,10 @@ On Windows:
 | Licence, trial record | `%APPDATA%\io.eight.eightpp` |
 | Second copy of the trial record, update log | `%LOCALAPPDATA%\io.eight.eightpp`, `%LOCALAPPDATA%\Kosmos` |
 | Editor extensions | `%USERPROFILE%\.kosmos-ide` |
+| Your own operators (My Kosmos) | `Documents\My Kosmos` in your user folder |
 
-To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ Installed apps, and remove these folders.
+To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ Installed apps, and remove these folders. Keep the My Kosmos folder if you want to keep the operators you wrote.
 
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
