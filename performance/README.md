@@ -406,6 +406,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Sustained peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.194](reports/0.1.194/win32-x64.md) | 60.04 | 29.26 | 1305.89 | 1376.19 | 1 | 0 | New: crop |
 | [0.1.193](reports/0.1.193/win32-x64.md) | 59.83 | 32.60 | 1303.08 | 1348.51 | 0 | 0 |  |
 | [0.1.192](reports/0.1.192/win32-x64.md) | 59.86 | 29.61 | 1249.32 | 1330.00 | 1 | 1 |  |
 | [0.1.190](reports/0.1.190/win32-x64.md) | 59.81 | 30.70 | 1297.58 | 1369.31 | 2 | 1 |  |
@@ -448,9 +449,15 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 
 ### Latest release on Windows x64
 
-![Each operator's FPS, CPU and sustained peak memory in 0.1.193, beside its usual value](charts/reports/0.1.193/win32-x64.svg)
+![Each operator's FPS, CPU and sustained peak memory in 0.1.194, beside its usual value](charts/reports/0.1.194/win32-x64.svg)
 
 ### Notable changes on Windows x64
+
+#### 0.1.194
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [media:audio](operators/media-audio-b1ac70dd.md) | CPU % | 88.00 | 128.11 | +46% | Worse |
 
 #### 0.1.192
 
@@ -717,6 +724,7 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 | Release | Platform | CPU | Operators | Results |
 | --- | --- | --- | ---: | --- |
 | [0.1.195](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.195) | darwin/arm64 | Apple M4 Pro | 44 | [Report](reports/0.1.195/darwin-arm64.md) |
+| [0.1.194](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.194-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 44 | [Report](reports/0.1.194/win32-x64.md) |
 | [0.1.193](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.193-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 43 | [Report](reports/0.1.193/win32-x64.md) |
 | [0.1.192](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.192-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 43 | [Report](reports/0.1.192/win32-x64.md) |
 | [0.1.191](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.191) | darwin/arm64 | Apple M4 Pro | 43 | [Report](reports/0.1.191/darwin-arm64.md) |
