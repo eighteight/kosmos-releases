@@ -1,0 +1,13 @@
+# location performance history
+
+[All releases](../README.md)
+
+![location in each release](../charts/operators/location-1d147ff5.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Sustained peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.202](../reports/0.1.202/darwin-arm64.md) | darwin/arm64 | 57.97 | — | 7.64 | 1067.44 | 1190.28 | 50f7a91c588f | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core. Camera FPS is informational and is not used for regression counts or notable changes.

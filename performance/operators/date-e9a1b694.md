@@ -1,0 +1,13 @@
+# date performance history
+
+[All releases](../README.md)
+
+![date in each release](../charts/operators/date-e9a1b694.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Sustained peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.202](../reports/0.1.202/darwin-arm64.md) | darwin/arm64 | 57.99 | — | 7.64 | 1072.60 | 1115.16 | 79383dd59da1 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core. Camera FPS is informational and is not used for regression counts or notable changes.

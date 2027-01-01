@@ -1,0 +1,13 @@
+# clouds performance history
+
+[All releases](../README.md)
+
+![clouds in each release](../charts/operators/clouds-c1f578d0.svg)
+
+A line breaks where the workload, computer or baseline changed, since the values on either side are not comparable.
+
+| Release | Platform | FPS | Camera FPS | CPU % | Memory MiB | Sustained peak MiB | Workload hash | Coverage |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
+| [0.1.202](../reports/0.1.202/darwin-arm64.md) | darwin/arm64 | 58.96 | — | 41.92 | 1492.13 | 1505.94 | 26e3b7c70e24 | Full operator |
+
+Hardware details are in each release report. CPU 100% means one busy core. Camera FPS is informational and is not used for regression counts or notable changes.
