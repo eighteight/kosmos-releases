@@ -67,6 +67,8 @@ Example shows are under **File ▸ Open Example…**. Together they demonstrate 
 | Numbers and Tables | Value Curve, Value, Comparator, Number to Text, Table and Text | Space |
 | OSC Loopback | Send an animated value to OSC In inside the same Beat, over localhost, and display the received number | Single Beat; Space sends an extra packet |
 | Lines and Lasers | Contours, Vectorizer and Laser Output, with GPU preview when no controller is connected | Space |
+| Open Sea | Ocean with a Value Curve on the wind, a sunset the camera travels into, sound lifting the swell, and a Location and a Date that take San Francisco from sunset to stars. The first Ocean takes a few seconds to prepare, and the Beat before it stays on screen; on Windows the show itself starts up to 10 seconds later the first time | Space |
+| Above the Clouds | Clouds with a Value Curve gathering a storm, a flight above the clouds into a sunset, and sound stirring a storm. The first Clouds takes a few seconds to prepare, as an Ocean does | Space |
 | Bouncing Ball | An operator written in JavaScript that makes a ball fall and bounce, drawn by the built-in Shader. In the second Beat, right-click a Bouncing Ball card and choose **Edit in Operator Designer…**; one change to its code changes both balls | Space |
 | Game of Life | One built-in Shader that reads its own previous picture to play Conway's Game of Life. Move **rate** and **sparks** while it plays | Single Beat |
 | Drop the Ball | Beat Output hands the ball's position to the next Beat and Beat Input receives it, so the ball falls where you pressed Space and a ring marks the spot. Remove the cable from **Beat Input.position** to the Shader's **position** in the second Beat to see what is lost without it | Space |
@@ -79,7 +81,7 @@ An example has no file until you save it, and Kosmos asks about saving it only a
 
 Edit shared table data by expanding **Edit table** inside a Table operator in **Beat Graph**. There is no separate Tables view. Other operators move aside as an editor expands and readjust when it closes. **View ▸ Media Navigator** shows or hides the media sidebar.
 
-An operator you write belongs to the show you wrote it in. To use it in every show, right-click its card in **Beat Graph** and choose **Add to My Kosmos**. It then appears in the toolbox of each show you open in its own **My Kosmos** group, with a rocket as its icon unless you picked another in Operator Designer, and leaves **This Show**. The same goes for every other show that has the same operator. Operators that belong to the open show only are in the **This Show** group. Both groups come before the built-in operators. A show always carries its own copy, so it plays on a computer that does not have your library. After you improve an operator, its card offers **Update My Kosmos**; other shows that use it offer **Update This Show**, and none changes until you ask.
+An operator you write belongs to the show you wrote it in. To use it in every show, right-click its card in **Beat Graph** and choose **Add to My Kosmos**. It then appears in the toolbox of each show you open in its own **My Kosmos** group, with a rocket as its icon unless you picked another in Operator Designer, and leaves **This Show**. The same goes for every other show that has the same operator. Operators that belong to the open show only are in the **This Show** group. Both groups come before the built-in operators. Undo takes an operator you have just added out of My Kosmos again, and Redo adds it back. A show always carries its own copy, so it plays on a computer that does not have your library. After you improve an operator, its card offers **Update My Kosmos**; other shows that use it offer **Update This Show**, and none changes until you ask.
 
 - **Movies:** HAP is the best choice for clips you scrub or trim. On a Mac, ProRes plays through macOS's own decoder; Kosmos for Windows does not play ProRes, so convert such clips to HAP. H.264 plays, but scrubbing it is slow.
 - **Cameras:** on a Mac, the first time an Image Input uses a camera, macOS asks whether *Kosmos Hardware* may use it. If you said no, allow it in System Settings ▸ Privacy & Security ▸ Camera, then choose **Check Camera Access** on the node. On Windows, if no camera appears, check that Settings ▸ Privacy & security ▸ Camera lets desktop apps use the camera.
@@ -171,9 +173,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
