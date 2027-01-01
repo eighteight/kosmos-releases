@@ -472,6 +472,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Sustained peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.201](reports/0.1.201/win32-x64.md) | 60.01 | 46.60 | 2258.34 | 2334.59 | 123 | 0 | New: ocean, location, date, clouds |
 | [0.1.200](reports/0.1.200/win32-x64.md) | 59.98 | 31.82 | 1296.78 | 1373.39 | 0 | 0 |  |
 | [0.1.199](reports/0.1.199/win32-x64.md) | 59.95 | 29.75 | 1345.66 | 1391.54 | 0 | 0 |  |
 | [0.1.196](reports/0.1.196/win32-x64.md) | 59.92 | 31.60 | 1242.40 | 1309.76 | 0 | 0 |  |
@@ -518,9 +519,137 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 
 ### Latest release on Windows x64
 
-![Each operator's FPS, CPU and sustained peak memory in 0.1.200, beside its usual value](charts/reports/0.1.200/win32-x64.svg)
+![Each operator's FPS, CPU and sustained peak memory in 0.1.201, beside its usual value](charts/reports/0.1.201/win32-x64.svg)
 
 ### Notable changes on Windows x64
+
+#### 0.1.201
+
+| Operator | Measure | Usual | This release | Change | |
+| --- | --- | ---: | ---: | ---: | --- |
+| [slit-scan](operators/slit-scan-79011bf9.md) | CPU % | 29.09 | 142.76 | +391% | Worse |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | CPU % | 32.76 | 119.01 | +263% | Worse |
+| [osc-out](operators/osc-out-49a9e9e2.md) | CPU % | 13.92 | 48.02 | +245% | Worse |
+| [table](operators/table-3eb9810d.md) | CPU % | 18.37 | 54.72 | +198% | Worse |
+| [text](operators/text-1e1d0f25.md) | CPU % | 29.26 | 79.18 | +171% | Worse |
+| [vector-shapes](operators/vector-shapes-a7c86c57.md) | CPU % | 28.60 | 75.86 | +165% | Worse |
+| [vector-image](operators/vector-image-117aafee.md) | memory MiB | 1328.04 | 3393.64 | +156% | Worse |
+| [wireframe](operators/wireframe-79f33869.md) | memory MiB | 1329.41 | 3386.80 | +155% | Worse |
+| [vector-transform](operators/vector-transform-e23912ca.md) | sustained peak memory MiB | 1398.49 | 3521.59 | +152% | Worse |
+| [prompt-shaper](operators/prompt-shaper-795265fe.md) | CPU % | 18.66 | 46.60 | +150% | Worse |
+| [prompt-shaper](operators/prompt-shaper-795265fe.md) | memory MiB | 1296.78 | 3205.98 | +147% | Worse |
+| [wireframe](operators/wireframe-79f33869.md) | sustained peak memory MiB | 1401.23 | 3458.71 | +147% | Worse |
+| [prompt-shaper](operators/prompt-shaper-795265fe.md) | sustained peak memory MiB | 1373.39 | 3358.14 | +145% | Worse |
+| [laser-output](operators/laser-output-da33d1f1.md) | memory MiB | 1339.25 | 3264.76 | +144% | Worse |
+| [laser-output](operators/laser-output-da33d1f1.md) | sustained peak memory MiB | 1423.46 | 3459.36 | +143% | Worse |
+| [vector-transform](operators/vector-transform-e23912ca.md) | memory MiB | 1340.96 | 3253.48 | +143% | Worse |
+| [trim-paths](operators/trim-paths-82826790.md) | memory MiB | 1343.54 | 3217.59 | +139% | Worse |
+| [vector-image](operators/vector-image-117aafee.md) | sustained peak memory MiB | 1474.72 | 3445.16 | +134% | Worse |
+| [key-trigger](operators/key-trigger-4284e1a8.md) | memory MiB | 1139.41 | 2660.79 | +134% | Worse |
+| [trim-paths](operators/trim-paths-82826790.md) | sustained peak memory MiB | 1416.11 | 3296.39 | +133% | Worse |
+| [switch](operators/switch-4291e782.md) | CPU % | 18.41 | 41.98 | +128% | Worse |
+| [value](operators/value-a0b7821a.md) | CPU % | 18.19 | 41.38 | +128% | Worse |
+| [key-trigger](operators/key-trigger-4284e1a8.md) | sustained peak memory MiB | 1259.48 | 2844.45 | +126% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | sustained peak memory MiB | 1191.15 | 2648.45 | +122% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | CPU % | 18.85 | 41.67 | +121% | Worse |
+| [vector-shapes](operators/vector-shapes-a7c86c57.md) | memory MiB | 1315.35 | 2820.70 | +114% | Worse |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | sustained peak memory MiB | 1390.43 | 2875.38 | +107% | Worse |
+| [model-player](operators/model-player-dcfac43a.md) | sustained peak memory MiB | 1451.32 | 2992.81 | +106% | Worse |
+| [key-trigger](operators/key-trigger-4284e1a8.md) | CPU % | 20.81 | 42.88 | +106% | Worse |
+| [model-player](operators/model-player-dcfac43a.md) | memory MiB | 1418.42 | 2913.07 | +105% | Worse |
+| [vector-shapes](operators/vector-shapes-a7c86c57.md) | sustained peak memory MiB | 1450.15 | 2865.09 | +98% | Worse |
+| [laser-output](operators/laser-output-da33d1f1.md) | CPU % | 21.98 | 41.90 | +91% | Worse |
+| [video-input](operators/video-input-c2206e74.md) | CPU % | 21.65 | 40.79 | +88% | Worse |
+| [levels](operators/levels-1a9fd7d8.md) | memory MiB | 1262.39 | 2355.20 | +87% | Worse |
+| [wireframe](operators/wireframe-79f33869.md) | CPU % | 32.58 | 60.74 | +86% | Worse |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | sustained peak memory MiB | 2365.89 | 4390.89 | +86% | Worse |
+| [table](operators/table-3eb9810d.md) | memory MiB | 1154.57 | 2139.73 | +85% | Worse |
+| [value](operators/value-a0b7821a.md) | memory MiB | 1236.36 | 2290.54 | +85% | Worse |
+| [value-curve](operators/value-curve-a3b4ed3b.md) | CPU % | 18.22 | 33.72 | +85% | Worse |
+| [levels](operators/levels-1a9fd7d8.md) | sustained peak memory MiB | 1335.18 | 2469.55 | +85% | Worse |
+| [switch](operators/switch-4291e782.md) | sustained peak memory MiB | 1264.32 | 2335.42 | +85% | Worse |
+| [hue-saturation](operators/hue-saturation-a6c278f1.md) | CPU % | 29.37 | 53.75 | +83% | Worse |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | memory MiB | 2362.35 | 4309.19 | +82% | Worse |
+| [switch](operators/switch-4291e782.md) | memory MiB | 1218.61 | 2222.49 | +82% | Worse |
+| [table](operators/table-3eb9810d.md) | sustained peak memory MiB | 1195.43 | 2165.72 | +81% | Worse |
+| [text](operators/text-1e1d0f25.md) | memory MiB | 1332.28 | 2410.98 | +81% | Worse |
+| [feedback](operators/feedback-92da1327.md) | CPU % | 29.75 | 53.65 | +80% | Worse |
+| [value](operators/value-a0b7821a.md) | sustained peak memory MiB | 1297.88 | 2334.59 | +80% | Worse |
+| [model-player](operators/model-player-dcfac43a.md) | CPU % | 33.80 | 60.70 | +80% | Worse |
+| [curves](operators/curves-8e8e9409.md) | memory MiB | 1321.14 | 2361.64 | +79% | Worse |
+| [levels](operators/levels-1a9fd7d8.md) | CPU % | 33.00 | 58.86 | +78% | Worse |
+| [osc-in](operators/osc-in-67f38174.md) | memory MiB | 1169.88 | 2081.96 | +78% | Worse |
+| [gaussian-blur](operators/gaussian-blur-800cee4c.md) | memory MiB | 1316.73 | 2341.94 | +78% | Worse |
+| [crop](operators/crop-119f2ccc.md) | memory MiB | 1310.00 | 2328.36 | +78% | Worse |
+| [remap](operators/remap-9f96730c.md) | CPU % | 17.33 | 30.69 | +77% | Worse |
+| [video-input](operators/video-input-c2206e74.md) | memory MiB | 1249.90 | 2197.00 | +76% | Worse |
+| [text](operators/text-1e1d0f25.md) | sustained peak memory MiB | 1418.51 | 2490.61 | +76% | Worse |
+| [curves](operators/curves-8e8e9409.md) | sustained peak memory MiB | 1388.20 | 2434.18 | +75% | Worse |
+| [audio-input](operators/audio-input-e67419db.md) | memory MiB | 1263.25 | 2210.20 | +75% | Worse |
+| [waveform](operators/waveform-fe418118.md) | sustained peak memory MiB | 1356.34 | 2364.88 | +74% | Worse |
+| [value-curve](operators/value-curve-a3b4ed3b.md) | memory MiB | 1213.96 | 2108.31 | +74% | Worse |
+| [crop](operators/crop-119f2ccc.md) | sustained peak memory MiB | 1381.99 | 2400.04 | +74% | Worse |
+| [osc-out](operators/osc-out-49a9e9e2.md) | memory MiB | 1160.46 | 2000.30 | +72% | Worse |
+| [waveform](operators/waveform-fe418118.md) | memory MiB | 1329.09 | 2289.82 | +72% | Worse |
+| [feedback](operators/feedback-92da1327.md) | memory MiB | 1349.87 | 2322.84 | +72% | Worse |
+| [value-curve](operators/value-curve-a3b4ed3b.md) | sustained peak memory MiB | 1314.46 | 2259.34 | +72% | Worse |
+| [hue-saturation](operators/hue-saturation-a6c278f1.md) | sustained peak memory MiB | 1368.61 | 2351.88 | +72% | Worse |
+| [osc-out](operators/osc-out-49a9e9e2.md) | sustained peak memory MiB | 1201.19 | 2052.14 | +71% | Worse |
+| [hue-saturation](operators/hue-saturation-a6c278f1.md) | memory MiB | 1316.31 | 2239.95 | +70% | Worse |
+| [audio-input](operators/audio-input-e67419db.md) | sustained peak memory MiB | 1330.58 | 2258.91 | +70% | Worse |
+| [remap](operators/remap-9f96730c.md) | memory MiB | 1210.24 | 2048.43 | +69% | Worse |
+| [comparator](operators/comparator-f3ffe11e.md) | sustained peak memory MiB | 1259.10 | 2129.74 | +69% | Worse |
+| [texture-share](operators/texture-share-ed1acba9.md) | memory MiB | 1364.26 | 2304.12 | +69% | Worse |
+| [audio-output](operators/audio-output-ac0c86e8.md) | sustained peak memory MiB | 1383.35 | 2324.98 | +68% | Worse |
+| [video-input](operators/video-input-c2206e74.md) | sustained peak memory MiB | 1339.44 | 2245.13 | +68% | Worse |
+| [feedback](operators/feedback-92da1327.md) | sustained peak memory MiB | 1407.58 | 2358.25 | +68% | Worse |
+| [remap](operators/remap-9f96730c.md) | sustained peak memory MiB | 1257.26 | 2100.36 | +67% | Worse |
+| [number-text](operators/number-text-37b8aae7.md) | sustained peak memory MiB | 1256.80 | 2089.32 | +66% | Worse |
+| [comparator](operators/comparator-f3ffe11e.md) | memory MiB | 1213.64 | 2015.05 | +66% | Worse |
+| [audio-analysis](operators/audio-analysis-fd517261.md) | memory MiB | 1346.71 | 2234.66 | +66% | Worse |
+| [number-text](operators/number-text-37b8aae7.md) | memory MiB | 1219.39 | 2023.18 | +66% | Worse |
+| [audio-output](operators/audio-output-ac0c86e8.md) | memory MiB | 1363.23 | 2258.34 | +66% | Worse |
+| [audio-analysis](operators/audio-analysis-fd517261.md) | sustained peak memory MiB | 1388.91 | 2294.38 | +65% | Worse |
+| [speech-to-text](operators/speech-to-text-e45d2968.md) | CPU % | 38.67 | 63.76 | +65% | Worse |
+| [video-laser](operators/video-laser-433d538c.md) | sustained peak memory MiB | 1461.44 | 2406.88 | +65% | Worse |
+| [curves](operators/curves-8e8e9409.md) | CPU % | 30.95 | 50.73 | +64% | Worse |
+| [texture-share](operators/texture-share-ed1acba9.md) | sustained peak memory MiB | 1452.21 | 2373.27 | +63% | Worse |
+| [video-laser](operators/video-laser-433d538c.md) | memory MiB | 1419.69 | 2316.99 | +63% | Worse |
+| [display](operators/display-5c6ce4ba.md) | memory MiB | 1400.04 | 2283.32 | +63% | Worse |
+| [audio-input](operators/audio-input-e67419db.md) | CPU % | 38.17 | 61.33 | +61% | Worse |
+| [display](operators/display-5c6ce4ba.md) | sustained peak memory MiB | 1494.33 | 2398.24 | +60% | Worse |
+| [slit-scan](operators/slit-scan-79011bf9.md) | sustained peak memory MiB | 1385.32 | 2207.07 | +59% | Worse |
+| [slit-scan](operators/slit-scan-79011bf9.md) | memory MiB | 1310.73 | 2080.09 | +59% | Worse |
+| [slow-motion](operators/slow-motion-05557280.md) | CPU % | 32.74 | 51.54 | +57% | Worse |
+| [audio-output](operators/audio-output-ac0c86e8.md) | CPU % | 35.60 | 55.92 | +57% | Worse |
+| [contours](operators/contours-dd4e621f.md) | memory MiB | 1490.59 | 2340.82 | +57% | Worse |
+| [contours](operators/contours-dd4e621f.md) | sustained peak memory MiB | 1571.28 | 2461.41 | +57% | Worse |
+| [number-text](operators/number-text-37b8aae7.md) | CPU % | 19.59 | 30.61 | +56% | Worse |
+| [contours](operators/contours-dd4e621f.md) | CPU % | 29.75 | 45.94 | +54% | Worse |
+| [movie](operators/movie-624789dd.md) | sustained peak memory MiB | 1602.20 | 2458.66 | +53% | Worse |
+| [movie](operators/movie-624789dd.md) | memory MiB | 1561.21 | 2394.54 | +53% | Worse |
+| [vector-image](operators/vector-image-117aafee.md) | CPU % | 26.76 | 41.03 | +53% | Worse |
+| [trim-paths](operators/trim-paths-82826790.md) | CPU % | 22.79 | 34.92 | +53% | Worse |
+| [texture-share](operators/texture-share-ed1acba9.md) | CPU % | 30.49 | 46.65 | +53% | Worse |
+| [vector-transform](operators/vector-transform-e23912ca.md) | CPU % | 23.04 | 34.86 | +51% | Worse |
+| [slow-motion](operators/slow-motion-05557280.md) | memory MiB | 1919.23 | 2840.75 | +48% | Worse |
+| [media:picture](operators/media-picture-729c3588.md) | sustained peak memory MiB | 1391.54 | 2057.44 | +48% | Worse |
+| [media:picture](operators/media-picture-729c3588.md) | memory MiB | 1091.66 | 1612.10 | +48% | Worse |
+| [slow-motion](operators/slow-motion-05557280.md) | sustained peak memory MiB | 2010.08 | 2919.99 | +45% | Worse |
+| [video-laser](operators/video-laser-433d538c.md) | CPU % | 55.14 | 79.59 | +44% | Worse |
+| [shader](operators/shader-8d2155f4.md) | memory MiB | 1304.60 | 1876.14 | +44% | Worse |
+| [media:audio](operators/media-audio-b1ac70dd.md) | memory MiB | 1203.30 | 1721.93 | +43% | Worse |
+| [shader](operators/shader-8d2155f4.md) | sustained peak memory MiB | 1364.48 | 1950.82 | +43% | Worse |
+| [media:audio](operators/media-audio-b1ac70dd.md) | sustained peak memory MiB | 1248.23 | 1782.88 | +43% | Worse |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | memory MiB | 1433.29 | 1969.50 | +37% | Worse |
+| [granular](operators/granular-5ec7f7c5.md) | memory MiB | 1489.12 | 2035.36 | +37% | Worse |
+| [granular](operators/granular-5ec7f7c5.md) | sustained peak memory MiB | 1558.08 | 2111.09 | +35% | Worse |
+| [waveform](operators/waveform-fe418118.md) | CPU % | 40.00 | 54.05 | +35% | Worse |
+| [motion-blur](operators/motion-blur-e33abaaa.md) | sustained peak memory MiB | 1506.80 | 2008.02 | +33% | Worse |
+| [display](operators/display-5c6ce4ba.md) | CPU % | 62.98 | 81.96 | +30% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | sustained peak memory MiB | 7158.62 | 9053.68 | +26% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | memory MiB | 7126.50 | 8999.96 | +26% | Worse |
+| [stream-diffusion](operators/stream-diffusion-91d1c375.md) | CPU % | 128.06 | 155.54 | +21% | Worse |
 
 #### 0.1.194
 
@@ -793,6 +922,7 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 | Release | Platform | CPU | Operators | Results |
 | --- | --- | --- | ---: | --- |
 | [0.1.202](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.202) | darwin/arm64 | Apple M4 Pro | 48 | [Report](reports/0.1.202/darwin-arm64.md) |
+| [0.1.201](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.201-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 48 | [Report](reports/0.1.201/win32-x64.md) |
 | [0.1.200](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.200-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 44 | [Report](reports/0.1.200/win32-x64.md) |
 | [0.1.199](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.199-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 44 | [Report](reports/0.1.199/win32-x64.md) |
 | [0.1.198](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.198) | darwin/arm64 | Apple M4 Pro | 44 | [Report](reports/0.1.198/darwin-arm64.md) |
