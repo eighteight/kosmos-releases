@@ -472,6 +472,7 @@ Median over the 27 operators measured in every release.
 
 | Release | FPS | CPU % | Memory MiB | Sustained peak MiB | Notably worse | Notably better | Notes |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| [0.1.207](reports/0.1.207/darwin-arm64.md) | 56.86 | 37.81 | 1385.08 | 1491.49 | — | — |  |
 | [0.1.205](reports/0.1.205/darwin-arm64.md) | 58.78 | 44.92 | 1186.30 | 1243.44 | — | — |  |
 | [0.1.204](reports/0.1.204/darwin-arm64.md) | 55.97 | 33.51 | 1451.88 | 1510.72 | — | — | New baseline; Workload changed: ocean, location |
 | [0.1.202](reports/0.1.202/darwin-arm64.md) | 58.89 | 45.77 | 1164.20 | 1170.61 | 15 | 43 | New: ocean, location, date, clouds |
@@ -522,7 +523,7 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 
 ### Latest release on macOS arm64
 
-![Each operator's FPS, CPU and sustained peak memory in 0.1.205, beside its usual value](charts/reports/0.1.205/darwin-arm64.svg)
+![Each operator's FPS, CPU and sustained peak memory in 0.1.207, beside its usual value](charts/reports/0.1.207/darwin-arm64.svg)
 
 ### Notable changes on macOS arm64
 
@@ -927,6 +928,7 @@ Values are medians over the shared operators. Sustained peak is the second-highe
 | Release | Platform | CPU | Operators | Results |
 | --- | --- | --- | ---: | --- |
 | [0.1.208](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.208-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 48 | [Report](reports/0.1.208/win32-x64.md) |
+| [0.1.207](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.207) | darwin/arm64 | Apple M4 Pro | 48 | [Report](reports/0.1.207/darwin-arm64.md) |
 | [0.1.206](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.206-windows) | win32/x64 | 13th Gen Intel(R) Core(TM) i7-13700H | 48 | [Report](reports/0.1.206/win32-x64.md) |
 | [0.1.205](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.205) | darwin/arm64 | Apple M4 Pro | 48 | [Report](reports/0.1.205/darwin-arm64.md) |
 | [0.1.204](https://github.com/eighteight/kosmos-releases/releases/tag/v0.1.204) | darwin/arm64 | Apple M4 Pro | 48 | [Report](reports/0.1.204/darwin-arm64.md) |
