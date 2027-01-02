@@ -71,6 +71,7 @@ Example shows are under **File ▸ Open Example…**. Together they demonstrate 
 | Above the Clouds | Clouds with a Value Curve gathering a storm, a flight above the clouds into a sunset, and sound stirring a storm. The first Clouds takes a few seconds to prepare, as an Ocean does | Space |
 | Bouncing Ball | An operator written in JavaScript that makes a ball fall and bounce, drawn by the built-in Shader. In the second Beat, right-click a Bouncing Ball card and choose **Edit in Operator Designer…**; one change to its code changes both balls | Space |
 | Game of Life | One built-in Shader that reads its own previous picture to play Conway's Game of Life. Move **rate** and **sparks** while it plays | Single Beat |
+| Smoke and Clouds | Shaders that draw in several passes and fill 3D textures: a ring that leaves a trail of smoke, then clouds read from two blocks of 3D noise. Move **fade** and **drift** in the first Beat, **coverage** and **wind** in the second. To see each pass, right-click the card and choose **Edit in Operator Designer…** | Space |
 | Drop the Ball | Beat Output hands the ball's position to the next Beat and Beat Input receives it, so the ball falls where you pressed Space and a ring marks the spot. Remove the cable from **Beat Input.position** to the Shader's **position** in the second Beat to see what is lost without it | Space |
 | Live Captions | Microphone into Waveform and Speech to Text, layered with captions | Single Beat; choose a microphone and complete the speech model download |
 | Generative Stage | Words typed into Prompt Shaper into Stream Diffusion; camera transformation in the second Beat | Space; complete model setup and choose a camera for the second Beat |
@@ -173,9 +174,3 @@ To remove Kosmos completely, quit it, uninstall it from Settings ▸ Apps ▸ In
 ---
 
 NDI® is a registered trademark of Vizrt NDI AB.
-
-<!-- kosmos-performance:start -->
-## Release performance
-
-[Performance reports and running history](performance/README.md), including per-operator FPS, CPU, memory and the changes worth noticing in each release.
-<!-- kosmos-performance:end -->
