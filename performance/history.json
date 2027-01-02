@@ -3,6 +3,2510 @@
   "reports": [
     {
       "schema": 1,
+      "version": "0.1.208",
+      "commit": "39d0a3cbe95149202ea991770a12ad239741a146",
+      "platform": "win32",
+      "architecture": "x64",
+      "created": "2027-01-02T11:44:41.733Z",
+      "status": "passed",
+      "profileHash": "95dd44dff5e820d3794619e0ee3ebd860a36abe93af17d20aff508d7edf8c6cb",
+      "tag": "v0.1.208-windows",
+      "repository": "eighteight/kosmos-releases",
+      "hardware": {
+        "cpu": "13th Gen Intel(R) Core(TM) i7-13700H",
+        "cores": 20,
+        "memory": 16886784000,
+        "os": "10.0.26300"
+      },
+      "gpus": [
+        {
+          "model": "Intel(R) Iris(R) Xe Graphics",
+          "vramMB": 2048
+        },
+        {
+          "model": "NVIDIA GeForce RTX 4070 Laptop GPU",
+          "vramMB": 4095
+        }
+      ],
+      "workload": {
+        "samples": 15,
+        "warmupMs": 5000
+      },
+      "examples": {
+        "schema": 1,
+        "manifestHash": "0593517569c0b1113fc95143d70fb7616cf115e6d95591a1a045be83ab24cbc5",
+        "status": "passed",
+        "examples": [
+          {
+            "id": "rocket-science",
+            "graphHash": "7426f598f0e567b59d88996aeacd59af500a59df57ddd2a722fa92c036fe2250",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 169,
+                "drawnFrames": 169
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 216,
+                "drawnFrames": 0
+              },
+              {
+                "id": "beat-3",
+                "status": "passed",
+                "gpu": true,
+                "frames": 309,
+                "drawnFrames": 310
+              },
+              {
+                "id": "beat-4",
+                "status": "passed",
+                "gpu": true,
+                "frames": 217,
+                "drawnFrames": 593
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-3",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-3",
+                "to": "beat-4",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-4",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "after-reich",
+            "graphHash": "6282c10cc94f0b5a1f1835d281817d457c5228525a5a021d65c7cb9f16e0459f",
+            "status": "passed",
+            "phoneHardware": "unavailable",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 183,
+                "drawnFrames": 183
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 186,
+                "drawnFrames": 370
+              },
+              {
+                "id": "beat-3",
+                "status": "passed",
+                "gpu": true,
+                "frames": 186,
+                "drawnFrames": 557
+              },
+              {
+                "id": "beat-4",
+                "status": "passed",
+                "gpu": true,
+                "frames": 185,
+                "drawnFrames": 743
+              },
+              {
+                "id": "beat-5",
+                "status": "passed",
+                "gpu": true,
+                "frames": 185,
+                "drawnFrames": 930
+              },
+              {
+                "id": "beat-6",
+                "status": "passed",
+                "gpu": true,
+                "frames": 184,
+                "drawnFrames": 1115
+              },
+              {
+                "id": "beat-7",
+                "status": "passed",
+                "gpu": true,
+                "frames": 186,
+                "drawnFrames": 1303
+              },
+              {
+                "id": "beat-8",
+                "status": "passed",
+                "gpu": true,
+                "frames": 185,
+                "drawnFrames": 1490
+              },
+              {
+                "id": "beat-9",
+                "status": "passed",
+                "gpu": true,
+                "frames": 184,
+                "drawnFrames": 1676
+              },
+              {
+                "id": "beat-10",
+                "status": "passed",
+                "gpu": true,
+                "frames": 186,
+                "drawnFrames": 1864
+              },
+              {
+                "id": "beat-11",
+                "status": "passed",
+                "gpu": true,
+                "frames": 185,
+                "drawnFrames": 2051
+              },
+              {
+                "id": "beat-12",
+                "status": "passed",
+                "gpu": true,
+                "frames": 183,
+                "drawnFrames": 2237
+              },
+              {
+                "id": "beat-13",
+                "status": "passed",
+                "gpu": true,
+                "frames": 184,
+                "drawnFrames": 2423
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-3",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-3",
+                "to": "beat-4",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-4",
+                "to": "beat-5",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-5",
+                "to": "beat-6",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-6",
+                "to": "beat-7",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-7",
+                "to": "beat-8",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-8",
+                "to": "beat-9",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-9",
+                "to": "beat-10",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-10",
+                "to": "beat-11",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-11",
+                "to": "beat-12",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-12",
+                "to": "beat-13",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-13",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "media-handovers",
+            "graphHash": "995420d9d33b2d7783eda8a858a589f08cbd0520da0aadd6c900672af53347f6",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 182,
+                "drawnFrames": 182
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 180,
+                "drawnFrames": 384
+              },
+              {
+                "id": "beat-3",
+                "status": "passed",
+                "gpu": true,
+                "frames": 215,
+                "drawnFrames": 1085
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-3",
+                "source": "movie-file-1.ended",
+                "action": "playback-end",
+                "status": "passed"
+              },
+              {
+                "from": "beat-3",
+                "to": "beat-1",
+                "source": "audio-player-1.ended",
+                "action": "playback-end",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "time-laboratory",
+            "graphHash": "a96fd9f4c89fee7a3a997e148a71c06356005d3b62eaa46b018d4ce591b3462c",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 182,
+                "drawnFrames": 182
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 211,
+                "drawnFrames": 395
+              },
+              {
+                "id": "beat-3",
+                "status": "passed",
+                "gpu": true,
+                "frames": 213,
+                "drawnFrames": 610
+              },
+              {
+                "id": "beat-4",
+                "status": "passed",
+                "gpu": true,
+                "frames": 212,
+                "drawnFrames": 826
+              },
+              {
+                "id": "beat-5",
+                "status": "passed",
+                "gpu": true,
+                "frames": 215,
+                "drawnFrames": 1044
+              },
+              {
+                "id": "beat-6",
+                "status": "passed",
+                "gpu": true,
+                "frames": 215,
+                "drawnFrames": 1262
+              },
+              {
+                "id": "beat-7",
+                "status": "passed",
+                "gpu": true,
+                "frames": 214,
+                "drawnFrames": 1479
+              },
+              {
+                "id": "beat-8",
+                "status": "passed",
+                "gpu": true,
+                "frames": 214,
+                "drawnFrames": 1695
+              },
+              {
+                "id": "beat-9",
+                "status": "passed",
+                "gpu": true,
+                "frames": 215,
+                "drawnFrames": 1913
+              },
+              {
+                "id": "beat-10",
+                "status": "passed",
+                "gpu": true,
+                "frames": 215,
+                "drawnFrames": 2130
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-3",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-3",
+                "to": "beat-4",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-4",
+                "to": "beat-5",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-5",
+                "to": "beat-6",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-6",
+                "to": "beat-7",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-7",
+                "to": "beat-8",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-8",
+                "to": "beat-9",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-9",
+                "to": "beat-10",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-10",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "numbers-and-tables",
+            "graphHash": "a3c33f738c8650a336833a3cd55787977e416f1bbeaac4c2f43dbeaaf8fa3b5f",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 183,
+                "drawnFrames": 183
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 216,
+                "drawnFrames": 401
+              },
+              {
+                "id": "beat-3",
+                "status": "passed",
+                "gpu": true,
+                "frames": 214,
+                "drawnFrames": 617
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-3",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-3",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "osc-loopback",
+            "graphHash": "5fcd8e1c61474ba53f5f332990666bdf3f146df87b0a790dd03fc736b9737a5b",
+            "status": "passed",
+            "oscLoopback": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 180,
+                "drawnFrames": 180
+              }
+            ],
+            "transitions": []
+          },
+          {
+            "id": "lines-and-lasers",
+            "graphHash": "e965def881e9ad4f9a473b89c15444b7b27b4bebfd42d20d5278fca99fa2005f",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 181,
+                "drawnFrames": 181
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 216,
+                "drawnFrames": 403,
+                "coverage": {
+                  "mode": "preview",
+                  "gpuPreview": "passed",
+                  "physical": "unavailable",
+                  "playedFrames": 0
+                }
+              },
+              {
+                "id": "beat-3",
+                "status": "passed",
+                "gpu": true,
+                "frames": 213,
+                "drawnFrames": 619,
+                "coverage": {
+                  "mode": "preview",
+                  "gpuPreview": "passed",
+                  "physical": "unavailable",
+                  "playedFrames": 0
+                }
+              },
+              {
+                "id": "beat-4",
+                "status": "passed",
+                "gpu": true,
+                "frames": 209,
+                "drawnFrames": 835,
+                "coverage": {
+                  "mode": "preview",
+                  "gpuPreview": "passed",
+                  "physical": "unavailable",
+                  "playedFrames": 0
+                }
+              },
+              {
+                "id": "beat-5",
+                "status": "passed",
+                "gpu": true,
+                "frames": 220,
+                "drawnFrames": 1060,
+                "coverage": {
+                  "mode": "preview",
+                  "gpuPreview": "passed",
+                  "physical": "unavailable",
+                  "playedFrames": 0
+                }
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-3",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-3",
+                "to": "beat-4",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-4",
+                "to": "beat-5",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-5",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "event-horizon",
+            "graphHash": "c91f041d4a6d9e524c527ab078e888e093050c5efad2fa76e4539e7a42e17007",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 97,
+                "drawnFrames": 97,
+                "coverage": {
+                  "mode": "preview",
+                  "gpuPreview": "passed",
+                  "physical": "unavailable",
+                  "playedFrames": 0
+                }
+              }
+            ],
+            "transitions": []
+          },
+          {
+            "id": "open-sea",
+            "graphHash": "c40202cb23b31ddeb0a5d3190439c31635981dc0f1e809c6b4f802dd052b1a46",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 182,
+                "drawnFrames": 182
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 217,
+                "drawnFrames": 451
+              },
+              {
+                "id": "beat-3",
+                "status": "passed",
+                "gpu": true,
+                "frames": 209,
+                "drawnFrames": 721
+              },
+              {
+                "id": "beat-4",
+                "status": "passed",
+                "gpu": true,
+                "frames": 217,
+                "drawnFrames": 954
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-3",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-3",
+                "to": "beat-4",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-4",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "above-the-clouds",
+            "graphHash": "7edbab0d7940610902c12f6d3938a16f133d7fd1d0abf53b5d09a2d2200279d7",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 181,
+                "drawnFrames": 181
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 211,
+                "drawnFrames": 396
+              },
+              {
+                "id": "beat-3",
+                "status": "passed",
+                "gpu": true,
+                "frames": 214,
+                "drawnFrames": 623
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-3",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-3",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "bouncing-ball",
+            "graphHash": "bee685f7064f509c9639f4c510f49f9e30ed547fe65ed9ac01c2d04e81c77d6b",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 180,
+                "drawnFrames": 180
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 217,
+                "drawnFrames": 404
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "game-of-life",
+            "graphHash": "3bbd392e32ce64025fd170d9e9c67a1c1959b8d9a56ee89497ed87144c6547ec",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 182,
+                "drawnFrames": 182
+              }
+            ],
+            "transitions": []
+          },
+          {
+            "id": "smoke-and-clouds",
+            "graphHash": "e68be5254064fc128762c8dcf43f5c1ae8e51efcb8943069c6417f753e1041b8",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 181,
+                "drawnFrames": 181
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 217,
+                "drawnFrames": 416
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "drop-the-ball",
+            "graphHash": "fd949e03e216b31cc6d3ba6c542c458a07f1f6552bf89ac266238a0497d863e4",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 182,
+                "drawnFrames": 182
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 186,
+                "drawnFrames": 369
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          },
+          {
+            "id": "live-captions",
+            "graphHash": "1df4dc8261d7bd2d2a39f286986308ff50eb8dd385ddc6589993eaf2eb7a179f",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 182,
+                "drawnFrames": 364
+              }
+            ],
+            "transitions": []
+          },
+          {
+            "id": "generative-stage",
+            "graphHash": "5b69b460f104b8273ed21ac5cf4a6d6b71d94f48527bc39f15dfabf16a433a7b",
+            "status": "passed",
+            "beats": [
+              {
+                "id": "beat-1",
+                "status": "passed",
+                "gpu": true,
+                "frames": 884,
+                "drawnFrames": 1768
+              },
+              {
+                "id": "beat-2",
+                "status": "passed",
+                "gpu": true,
+                "frames": 215,
+                "drawnFrames": 2370
+              }
+            ],
+            "transitions": [
+              {
+                "from": "beat-1",
+                "to": "beat-2",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              },
+              {
+                "from": "beat-2",
+                "to": "beat-1",
+                "source": "key-trigger-1.trigger",
+                "action": "Space",
+                "status": "passed"
+              }
+            ]
+          }
+        ]
+      },
+      "comparison": {
+        "previousVersion": "0.1.206",
+        "newOperators": [],
+        "removedOperators": [],
+        "coverageChanges": [],
+        "regressions": [
+          {
+            "operator": "movie",
+            "metric": "memoryBytes",
+            "before": 1517338624,
+            "after": 1659392000,
+            "percent": 9.36200883264407
+          },
+          {
+            "operator": "movie",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1639731200,
+            "after": 1754644480,
+            "percent": 7.008055954536939
+          },
+          {
+            "operator": "media:picture",
+            "metric": "fps",
+            "before": 59.78930845593213,
+            "after": 59.50129583905464,
+            "percent": -0.4817125742301709
+          },
+          {
+            "operator": "media:picture",
+            "metric": "cpu",
+            "before": 11.28753338811331,
+            "after": 12.01175660068304,
+            "percent": 6.416133513566348
+          },
+          {
+            "operator": "media:picture",
+            "metric": "memoryBytes",
+            "before": 1101131776,
+            "after": 1163370496,
+            "percent": 5.65224992653377
+          },
+          {
+            "operator": "media:audio",
+            "metric": "fps",
+            "before": 60.01226050482099,
+            "after": 59.87167703461108,
+            "percent": -0.23425791501157966
+          },
+          {
+            "operator": "media:audio",
+            "metric": "memoryBytes",
+            "before": 1224232960,
+            "after": 1284755456,
+            "percent": 4.943707446007662
+          },
+          {
+            "operator": "media:audio",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1284644864,
+            "after": 1319952384,
+            "percent": 2.748426509880944
+          },
+          {
+            "operator": "shader",
+            "metric": "fps",
+            "before": 60.87517545273432,
+            "after": 60.46063670600952,
+            "percent": -0.6809651777458353
+          },
+          {
+            "operator": "shader",
+            "metric": "cpu",
+            "before": 36.57251415674712,
+            "after": 40.18470688260902,
+            "percent": 9.876796302218406
+          },
+          {
+            "operator": "shader",
+            "metric": "memoryBytes",
+            "before": 1306136576,
+            "after": 1407115264,
+            "percent": 7.731097180452896
+          },
+          {
+            "operator": "shader",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1374031872,
+            "after": 1437151232,
+            "percent": 4.593733324986511
+          },
+          {
+            "operator": "granular",
+            "metric": "fps",
+            "before": 60.75008024487903,
+            "after": 60.49242020058134,
+            "percent": -0.42413119992447496
+          },
+          {
+            "operator": "granular",
+            "metric": "memoryBytes",
+            "before": 1536806912,
+            "after": 1583480832,
+            "percent": 3.0370711919338373
+          },
+          {
+            "operator": "granular",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1597149184,
+            "after": 1672413184,
+            "percent": 4.7123963593372125
+          },
+          {
+            "operator": "motion-blur",
+            "metric": "memoryBytes",
+            "before": 1467830272,
+            "after": 1532182528,
+            "percent": 4.384175556777181
+          },
+          {
+            "operator": "motion-blur",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1521389568,
+            "after": 1584304128,
+            "percent": 4.135335309463618
+          },
+          {
+            "operator": "gaussian-blur",
+            "metric": "fps",
+            "before": 60.6709873029545,
+            "after": 60.54853198098895,
+            "percent": -0.20183505726400153
+          },
+          {
+            "operator": "gaussian-blur",
+            "metric": "cpu",
+            "before": 30.50687359836703,
+            "after": 32.32775564892577,
+            "percent": 5.968759940894802
+          },
+          {
+            "operator": "gaussian-blur",
+            "metric": "memoryBytes",
+            "before": 1381388288,
+            "after": 1416314880,
+            "percent": 2.5283689099874573
+          },
+          {
+            "operator": "gaussian-blur",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1444466688,
+            "after": 1491353600,
+            "percent": 3.245966998721123
+          },
+          {
+            "operator": "crop",
+            "metric": "fps",
+            "before": 60.51131665780173,
+            "after": 60.39592598786183,
+            "percent": -0.19069271057585133
+          },
+          {
+            "operator": "crop",
+            "metric": "cpu",
+            "before": 27.89964150420054,
+            "after": 30.166291076231726,
+            "percent": 8.124296406066437
+          },
+          {
+            "operator": "crop",
+            "metric": "memoryBytes",
+            "before": 1346228224,
+            "after": 1406271488,
+            "percent": 4.460110323760379
+          },
+          {
+            "operator": "crop",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1417875456,
+            "after": 1475227648,
+            "percent": 4.044938626823934
+          },
+          {
+            "operator": "slit-scan",
+            "metric": "memoryBytes",
+            "before": 1344634880,
+            "after": 1396871168,
+            "percent": 3.8847934689898866
+          },
+          {
+            "operator": "slit-scan",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1391591424,
+            "after": 1444409344,
+            "percent": 3.795504850711124
+          },
+          {
+            "operator": "feedback",
+            "metric": "memoryBytes",
+            "before": 1386676224,
+            "after": 1429446656,
+            "percent": 3.084384895316414
+          },
+          {
+            "operator": "feedback",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1459900416,
+            "after": 1498206208,
+            "percent": 2.623863352608292
+          },
+          {
+            "operator": "levels",
+            "metric": "cpu",
+            "before": 30.422409746235697,
+            "after": 34.556071510978995,
+            "percent": 13.587555355488481
+          },
+          {
+            "operator": "levels",
+            "metric": "memoryBytes",
+            "before": 1330556928,
+            "after": 1360859136,
+            "percent": 2.277407855487112
+          },
+          {
+            "operator": "levels",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1407176704,
+            "after": 1409486848,
+            "percent": 0.16416872120134246
+          },
+          {
+            "operator": "curves",
+            "metric": "cpu",
+            "before": 31.340699985759098,
+            "after": 33.30853401947226,
+            "percent": 6.2788451904626505
+          },
+          {
+            "operator": "curves",
+            "metric": "memoryBytes",
+            "before": 1372139520,
+            "after": 1400930304,
+            "percent": 2.0982402722428692
+          },
+          {
+            "operator": "curves",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1431994368,
+            "after": 1463615488,
+            "percent": 2.20818745566463
+          },
+          {
+            "operator": "hue-saturation",
+            "metric": "memoryBytes",
+            "before": 1368969216,
+            "after": 1417048064,
+            "percent": 3.5120474177265946
+          },
+          {
+            "operator": "hue-saturation",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1417404416,
+            "after": 1468657664,
+            "percent": 3.615993249452385
+          },
+          {
+            "operator": "slow-motion",
+            "metric": "fps",
+            "before": 60.86846932463535,
+            "after": 59.92763737786511,
+            "percent": -1.545680312334476
+          },
+          {
+            "operator": "slow-motion",
+            "metric": "cpu",
+            "before": 29.16369585818114,
+            "after": 31.52121695635106,
+            "percent": 8.083752860522921
+          },
+          {
+            "operator": "slow-motion",
+            "metric": "memoryBytes",
+            "before": 1968742400,
+            "after": 2028171264,
+            "percent": 3.0186206179132427
+          },
+          {
+            "operator": "slow-motion",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 2048417792,
+            "after": 2136014848,
+            "percent": 4.276327629163651
+          },
+          {
+            "operator": "video-input",
+            "metric": "cpu",
+            "before": 23.650694346545198,
+            "after": 28.28542740144055,
+            "percent": 19.596604594284887
+          },
+          {
+            "operator": "video-input",
+            "metric": "memoryBytes",
+            "before": 1264033792,
+            "after": 1327800320,
+            "percent": 5.044685387651408
+          },
+          {
+            "operator": "video-input",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1391525888,
+            "after": 1446752256,
+            "percent": 3.96876324589083
+          },
+          {
+            "operator": "audio-input",
+            "metric": "cpu",
+            "before": 37.789947148491905,
+            "after": 40.39195479594487,
+            "percent": 6.885449289538907
+          },
+          {
+            "operator": "audio-input",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1374461952,
+            "after": 1415397376,
+            "percent": 2.9782871719682205
+          },
+          {
+            "operator": "audio-output",
+            "metric": "fps",
+            "before": 60.94674473445096,
+            "after": 60.77578597039664,
+            "percent": -0.2805051603645082
+          },
+          {
+            "operator": "audio-output",
+            "metric": "cpu",
+            "before": 31.78601606517885,
+            "after": 35.445791363511546,
+            "percent": 11.513790500917576
+          },
+          {
+            "operator": "audio-output",
+            "metric": "memoryBytes",
+            "before": 1404653568,
+            "after": 1442623488,
+            "percent": 2.7031519276360108
+          },
+          {
+            "operator": "audio-output",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1441267712,
+            "after": 1493721088,
+            "percent": 3.6393915969443436
+          },
+          {
+            "operator": "display",
+            "metric": "fps",
+            "before": 60.80393770287992,
+            "after": 60.10581628957629,
+            "percent": -1.1481516488537649
+          },
+          {
+            "operator": "display",
+            "metric": "memoryBytes",
+            "before": 1436704768,
+            "after": 1468485632,
+            "percent": 2.212066438969318
+          },
+          {
+            "operator": "display",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1515302912,
+            "after": 1530617856,
+            "percent": 1.010685314382871
+          },
+          {
+            "operator": "texture-share",
+            "metric": "fps",
+            "before": 60.72651812562177,
+            "after": 60.60360394729696,
+            "percent": -0.2024061021752413
+          },
+          {
+            "operator": "texture-share",
+            "metric": "memoryBytes",
+            "before": 1403285504,
+            "after": 1464467456,
+            "percent": 4.359907647132653
+          },
+          {
+            "operator": "texture-share",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1494396928,
+            "after": 1575440384,
+            "percent": 5.423154617191504
+          },
+          {
+            "operator": "key-trigger",
+            "metric": "memoryBytes",
+            "before": 1156161536,
+            "after": 1217556480,
+            "percent": 5.310239277844303
+          },
+          {
+            "operator": "key-trigger",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1218871296,
+            "after": 1386549248,
+            "percent": 13.75682178670323
+          },
+          {
+            "operator": "osc-in",
+            "metric": "fps",
+            "before": 59.83326861368158,
+            "after": 59.435729075301644,
+            "percent": -0.6644122034293075
+          },
+          {
+            "operator": "osc-in",
+            "metric": "memoryBytes",
+            "before": 1161568256,
+            "after": 1221402624,
+            "percent": 5.1511710733252
+          },
+          {
+            "operator": "osc-in",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1231699968,
+            "after": 1254166528,
+            "percent": 1.8240286257765008
+          },
+          {
+            "operator": "osc-out",
+            "metric": "fps",
+            "before": 59.961552652435,
+            "after": 59.268920874682756,
+            "percent": -1.155126488746985
+          },
+          {
+            "operator": "osc-out",
+            "metric": "cpu",
+            "before": 13.465337057024504,
+            "after": 15.30556670072947,
+            "percent": 13.666420943729495
+          },
+          {
+            "operator": "osc-out",
+            "metric": "memoryBytes",
+            "before": 1175810048,
+            "after": 1233113088,
+            "percent": 4.8734946684177345
+          },
+          {
+            "operator": "osc-out",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1209487360,
+            "after": 1295347712,
+            "percent": 7.098904448244917
+          },
+          {
+            "operator": "table",
+            "metric": "fps",
+            "before": 59.911319265224165,
+            "after": 59.787431765105104,
+            "percent": -0.20678479732789298
+          },
+          {
+            "operator": "table",
+            "metric": "memoryBytes",
+            "before": 1179107328,
+            "after": 1235918848,
+            "percent": 4.818180554976586
+          },
+          {
+            "operator": "table",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1256611840,
+            "after": 1310867456,
+            "percent": 4.31761139541706
+          },
+          {
+            "operator": "text",
+            "metric": "cpu",
+            "before": 26.572328466564795,
+            "after": 28.646906531332363,
+            "percent": 7.807287447082217
+          },
+          {
+            "operator": "text",
+            "metric": "memoryBytes",
+            "before": 1355313152,
+            "after": 1418125312,
+            "percent": 4.634512688621795
+          },
+          {
+            "operator": "text",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1476837376,
+            "after": 1519947776,
+            "percent": 2.9191027191337824
+          },
+          {
+            "operator": "value",
+            "metric": "cpu",
+            "before": 16.84927915414036,
+            "after": 17.05705489342338,
+            "percent": 1.233143194923954
+          },
+          {
+            "operator": "value",
+            "metric": "memoryBytes",
+            "before": 1263112192,
+            "after": 1315819520,
+            "percent": 4.1728144446570266
+          },
+          {
+            "operator": "value",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1319710720,
+            "after": 1442656256,
+            "percent": 9.316097394435047
+          },
+          {
+            "operator": "value-curve",
+            "metric": "fps",
+            "before": 59.792764258359824,
+            "after": 59.59236439062319,
+            "percent": -0.33515738939702366
+          },
+          {
+            "operator": "value-curve",
+            "metric": "cpu",
+            "before": 18.484192527312853,
+            "after": 19.110634230478002,
+            "percent": 3.389067183970834
+          },
+          {
+            "operator": "value-curve",
+            "metric": "memoryBytes",
+            "before": 1279152128,
+            "after": 1332654080,
+            "percent": 4.182610561235762
+          },
+          {
+            "operator": "value-curve",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1337057280,
+            "after": 1413378048,
+            "percent": 5.708115062953772
+          },
+          {
+            "operator": "number-text",
+            "metric": "memoryBytes",
+            "before": 1240985600,
+            "after": 1301118976,
+            "percent": 4.845614324614242
+          },
+          {
+            "operator": "number-text",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1313873920,
+            "after": 1371017216,
+            "percent": 4.349222184119463
+          },
+          {
+            "operator": "comparator",
+            "metric": "memoryBytes",
+            "before": 1253310464,
+            "after": 1295876096,
+            "percent": 3.3962560133863207
+          },
+          {
+            "operator": "comparator",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1323126784,
+            "after": 1373442048,
+            "percent": 3.8027545514489414
+          },
+          {
+            "operator": "remap",
+            "metric": "cpu",
+            "before": 16.995708107823596,
+            "after": 20.464762247200202,
+            "percent": 20.41135395694225
+          },
+          {
+            "operator": "remap",
+            "metric": "memoryBytes",
+            "before": 1250058240,
+            "after": 1300697088,
+            "percent": 4.050919099577312
+          },
+          {
+            "operator": "remap",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1334165504,
+            "after": 1392488448,
+            "percent": 4.3714924291731645
+          },
+          {
+            "operator": "switch",
+            "metric": "memoryBytes",
+            "before": 1249656832,
+            "after": 1314598912,
+            "percent": 5.196793098475214
+          },
+          {
+            "operator": "switch",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1333460992,
+            "after": 1384407040,
+            "percent": 3.8205878016415196
+          },
+          {
+            "operator": "waveform",
+            "metric": "cpu",
+            "before": 35.23577474115173,
+            "after": 35.54794962528847,
+            "percent": 0.8859600404135569
+          },
+          {
+            "operator": "waveform",
+            "metric": "memoryBytes",
+            "before": 1371201536,
+            "after": 1417547776,
+            "percent": 3.3799728765764745
+          },
+          {
+            "operator": "waveform",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1389465600,
+            "after": 1437999104,
+            "percent": 3.4929618984449853
+          },
+          {
+            "operator": "audio-analysis",
+            "metric": "cpu",
+            "before": 27.783813276908354,
+            "after": 28.25542137397662,
+            "percent": 1.6974203374028158
+          },
+          {
+            "operator": "audio-analysis",
+            "metric": "memoryBytes",
+            "before": 1392664576,
+            "after": 1426161664,
+            "percent": 2.4052516720293173
+          },
+          {
+            "operator": "audio-analysis",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1445060608,
+            "after": 1466114048,
+            "percent": 1.456924358981627
+          },
+          {
+            "operator": "video-laser",
+            "metric": "cpu",
+            "before": 60.87255061900064,
+            "after": 60.90576548593767,
+            "percent": 0.05456460522727328
+          },
+          {
+            "operator": "video-laser",
+            "metric": "memoryBytes",
+            "before": 1436037120,
+            "after": 1503731712,
+            "percent": 4.713986223420186
+          },
+          {
+            "operator": "video-laser",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1545043968,
+            "after": 1558634496,
+            "percent": 0.8796207927721575
+          },
+          {
+            "operator": "contours",
+            "metric": "fps",
+            "before": 60.84125300266153,
+            "after": 60.81582535449936,
+            "percent": -0.041793432756980255
+          },
+          {
+            "operator": "contours",
+            "metric": "memoryBytes",
+            "before": 1531392000,
+            "after": 1597595648,
+            "percent": 4.323102641257105
+          },
+          {
+            "operator": "contours",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1593536512,
+            "after": 1674592256,
+            "percent": 5.086531961433965
+          },
+          {
+            "operator": "ocean",
+            "metric": "memoryBytes",
+            "before": 2073718784,
+            "after": 2115629056,
+            "percent": 2.0210200304575143
+          },
+          {
+            "operator": "ocean",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 2197213184,
+            "after": 2256543744,
+            "percent": 2.7002641542496773
+          },
+          {
+            "operator": "location",
+            "metric": "fps",
+            "before": 59.69684746918265,
+            "after": 59.51558480062992,
+            "percent": -0.30363859439362656
+          },
+          {
+            "operator": "location",
+            "metric": "memoryBytes",
+            "before": 1702907904,
+            "after": 1752117248,
+            "percent": 2.8897243288618855
+          },
+          {
+            "operator": "location",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1928454144,
+            "after": 1949073408,
+            "percent": 1.0692120455211613
+          },
+          {
+            "operator": "date",
+            "metric": "memoryBytes",
+            "before": 1703800832,
+            "after": 1753735168,
+            "percent": 2.9307613344327796
+          },
+          {
+            "operator": "date",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1785970688,
+            "after": 1839767552,
+            "percent": 3.012191877585843
+          },
+          {
+            "operator": "clouds",
+            "metric": "fps",
+            "before": 59.942329484795444,
+            "after": 59.90656373254038,
+            "percent": -0.05966693747552607
+          },
+          {
+            "operator": "clouds",
+            "metric": "cpu",
+            "before": 20.739832347402874,
+            "after": 21.917642966156496,
+            "percent": 5.67897849425534
+          },
+          {
+            "operator": "clouds",
+            "metric": "memoryBytes",
+            "before": 1901891584,
+            "after": 1944211456,
+            "percent": 2.2251463940438785
+          },
+          {
+            "operator": "vector-shapes",
+            "metric": "fps",
+            "before": 60.57543284870578,
+            "after": 59.875518796413665,
+            "percent": -1.155442098185633
+          },
+          {
+            "operator": "vector-shapes",
+            "metric": "cpu",
+            "before": 24.90869468875018,
+            "after": 28.041740190673334,
+            "percent": 12.578119974059373
+          },
+          {
+            "operator": "vector-shapes",
+            "metric": "memoryBytes",
+            "before": 1743028224,
+            "after": 1796734976,
+            "percent": 3.081232492997199
+          },
+          {
+            "operator": "vector-shapes",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1823248384,
+            "after": 1888923648,
+            "percent": 3.602101862606121
+          },
+          {
+            "operator": "model-player",
+            "metric": "fps",
+            "before": 59.5319124785634,
+            "after": 59.43869072415716,
+            "percent": -0.15659123069463735
+          },
+          {
+            "operator": "model-player",
+            "metric": "cpu",
+            "before": 32.090635593116886,
+            "after": 38.093161312513615,
+            "percent": 18.70491378077974
+          },
+          {
+            "operator": "model-player",
+            "metric": "memoryBytes",
+            "before": 1840959488,
+            "after": 1890803712,
+            "percent": 2.7075133551227824
+          },
+          {
+            "operator": "model-player",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1890615296,
+            "after": 1910390784,
+            "percent": 1.0459815934970622
+          },
+          {
+            "operator": "wireframe",
+            "metric": "memoryBytes",
+            "before": 1796448256,
+            "after": 1832763392,
+            "percent": 2.0214963541927924
+          },
+          {
+            "operator": "wireframe",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1881763840,
+            "after": 1912315904,
+            "percent": 1.6235865176365594
+          },
+          {
+            "operator": "vector-transform",
+            "metric": "memoryBytes",
+            "before": 1818832896,
+            "after": 1843687424,
+            "percent": 1.3665097027143278
+          },
+          {
+            "operator": "vector-transform",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1859465216,
+            "after": 1927077888,
+            "percent": 3.6361353478526164
+          },
+          {
+            "operator": "trim-paths",
+            "metric": "cpu",
+            "before": 20.818914153390097,
+            "after": 24.134006374667905,
+            "percent": 15.923463619921732
+          },
+          {
+            "operator": "trim-paths",
+            "metric": "memoryBytes",
+            "before": 1796222976,
+            "after": 1860440064,
+            "percent": 3.57511783659536
+          },
+          {
+            "operator": "trim-paths",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1882292224,
+            "after": 1960345600,
+            "percent": 4.146719356579566
+          },
+          {
+            "operator": "vector-image",
+            "metric": "cpu",
+            "before": 24.070567972973354,
+            "after": 24.961716107478747,
+            "percent": 3.702231436773664
+          },
+          {
+            "operator": "vector-image",
+            "metric": "memoryBytes",
+            "before": 1926234112,
+            "after": 1946062848,
+            "percent": 1.029404259662493
+          },
+          {
+            "operator": "vector-image",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 2001969152,
+            "after": 2092773376,
+            "percent": 4.53574541392334
+          },
+          {
+            "operator": "laser-output",
+            "metric": "memoryBytes",
+            "before": 1872515072,
+            "after": 1914576896,
+            "percent": 2.2462742558902087
+          },
+          {
+            "operator": "laser-output",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1983168512,
+            "after": 2027192320,
+            "percent": 2.219872276794197
+          },
+          {
+            "operator": "speech-to-text",
+            "metric": "cpu",
+            "before": 32.59512757602451,
+            "after": 36.88477667890957,
+            "percent": 13.160399795582725
+          },
+          {
+            "operator": "speech-to-text",
+            "metric": "memoryBytes",
+            "before": 2929000448,
+            "after": 2999087104,
+            "percent": 2.392852348242454
+          },
+          {
+            "operator": "speech-to-text",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 2938417152,
+            "after": 3005284352,
+            "percent": 2.2756197143243466
+          },
+          {
+            "operator": "prompt-shaper",
+            "metric": "fps",
+            "before": 59.50400437155822,
+            "after": 59.4131407608205,
+            "percent": -0.15270167394171477
+          },
+          {
+            "operator": "prompt-shaper",
+            "metric": "cpu",
+            "before": 18.788757005863737,
+            "after": 20.559468231561436,
+            "percent": 9.424312769307104
+          },
+          {
+            "operator": "prompt-shaper",
+            "metric": "memoryBytes",
+            "before": 1821642752,
+            "after": 1895636992,
+            "percent": 4.061951220609035
+          },
+          {
+            "operator": "prompt-shaper",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 1908011008,
+            "after": 1961054208,
+            "percent": 2.780025889661953
+          },
+          {
+            "operator": "stream-diffusion",
+            "metric": "fps",
+            "before": 60.855019002727765,
+            "after": 60.74611162645204,
+            "percent": -0.17896202821141527
+          },
+          {
+            "operator": "stream-diffusion",
+            "metric": "memoryBytes",
+            "before": 7908950016,
+            "after": 7949070336,
+            "percent": 0.5072774504685907
+          },
+          {
+            "operator": "stream-diffusion",
+            "metric": "sustainedPeakMemoryBytes",
+            "before": 7973584896,
+            "after": 7997616128,
+            "percent": 0.30138554130219924
+          }
+        ]
+      },
+      "operators": [
+        {
+          "operator": "movie",
+          "status": "passed",
+          "fps": 57.47268239178709,
+          "cpu": 85.9460070631065,
+          "memoryBytes": 1659392000,
+          "peakMemoryBytes": 1775144960,
+          "sustainedPeakMemoryBytes": 1754644480,
+          "warmupMs": 5000,
+          "workloadHash": "ae678c04a765d79394d3cbfc9e33fe8caea130289ceaa00dd5baf23853511f33"
+        },
+        {
+          "operator": "media:picture",
+          "status": "passed",
+          "fps": 59.50129583905464,
+          "cpu": 12.01175660068304,
+          "memoryBytes": 1163370496,
+          "peakMemoryBytes": 1643302912,
+          "sustainedPeakMemoryBytes": 1387282432,
+          "warmupMs": 5000,
+          "workloadHash": "c8ba38df943381e088019370294cd752b998a35f04bfa923235b973269e4d2df"
+        },
+        {
+          "operator": "media:audio",
+          "status": "passed",
+          "fps": 59.87167703461108,
+          "cpu": 100.79350076037814,
+          "memoryBytes": 1284755456,
+          "peakMemoryBytes": 1358925824,
+          "sustainedPeakMemoryBytes": 1319952384,
+          "warmupMs": 5000,
+          "workloadHash": "99c53d4738130e285ad049f30477ca34219aa3a0fafaa26e7299c9d3fa834a4f"
+        },
+        {
+          "operator": "shader",
+          "status": "passed",
+          "fps": 60.46063670600952,
+          "cpu": 40.18470688260902,
+          "memoryBytes": 1407115264,
+          "peakMemoryBytes": 1459314688,
+          "sustainedPeakMemoryBytes": 1437151232,
+          "warmupMs": 5000,
+          "workloadHash": "3a1e0d8a55feb2d4e38c0b07c6baf080d141437f6c2415c63dbb95e4f60d1b8d"
+        },
+        {
+          "operator": "granular",
+          "status": "passed",
+          "fps": 60.49242020058134,
+          "cpu": 32.20201168629038,
+          "memoryBytes": 1583480832,
+          "peakMemoryBytes": 1684680704,
+          "sustainedPeakMemoryBytes": 1672413184,
+          "warmupMs": 5000,
+          "workloadHash": "9253836f7756fb30a98c69f9399b559b62e60d0add6d2d62af43243018babc77"
+        },
+        {
+          "operator": "motion-blur",
+          "status": "passed",
+          "fps": 60.79876823689026,
+          "cpu": 28.68991982259776,
+          "memoryBytes": 1532182528,
+          "peakMemoryBytes": 1608880128,
+          "sustainedPeakMemoryBytes": 1584304128,
+          "warmupMs": 5000,
+          "workloadHash": "28aeb6a4aa7b7037f0b4d55e58ee3204494141ead65cb8062c78e8a8fd58b2a8"
+        },
+        {
+          "operator": "gaussian-blur",
+          "status": "passed",
+          "fps": 60.54853198098895,
+          "cpu": 32.32775564892577,
+          "memoryBytes": 1416314880,
+          "peakMemoryBytes": 1533562880,
+          "sustainedPeakMemoryBytes": 1491353600,
+          "warmupMs": 5000,
+          "workloadHash": "7b5bdf465b1135abf4a09bf34733c327d73df37a135469791f108232cb813ff5"
+        },
+        {
+          "operator": "crop",
+          "status": "passed",
+          "fps": 60.39592598786183,
+          "cpu": 30.166291076231726,
+          "memoryBytes": 1406271488,
+          "peakMemoryBytes": 1477517312,
+          "sustainedPeakMemoryBytes": 1475227648,
+          "warmupMs": 5000,
+          "workloadHash": "2e9512c5a011a2c8559897ee5915cb9f41bb7ac16f7610ad838860803c1cfe02"
+        },
+        {
+          "operator": "slit-scan",
+          "status": "passed",
+          "fps": 60.7194881088339,
+          "cpu": 32.86783320925829,
+          "memoryBytes": 1396871168,
+          "peakMemoryBytes": 1486360576,
+          "sustainedPeakMemoryBytes": 1444409344,
+          "warmupMs": 5000,
+          "workloadHash": "30a5ba18cd488dd2aa79beb6a523fe3e5f6cd904ccd557f75f5fea389abbc96c"
+        },
+        {
+          "operator": "feedback",
+          "status": "passed",
+          "fps": 60.815904176470546,
+          "cpu": 26.234520122019433,
+          "memoryBytes": 1429446656,
+          "peakMemoryBytes": 1503305728,
+          "sustainedPeakMemoryBytes": 1498206208,
+          "warmupMs": 5000,
+          "workloadHash": "04e04f65e9c562cd3470f79d26c7487b974ae92a7cf51e35424de394e5d92f72"
+        },
+        {
+          "operator": "levels",
+          "status": "passed",
+          "fps": 60.82666832594097,
+          "cpu": 34.556071510978995,
+          "memoryBytes": 1360859136,
+          "peakMemoryBytes": 1464840192,
+          "sustainedPeakMemoryBytes": 1409486848,
+          "warmupMs": 5000,
+          "workloadHash": "93311424828c8575db74a227806308dd088eb695db1542a0ef4b944a286f4c2c"
+        },
+        {
+          "operator": "curves",
+          "status": "passed",
+          "fps": 60.93252941018213,
+          "cpu": 33.30853401947226,
+          "memoryBytes": 1400930304,
+          "peakMemoryBytes": 1485516800,
+          "sustainedPeakMemoryBytes": 1463615488,
+          "warmupMs": 5000,
+          "workloadHash": "11e70fc6ac29c25f8559cb10bbedc20c46c9232ce4d043649ecdf676afdcfe66"
+        },
+        {
+          "operator": "hue-saturation",
+          "status": "passed",
+          "fps": 60.651351769489345,
+          "cpu": 28.98488314123199,
+          "memoryBytes": 1417048064,
+          "peakMemoryBytes": 1496793088,
+          "sustainedPeakMemoryBytes": 1468657664,
+          "warmupMs": 5000,
+          "workloadHash": "b2c85a6758c5563ae110f6c2e5cdd087c5103c42f44e1879953be60a2a4e18f1"
+        },
+        {
+          "operator": "slow-motion",
+          "status": "passed",
+          "fps": 59.92763737786511,
+          "cpu": 31.52121695635106,
+          "memoryBytes": 2028171264,
+          "peakMemoryBytes": 2300309504,
+          "sustainedPeakMemoryBytes": 2136014848,
+          "warmupMs": 5000,
+          "workloadHash": "720ced465768471d194d17f159ee85dcef59927ff4bccadb13cdb95309939279"
+        },
+        {
+          "operator": "video-input",
+          "status": "passed",
+          "fps": 59.844476175316906,
+          "cpu": 28.28542740144055,
+          "memoryBytes": 1327800320,
+          "peakMemoryBytes": 1475747840,
+          "sustainedPeakMemoryBytes": 1446752256,
+          "captureFps": 16.545317790882898,
+          "warmupMs": 5000,
+          "captureSize": {
+            "width": 640,
+            "height": 480
+          },
+          "workloadHash": "b2f6c2f23a6c96a2128a697d3c68d8ed473697ff0fd12ccba602e7d5c3ecfdd3"
+        },
+        {
+          "operator": "audio-input",
+          "status": "passed",
+          "fps": 60.15017091671145,
+          "cpu": 40.39195479594487,
+          "memoryBytes": 1344716800,
+          "peakMemoryBytes": 1441427456,
+          "sustainedPeakMemoryBytes": 1415397376,
+          "warmupMs": 5000,
+          "workloadHash": "cd4cc629a4e5feb0c064aed22e75dd6c09485bdc6044f26c29021d02e60967c0"
+        },
+        {
+          "operator": "audio-output",
+          "status": "passed",
+          "fps": 60.77578597039664,
+          "cpu": 35.445791363511546,
+          "memoryBytes": 1442623488,
+          "peakMemoryBytes": 1499918336,
+          "sustainedPeakMemoryBytes": 1493721088,
+          "warmupMs": 5000,
+          "workloadHash": "a45f6ce06f9aab2b2c43f0e404330f563600185cd77a3b035921a1324d3af842"
+        },
+        {
+          "operator": "display",
+          "status": "passed",
+          "fps": 60.10581628957629,
+          "cpu": 60.691342622313186,
+          "memoryBytes": 1468485632,
+          "peakMemoryBytes": 1535086592,
+          "sustainedPeakMemoryBytes": 1530617856,
+          "warmupMs": 5000,
+          "workloadHash": "fc7b50b4441b2275aebc1ec01ec4388deb6059af8f9e28ecdaf15d617452db51"
+        },
+        {
+          "operator": "texture-share",
+          "status": "passed",
+          "fps": 60.60360394729696,
+          "cpu": 32.16583862362765,
+          "memoryBytes": 1464467456,
+          "peakMemoryBytes": 1601708032,
+          "sustainedPeakMemoryBytes": 1575440384,
+          "warmupMs": 5000,
+          "workloadHash": "ab86705ed11739ae53ce5a95db684e264db4f87c7bbb7f46132377f7b42a6485"
+        },
+        {
+          "operator": "key-trigger",
+          "status": "passed",
+          "fps": 59.644613534714566,
+          "cpu": 16.217416831032846,
+          "memoryBytes": 1217556480,
+          "peakMemoryBytes": 1393238016,
+          "sustainedPeakMemoryBytes": 1386549248,
+          "warmupMs": 5000,
+          "workloadHash": "c6d94c2cc963f9e6d677d71c15b1ffa3e2f3acd4c3387dea266958d16b194521"
+        },
+        {
+          "operator": "osc-in",
+          "status": "passed",
+          "fps": 59.435729075301644,
+          "cpu": 15.746477777461806,
+          "memoryBytes": 1221402624,
+          "peakMemoryBytes": 1257906176,
+          "sustainedPeakMemoryBytes": 1254166528,
+          "warmupMs": 5000,
+          "workloadHash": "f15d15b02f9323f3dc2aec6056d6ced2387e2ca40ec45e09f419c8b74a1cfe07"
+        },
+        {
+          "operator": "osc-out",
+          "status": "passed",
+          "fps": 59.268920874682756,
+          "cpu": 15.30556670072947,
+          "memoryBytes": 1233113088,
+          "peakMemoryBytes": 1299488768,
+          "sustainedPeakMemoryBytes": 1295347712,
+          "warmupMs": 5000,
+          "workloadHash": "fc60716136da01a87772971553936c7b3e36bad9ef1f55d683cf4b8c35b1e3a2"
+        },
+        {
+          "operator": "table",
+          "status": "passed",
+          "fps": 59.787431765105104,
+          "cpu": 16.136752358013673,
+          "memoryBytes": 1235918848,
+          "peakMemoryBytes": 1313939456,
+          "sustainedPeakMemoryBytes": 1310867456,
+          "warmupMs": 5000,
+          "workloadHash": "b3c110dcbde184414c24ef0eda2a1d52895ef5a3e31973a2cd128003a9a800a9"
+        },
+        {
+          "operator": "text",
+          "status": "passed",
+          "fps": 60.81959084767032,
+          "cpu": 28.646906531332363,
+          "memoryBytes": 1418125312,
+          "peakMemoryBytes": 1542184960,
+          "sustainedPeakMemoryBytes": 1519947776,
+          "warmupMs": 5000,
+          "workloadHash": "b460976a17849f563b642b6e8314d9709962b32c3168cfb3ee1e53308f943d64"
+        },
+        {
+          "operator": "value",
+          "status": "passed",
+          "fps": 59.22928842133979,
+          "cpu": 17.05705489342338,
+          "memoryBytes": 1315819520,
+          "peakMemoryBytes": 1443217408,
+          "sustainedPeakMemoryBytes": 1442656256,
+          "warmupMs": 5000,
+          "workloadHash": "9896c0d6005b35332641a9630ff8b8ad03f65656dff480853086113be45c941e"
+        },
+        {
+          "operator": "value-curve",
+          "status": "passed",
+          "fps": 59.59236439062319,
+          "cpu": 19.110634230478002,
+          "memoryBytes": 1332654080,
+          "peakMemoryBytes": 1415856128,
+          "sustainedPeakMemoryBytes": 1413378048,
+          "warmupMs": 5000,
+          "workloadHash": "63cd8099977f0d612b2f2d52a94e3b5e4c992991b8b28721a540b645a4e4d466"
+        },
+        {
+          "operator": "number-text",
+          "status": "passed",
+          "fps": 59.6058562753763,
+          "cpu": 18.56420117534661,
+          "memoryBytes": 1301118976,
+          "peakMemoryBytes": 1383075840,
+          "sustainedPeakMemoryBytes": 1371017216,
+          "warmupMs": 5000,
+          "workloadHash": "a81a44c6e0ef03838c866f7dfe3f7ccf1251b4ae8ab73b94287e70016872f5cd"
+        },
+        {
+          "operator": "comparator",
+          "status": "passed",
+          "fps": 59.690831339081065,
+          "cpu": 18.684839735561823,
+          "memoryBytes": 1295876096,
+          "peakMemoryBytes": 1374035968,
+          "sustainedPeakMemoryBytes": 1373442048,
+          "warmupMs": 5000,
+          "workloadHash": "2773b8d8670d3cf1cf5502735cf1065230c265c0bd39cc83f36f90c1a558405c"
+        },
+        {
+          "operator": "remap",
+          "status": "passed",
+          "fps": 59.95683108162291,
+          "cpu": 20.464762247200202,
+          "memoryBytes": 1300697088,
+          "peakMemoryBytes": 1395585024,
+          "sustainedPeakMemoryBytes": 1392488448,
+          "warmupMs": 5000,
+          "workloadHash": "a127c5693e339f13563097a2ba27857dcaad78135301e2d83d558a0a36f7e588"
+        },
+        {
+          "operator": "switch",
+          "status": "passed",
+          "fps": 59.95798743820634,
+          "cpu": 18.54244934708831,
+          "memoryBytes": 1314598912,
+          "peakMemoryBytes": 1385283584,
+          "sustainedPeakMemoryBytes": 1384407040,
+          "warmupMs": 5000,
+          "workloadHash": "6d4c30e501e49873ed7b4d98c500ea16314678567091da35b023d21b343e04cc"
+        },
+        {
+          "operator": "waveform",
+          "status": "passed",
+          "fps": 60.79119440546038,
+          "cpu": 35.54794962528847,
+          "memoryBytes": 1417547776,
+          "peakMemoryBytes": 1438621696,
+          "sustainedPeakMemoryBytes": 1437999104,
+          "warmupMs": 5000,
+          "workloadHash": "ac1245ad773ea7fd9a385f14c40493ef18cec47bb910563cadc037dd700b469a"
+        },
+        {
+          "operator": "audio-analysis",
+          "status": "passed",
+          "fps": 59.60518716128448,
+          "cpu": 28.25542137397662,
+          "memoryBytes": 1426161664,
+          "peakMemoryBytes": 1468272640,
+          "sustainedPeakMemoryBytes": 1466114048,
+          "warmupMs": 5000,
+          "workloadHash": "24907f6654853da216cd4e951b13a106d4b7ebbf4a0cf589e0e698e4c3b8e09f"
+        },
+        {
+          "operator": "video-laser",
+          "status": "passed",
+          "fps": 60.925177789160216,
+          "cpu": 60.90576548593767,
+          "memoryBytes": 1503731712,
+          "peakMemoryBytes": 1571344384,
+          "sustainedPeakMemoryBytes": 1558634496,
+          "warmupMs": 5000,
+          "workloadHash": "028d132773152290d4c8ffa8b56b6328cada59a47008ef3b20840210699b76e4"
+        },
+        {
+          "operator": "contours",
+          "status": "passed",
+          "fps": 60.81582535449936,
+          "cpu": 29.437075203381738,
+          "memoryBytes": 1597595648,
+          "peakMemoryBytes": 1677103104,
+          "sustainedPeakMemoryBytes": 1674592256,
+          "warmupMs": 5000,
+          "workloadHash": "92482c67d289df6eb82d4307dedb845cf106ac2c89f26b55cdbd3f48f91572f2"
+        },
+        {
+          "operator": "ocean",
+          "status": "passed",
+          "fps": 60.676931744616454,
+          "cpu": 32.53557378904859,
+          "memoryBytes": 2115629056,
+          "peakMemoryBytes": 2271522816,
+          "sustainedPeakMemoryBytes": 2256543744,
+          "warmupMs": 5000,
+          "workloadHash": "5f6d1ca8cc9881767409376e2f38f84105ea3ecaa5013280cade32866321f6aa"
+        },
+        {
+          "operator": "location",
+          "status": "passed",
+          "fps": 59.51558480062992,
+          "cpu": 9.637713137383463,
+          "memoryBytes": 1752117248,
+          "peakMemoryBytes": 1950097408,
+          "sustainedPeakMemoryBytes": 1949073408,
+          "warmupMs": 5000,
+          "workloadHash": "ca2f92756448a8ccc580a115c96d11f7094fff61484436fcabd643ec11e4c731"
+        },
+        {
+          "operator": "date",
+          "status": "passed",
+          "fps": 60.106057137822596,
+          "cpu": 10.83648735799801,
+          "memoryBytes": 1753735168,
+          "peakMemoryBytes": 1840676864,
+          "sustainedPeakMemoryBytes": 1839767552,
+          "warmupMs": 5000,
+          "workloadHash": "79383dd59da124114fbd7eb58f8774aae07583bbab4676bfc30559c1c3b1f824"
+        },
+        {
+          "operator": "clouds",
+          "status": "passed",
+          "fps": 59.90656373254038,
+          "cpu": 21.917642966156496,
+          "memoryBytes": 1944211456,
+          "peakMemoryBytes": 2026041344,
+          "sustainedPeakMemoryBytes": 1973121024,
+          "warmupMs": 5000,
+          "workloadHash": "26e3b7c70e24adb040909203ec1aa44d69575a519499ac32595175f1768f15af"
+        },
+        {
+          "operator": "vector-shapes",
+          "status": "passed",
+          "fps": 59.875518796413665,
+          "cpu": 28.041740190673334,
+          "memoryBytes": 1796734976,
+          "peakMemoryBytes": 1897934848,
+          "sustainedPeakMemoryBytes": 1888923648,
+          "warmupMs": 5000,
+          "workloadHash": "214f04e905d07057366da0141dd51d5a09261a3dd4fff951d76bfab3962785f4"
+        },
+        {
+          "operator": "model-player",
+          "status": "passed",
+          "fps": 59.43869072415716,
+          "cpu": 38.093161312513615,
+          "memoryBytes": 1890803712,
+          "peakMemoryBytes": 1918926848,
+          "sustainedPeakMemoryBytes": 1910390784,
+          "warmupMs": 5000,
+          "workloadHash": "cd4df2ef8616ce0df71e35382e420718b5be95403fee68f8f7b9f9fbde38bb57"
+        },
+        {
+          "operator": "wireframe",
+          "status": "passed",
+          "fps": 60.49585776928272,
+          "cpu": 30.282398022417336,
+          "memoryBytes": 1832763392,
+          "peakMemoryBytes": 1912344576,
+          "sustainedPeakMemoryBytes": 1912315904,
+          "warmupMs": 5000,
+          "workloadHash": "d9446fa153a8f6977ce6669ed0fb96af8c817b5df098674cdffa79348e698778"
+        },
+        {
+          "operator": "vector-transform",
+          "status": "passed",
+          "fps": 59.84300785320246,
+          "cpu": 19.93382005314922,
+          "memoryBytes": 1843687424,
+          "peakMemoryBytes": 1936760832,
+          "sustainedPeakMemoryBytes": 1927077888,
+          "warmupMs": 5000,
+          "workloadHash": "61db8a92ee1cf1298c7c68a6c8ffe7979537d5ccf995f7bb9bc3ad44cff17eee"
+        },
+        {
+          "operator": "trim-paths",
+          "status": "passed",
+          "fps": 59.61526691344,
+          "cpu": 24.134006374667905,
+          "memoryBytes": 1860440064,
+          "peakMemoryBytes": 1969647616,
+          "sustainedPeakMemoryBytes": 1960345600,
+          "warmupMs": 5000,
+          "workloadHash": "2a9eef79e77f28c8970ee7e56d5696e72bb5624f811ae780c55e1fbb45676121"
+        },
+        {
+          "operator": "vector-image",
+          "status": "passed",
+          "fps": 59.92963661365517,
+          "cpu": 24.961716107478747,
+          "memoryBytes": 1946062848,
+          "peakMemoryBytes": 2114666496,
+          "sustainedPeakMemoryBytes": 2092773376,
+          "warmupMs": 5000,
+          "workloadHash": "5bfa3d61ce6b7800cbcaedb6cc0f4e9c4443df07bd8ce2de8b9f62e81c3ea2a3"
+        },
+        {
+          "operator": "laser-output",
+          "status": "passed",
+          "fps": 59.67540755567039,
+          "cpu": 23.00908400389656,
+          "memoryBytes": 1914576896,
+          "peakMemoryBytes": 2034458624,
+          "sustainedPeakMemoryBytes": 2027192320,
+          "warmupMs": 5000,
+          "coverage": {
+            "mode": "preview",
+            "gpuPreview": "passed",
+            "physical": "unavailable",
+            "playedFrames": 0
+          },
+          "workloadHash": "ac85687e08d61e6db7bc759fb23a0168f1d88422d44035ab0d3168dc8cbdb6dc"
+        },
+        {
+          "operator": "speech-to-text",
+          "status": "passed",
+          "fps": 59.84413594791574,
+          "cpu": 36.88477667890957,
+          "memoryBytes": 2999087104,
+          "peakMemoryBytes": 3005755392,
+          "sustainedPeakMemoryBytes": 3005284352,
+          "warmupMs": 10000,
+          "workloadHash": "0e187a56131baab7680ef04fe5805e5246098493567784489d231d0211e5889a"
+        },
+        {
+          "operator": "prompt-shaper",
+          "status": "passed",
+          "fps": 59.4131407608205,
+          "cpu": 20.559468231561436,
+          "memoryBytes": 1895636992,
+          "peakMemoryBytes": 1961709568,
+          "sustainedPeakMemoryBytes": 1961054208,
+          "warmupMs": 5000,
+          "workloadHash": "ede32793a6942bdd58d39367a2b9f5014436c00db3b5dcbd15cbca2f3b4e113b"
+        },
+        {
+          "operator": "stream-diffusion",
+          "status": "passed",
+          "fps": 60.74611162645204,
+          "cpu": 133.93305193360098,
+          "memoryBytes": 7949070336,
+          "peakMemoryBytes": 8255651840,
+          "sustainedPeakMemoryBytes": 7997616128,
+          "warmupMs": 30000,
+          "workloadHash": "aec095cdf4e650f95dbc46b2ff9a2d8607db4c65ae601e5d0f125540933948ee"
+        }
+      ],
+      "dataHash": "f80ac0abb0c1866647ad0f652bb8ee0f7939761f037a252139cc68547bbb8bf2"
+    },
+    {
+      "schema": 1,
       "version": "0.1.206",
       "commit": "e9ac1de796faa06d02ea73204f84d6be45bcd159",
       "platform": "win32",
